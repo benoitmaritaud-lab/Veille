@@ -75,7 +75,8 @@ def extraire_liens(html: str, base_url: str, filtre: str | None) -> tuple[list[d
             continue
         url = urldefrag(urljoin(base_url, href))[0]
         texte = re.sub(r"\s+", " ", a.get_text(" ", strip=True)) or a.get("title", "") or url.rsplit("/", 1)[-1]
-        est_pdf = url.lower().endswith(".pdf")
+        chemin = urlparse(url).path.lower()
+        est_pdf = chemin.endswith(".pdf") or ".pdf/" in chemin
         if not est_pdf and urlparse(url).netloc != hote:
             continue
         if url.rstrip("/") == base_url.rstrip("/"):
@@ -128,6 +129,9 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
                 erreurs.append(f"{page['nom']} : {e.__class__.__name__}")
                 continue
             liens, titre = extraire_liens(r.text, str(r.url), sujet.get("filtre_liens"))
+            if sujet.get("exclure_liens"):
+                exclu = re.compile(sujet["exclure_liens"], re.I)
+                liens = [l for l in liens if not (exclu.search(l["url"]) or exclu.search(l["titre"]))]
             if page.get("suivre"):
                 for sous in [l for l in liens if not l["pdf"] and re.search(page["suivre"], l["url"], re.I)][:20]:
                     try:

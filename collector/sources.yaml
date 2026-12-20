@@ -131,3 +131,5 @@ onglets:
           - nom: Google Actualités — Primopierre
             url: https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr
         filtre_liens: "primopierre"
+        # Liens techniques et formulaires sans intérêt pour la veille.
+        exclure_liens: "p_p_id=|update_language|mandat"

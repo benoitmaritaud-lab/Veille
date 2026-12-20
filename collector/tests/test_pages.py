@@ -57,3 +57,11 @@ def test_flux_rss_lu_et_filtre():
     r = pages.collecter(http_avec(RSS), sujet, {}, today=date(2026, 11, 12))
     assert [(i["titre"], i["publie_le"]) for i in r["items"]] == [("La SCPI Primopierre publie son bulletin du 3T 2026", "2026-11-10")]
     assert r["pages"][0]["titre"] == "Primopierre - Google Actualités"
+
+
+def test_pdf_avec_suffixe_et_exclusion():
+    html = """<html><body><a href="/documents/1/Bulletin_T3_2026.pdf/abc-123">Bulletin 3T 2026</a>
+    <a href="/documents/2/Mandat de vente/xyz">Mandat de vente</a></body></html>"""
+    sujet = {"pages": [{"nom": "Gestion", "url": "https://scpi.fr/p"}], "filtre_liens": "documents", "exclure_liens": "mandat"}
+    r = pages.collecter(http_avec(html), sujet, {}, today=date(2026, 11, 12))
+    assert [(i["titre"], i["pdf"]) for i in r["items"]] == [("Bulletin 3T 2026", True)]
