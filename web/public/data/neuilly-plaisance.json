@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-20T15:57:09+00:00",
+ "genere_le": "2026-12-20T16:01:04+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "dvf",
    "centre": [
     48.863,
@@ -4051,34 +4051,64 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "IDFM — réaménagement de la gare : HTTP 403",
-    "RATP — la gare de Neuilly-Plaisance se transforme : HTTP 403"
+   "pages": [
+    {
+     "nom": "IDFM — réaménagement de la gare",
+     "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/reamenagement-gare-rer-neuilly-plaisance",
+     "titre": "IDFM — réaménagement de la gare",
+     "modifiee_le": null,
+     "acces_refuse": true
+    },
+    {
+     "nom": "RATP — la gare de Neuilly-Plaisance se transforme",
+     "url": "https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/la-gare-de-neuilly-plaisance-se-transforme",
+     "titre": "RATP — la gare de Neuilly-Plaisance se transforme",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "IDFM — actualités du projet : HTTP 403",
-    "IDFM — calendrier et acteurs : HTTP 403",
-    "IDFM — avis publiés : HTTP 403"
+   "pages": [
+    {
+     "nom": "IDFM — actualités du projet",
+     "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/actualites",
+     "titre": "IDFM — actualités du projet",
+     "modifiee_le": null,
+     "acces_refuse": true
+    },
+    {
+     "nom": "IDFM — calendrier et acteurs",
+     "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/calendrier-et-acteurs-bbm",
+     "titre": "IDFM — calendrier et acteurs",
+     "modifiee_le": null,
+     "acces_refuse": true
+    },
+    {
+     "nom": "IDFM — avis publiés",
+     "url": "https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bords-de-marne-nouvelle-ligne-val-de-fontenay-chelles-gournay/avis-publies",
+     "titre": "IDFM — avis publiés",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4804,7 +4834,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
    "pages": [],
    "items": [],

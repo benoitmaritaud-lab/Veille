@@ -1,12 +1,12 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-20T15:57:09+00:00",
+ "genere_le": "2026-12-20T16:01:04+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "dvf",
    "centre": [
     43.638,
@@ -4051,50 +4051,74 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "Toulouse Métropole — Trois-Cocus, cultivons la ville : HTTP 403"
+   "pages": [
+    {
+     "nom": "Toulouse Métropole — Trois-Cocus, cultivons la ville",
+     "url": "https://metropole.toulouse.fr/trois-cocus-cultivons-la-ville",
+     "titre": "Toulouse Métropole — Trois-Cocus, cultivons la ville",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "Toulouse Métropole — chantier de la ligne C : HTTP 403"
+   "pages": [
+    {
+     "nom": "Toulouse Métropole — chantier de la ligne C",
+     "url": "https://metropole.toulouse.fr/actualites/chantier-ligne-c-toute-linformation-sur-les-travaux",
+     "titre": "Toulouse Métropole — chantier de la ligne C",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "Toulouse — actualités des conseils : HTTP 403"
+   "pages": [
+    {
+     "nom": "Toulouse — actualités des conseils",
+     "url": "https://metropole.toulouse.fr/actualites",
+     "titre": "Toulouse — actualités des conseils",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-20T15:57:09+00:00",
+   "mis_a_jour": "2026-12-20T16:01:04+00:00",
    "type": "pages",
-   "pages": [],
-   "items": [],
-   "erreurs": [
-    "PLUi-H approuvé le 18 décembre 2025 : HTTP 403"
+   "pages": [
+    {
+     "nom": "PLUi-H approuvé le 18 décembre 2025",
+     "url": "https://metropole.toulouse.fr/plui-h-approuve-par-deliberation-du-18122025",
+     "titre": "PLUi-H approuvé le 18 décembre 2025",
+     "modifiee_le": null,
+     "acces_refuse": true
+    }
    ],
-   "statut": "partiel"
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
   }
  ]
 }
