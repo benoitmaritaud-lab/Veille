@@ -51,3 +51,8 @@ def test_statistiques_par_semestre():
 
 def test_haversine():
     assert 1050 < haversine_m(48.86, 2.50, 48.87, 2.50) < 1150
+
+
+def test_vefa_exclue():
+    v = parse_ventes(csv("M6,2025-04-01,1,Vente en l'état futur d'achèvement,300000,1,RUE E,93360,93049,P6,Appartement,60,3,2.5,48.86"))
+    assert v == []

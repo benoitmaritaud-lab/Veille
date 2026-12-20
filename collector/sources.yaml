@@ -47,16 +47,23 @@ quartiers:
           - nom: Mairie — conseils municipaux (dossier de l'année)
             url: https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-{annee}
             suivre: "conseil|cm-"
-          # À compléter : page des séances du conseil de territoire sur grandparisgrandest.fr
-          # (le site refuse les lectures automatiques depuis l'environnement de développement).
-        filtre_liens: "\\.pdf|ordre|compte|proces|pv|deliber"
+          - nom: Grand Paris Grand Est — conseils de territoire (année)
+            url: https://www.grandparisgrandest.fr/fr/publications/conseils-de-territoire-{annee}
+          - nom: Grand Paris Grand Est — les instances
+            url: https://www.grandparisgrandest.fr/fr/les-instances
+        filtre_liens: "\\.pdf|ordre|compte|proces|pv|deliber|conseil-de-territoire|CT20"
 
       - id: plui
         titre: PLUi — OAP centralité Sud
         type: pages
-        pages: []
-        # À compléter : pages PLUi de Grand Paris Grand Est (OAP sectorielles, modifications).
-        filtre_liens: "plui|oap|\\.pdf"
+        pages:
+          - nom: Grand Paris Grand Est — pièces du PLUi (dont OAP sectorielles)
+            url: https://www.grandparisgrandest.fr/a-mon-service/pour-mon-logement-et-mon-habitat/consulter-le-plui/consulter-les-pieces-du-plui/
+          - nom: Mairie — urbanisme
+            url: https://www.mairie-neuillyplaisance.com/services/urbanisme/
+        # Les liens dont l'adresse ou le texte évoque Neuilly, une OAP, la centralité
+        # ou une procédure du PLUi.
+        filtre_liens: "neuilly|oap|centralit|plui|modification|revision|enquete"
 
   - id: toulouse-trois-cocus
     nom: Toulouse · Trois-Cocus

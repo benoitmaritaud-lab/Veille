@@ -66,6 +66,8 @@ def parse_ventes(csv_text: str) -> list[Vente]:
     ventes: list[Vente] = []
     for mid, rows in mutations.items():
         first = rows[0]
+        # Seules les ventes classiques : les ventes en l'état futur d'achèvement (VEFA,
+        # neuf sur plan), adjudications et échanges sont exclus.
         if first.get("nature_mutation") != "Vente":
             continue
         locaux = {
@@ -175,5 +177,5 @@ def collecter(http: httpx.Client, quartier: dict, annees: int = 5, today: date |
         "ventes": [asdict(v) for v in proches[:300]],
         "sources": [{"nom": "DVF géolocalisées (Etalab / DGFiP)", "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees"}],
         "fichiers": fichiers,
-        "avertissement": "Données publiées deux fois par an avec environ six mois de décalage. Ventes d'un seul logement uniquement.",
+        "avertissement": "Données publiées deux fois par an avec environ six mois de décalage. Ventes d'un seul logement uniquement, hors ventes sur plan (VEFA).",
     }
