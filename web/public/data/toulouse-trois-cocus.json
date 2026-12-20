@@ -1,73 +1,73 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-20T15:51:41+00:00",
+ "genere_le": "2026-12-20T15:57:09+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "mis_a_jour": "2026-12-20T15:57:09+00:00",
    "type": "dvf",
    "centre": [
-    43.637,
-    1.444
+    43.638,
+    1.445
    ],
    "rayon_m": 600,
    "derniere_vente": "2025-12-31",
    "quartier": {
     "Appartement": {
-     "nombre": 795,
-     "mediane_m2": 2398,
+     "nombre": 817,
+     "mediane_m2": 2378,
      "par_semestre": [
       {
        "periode": "2021-S1",
-       "mediane_m2": 2358,
+       "mediane_m2": 2392,
        "nombre": 57
       },
       {
        "periode": "2021-S2",
-       "mediane_m2": 2474,
-       "nombre": 100
+       "mediane_m2": 2408,
+       "nombre": 98
       },
       {
        "periode": "2022-S1",
-       "mediane_m2": 2422,
-       "nombre": 100
+       "mediane_m2": 2404,
+       "nombre": 93
       },
       {
        "periode": "2022-S2",
-       "mediane_m2": 2441,
-       "nombre": 100
+       "mediane_m2": 2424,
+       "nombre": 101
       },
       {
        "periode": "2023-S1",
-       "mediane_m2": 2459,
-       "nombre": 94
+       "mediane_m2": 2418,
+       "nombre": 92
       },
       {
        "periode": "2023-S2",
-       "mediane_m2": 2370,
-       "nombre": 57
+       "mediane_m2": 2338,
+       "nombre": 61
       },
       {
        "periode": "2024-S1",
-       "mediane_m2": 2383,
-       "nombre": 63
+       "mediane_m2": 2342,
+       "nombre": 70
       },
       {
        "periode": "2024-S2",
-       "mediane_m2": 2346,
-       "nombre": 64
+       "mediane_m2": 2342,
+       "nombre": 68
       },
       {
        "periode": "2025-S1",
-       "mediane_m2": 2302,
-       "nombre": 77
+       "mediane_m2": 2305,
+       "nombre": 84
       },
       {
        "periode": "2025-S2",
-       "mediane_m2": 2398,
-       "nombre": 83
+       "mediane_m2": 2391,
+       "nombre": 93
       }
      ]
     }
@@ -142,7 +142,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2025-372362",
@@ -155,7 +155,7 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
      "id": "2025-373344",
@@ -168,7 +168,7 @@
      "adresse": "71 RUE ERNEST RENAN",
      "lat": 43.633273,
      "lon": 1.442522,
-     "distance_m": 381
+     "distance_m": 583
     },
     {
      "id": "2025-372815",
@@ -181,7 +181,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-372904",
@@ -194,20 +194,7 @@
      "adresse": "40 CHE D'AUDIBERT",
      "lat": 43.636931,
      "lon": 1.439596,
-     "distance_m": 358
-    },
-    {
-     "id": "2025-373328",
-     "date": "2025-12-23",
-     "type": "Appartement",
-     "surface": 46.0,
-     "pieces": 2,
-     "prix": 128650.0,
-     "prix_m2": 2797,
-     "adresse": "23 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "distance_m": 431
     },
     {
      "id": "2025-372703",
@@ -220,7 +207,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2025-373135",
@@ -233,7 +220,7 @@
      "adresse": "64 RUE ERNEST RENAN",
      "lat": 43.632998,
      "lon": 1.443968,
-     "distance_m": 392
+     "distance_m": 592
     },
     {
      "id": "2025-371600",
@@ -246,7 +233,33 @@
      "adresse": "44 RUE PAUL VALERY",
      "lat": 43.634821,
      "lon": 1.448443,
-     "distance_m": 404
+     "distance_m": 495
+    },
+    {
+     "id": "2025-372676",
+     "date": "2025-12-17",
+     "type": "Appartement",
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 165000.0,
+     "prix_m2": 2538,
+     "adresse": "2 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
+    },
+    {
+     "id": "2025-373039",
+     "date": "2025-12-17",
+     "type": "Appartement",
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 165000.0,
+     "prix_m2": 2538,
+     "adresse": "4 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
     },
     {
      "id": "2025-372213",
@@ -259,7 +272,7 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
      "id": "2025-373028",
@@ -272,7 +285,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2025-371071",
@@ -285,7 +298,20 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
+    },
+    {
+     "id": "2025-372979",
+     "date": "2025-12-09",
+     "type": "Appartement",
+     "surface": 42.0,
+     "pieces": 2,
+     "prix": 136000.0,
+     "prix_m2": 3238,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2025-370747",
@@ -298,7 +324,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2025-373275",
@@ -311,7 +337,7 @@
      "adresse": "162 RUE EDMOND ROSTAND",
      "lat": 43.640032,
      "lon": 1.447899,
-     "distance_m": 500
+     "distance_m": 328
     },
     {
      "id": "2025-370722",
@@ -324,7 +350,7 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
     },
     {
      "id": "2025-370613",
@@ -337,7 +363,7 @@
      "adresse": "5 IMP GASTON PLANTE",
      "lat": 43.63599,
      "lon": 1.440127,
-     "distance_m": 318
+     "distance_m": 442
     },
     {
      "id": "2025-370621",
@@ -350,20 +376,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
-    },
-    {
-     "id": "2025-370832",
-     "date": "2025-12-01",
-     "type": "Appartement",
-     "surface": 46.0,
-     "pieces": 2,
-     "prix": 163900.0,
-     "prix_m2": 3563,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
+     "distance_m": 219
     },
     {
      "id": "2025-371770",
@@ -376,7 +389,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2025-370199",
@@ -389,7 +402,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
+    },
+    {
+     "id": "2025-370448",
+     "date": "2025-11-28",
+     "type": "Appartement",
+     "surface": 68.0,
+     "pieces": 3,
+     "prix": 131500.0,
+     "prix_m2": 1934,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-370101",
@@ -402,7 +428,7 @@
      "adresse": "1 RUE DU COLONEL PAUL PAILLOLE",
      "lat": 43.637779,
      "lon": 1.446456,
-     "distance_m": 241
+     "distance_m": 160
     },
     {
      "id": "2025-370016",
@@ -415,7 +441,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
+     "distance_m": 161
     },
     {
      "id": "2025-370141",
@@ -428,7 +454,7 @@
      "adresse": "32 CHE D'AUDIBERT",
      "lat": 43.636931,
      "lon": 1.439596,
-     "distance_m": 358
+     "distance_m": 431
     },
     {
      "id": "2025-370966",
@@ -441,7 +467,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2025-371710",
@@ -454,20 +480,20 @@
      "adresse": "7 RUE VIOLETTE SZABO",
      "lat": 43.638262,
      "lon": 1.441058,
-     "distance_m": 306
+     "distance_m": 285
     },
     {
-     "id": "2025-369767",
+     "id": "2025-369564",
      "date": "2025-11-17",
      "type": "Appartement",
-     "surface": 52.0,
+     "surface": 62.0,
      "pieces": 3,
-     "prix": 154450.0,
-     "prix_m2": 2970,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "prix": 140000.0,
+     "prix_m2": 2258,
+     "adresse": "4 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-370626",
@@ -480,7 +506,20 @@
      "adresse": "5 IMP GASTON PLANTE",
      "lat": 43.63599,
      "lon": 1.440127,
-     "distance_m": 318
+     "distance_m": 442
+    },
+    {
+     "id": "2025-369504",
+     "date": "2025-11-14",
+     "type": "Appartement",
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 177000.0,
+     "prix_m2": 2723,
+     "adresse": "4 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
     },
     {
      "id": "2025-371175",
@@ -493,7 +532,7 @@
      "adresse": "4 RUE DES CHAMOIS",
      "lat": 43.638877,
      "lon": 1.443761,
-     "distance_m": 263
+     "distance_m": 93
     },
     {
      "id": "2025-369250",
@@ -506,7 +545,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-369568",
@@ -519,7 +558,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2025-369589",
@@ -532,7 +571,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2025-370220",
@@ -545,7 +584,20 @@
      "adresse": "70 RUE ERNEST RENAN",
      "lat": 43.63419,
      "lon": 1.444008,
-     "distance_m": 259
+     "distance_m": 459
+    },
+    {
+     "id": "2025-368826",
+     "date": "2025-11-04",
+     "type": "Appartement",
+     "surface": 40.0,
+     "pieces": 2,
+     "prix": 101727.5,
+     "prix_m2": 2543,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-368830",
@@ -558,7 +610,7 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
     },
     {
      "id": "2025-369041",
@@ -571,7 +623,7 @@
      "adresse": "194 RUE EDMOND ROSTAND",
      "lat": 43.637199,
      "lon": 1.446579,
-     "distance_m": 220
+     "distance_m": 201
     },
     {
      "id": "2025-369997",
@@ -584,7 +636,20 @@
      "adresse": "77 RUE ERNEST RENAN",
      "lat": 43.634532,
      "lon": 1.443522,
-     "distance_m": 225
+     "distance_m": 428
+    },
+    {
+     "id": "2025-367659",
+     "date": "2025-10-17",
+     "type": "Appartement",
+     "surface": 63.0,
+     "pieces": 3,
+     "prix": 147560.0,
+     "prix_m2": 2342,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-367393",
@@ -597,7 +662,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-368280",
@@ -610,7 +675,7 @@
      "adresse": "70 RUE ERNEST RENAN",
      "lat": 43.63419,
      "lon": 1.444008,
-     "distance_m": 259
+     "distance_m": 459
     },
     {
      "id": "2025-368063",
@@ -623,7 +688,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2025-368547",
@@ -636,20 +701,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
-    },
-    {
-     "id": "2025-367041",
-     "date": "2025-10-03",
-     "type": "Appartement",
-     "surface": 32.0,
-     "pieces": 2,
-     "prix": 110000.0,
-     "prix_m2": 3438,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "distance_m": 219
     },
     {
      "id": "2025-366240",
@@ -662,7 +714,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2025-366846",
@@ -675,7 +727,7 @@
      "adresse": "160 RUE EDMOND ROSTAND",
      "lat": 43.6403,
      "lon": 1.447976,
-     "distance_m": 528
+     "distance_m": 351
     },
     {
      "id": "2025-367171",
@@ -688,7 +740,7 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
     },
     {
      "id": "2025-366380",
@@ -701,7 +753,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-367629",
@@ -714,7 +766,7 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
      "id": "2025-365897",
@@ -727,7 +779,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2025-366370",
@@ -740,7 +792,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2025-367086",
@@ -753,20 +805,33 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634454,
      "lon": 1.448102,
-     "distance_m": 402
+     "distance_m": 512
     },
     {
-     "id": "2025-366403",
-     "date": "2025-09-11",
+     "id": "2025-365941",
+     "date": "2025-09-05",
      "type": "Appartement",
-     "surface": 64.0,
+     "surface": 63.0,
      "pieces": 3,
-     "prix": 174000.0,
-     "prix_m2": 2719,
-     "adresse": "23 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "prix": 125000.0,
+     "prix_m2": 1984,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
+    },
+    {
+     "id": "2025-366286",
+     "date": "2025-09-05",
+     "type": "Appartement",
+     "surface": 40.0,
+     "pieces": 2,
+     "prix": 102687.0,
+     "prix_m2": 2567,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-365097",
@@ -779,7 +844,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-365715",
@@ -792,7 +857,7 @@
      "adresse": "145 RUE EDMOND ROSTAND",
      "lat": 43.640354,
      "lon": 1.448859,
-     "distance_m": 578
+     "distance_m": 412
     },
     {
      "id": "2025-365158",
@@ -805,7 +870,7 @@
      "adresse": "64 RUE ERNEST RENAN",
      "lat": 43.632998,
      "lon": 1.443968,
-     "distance_m": 392
+     "distance_m": 592
     },
     {
      "id": "2025-365161",
@@ -818,7 +883,20 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
+    },
+    {
+     "id": "2025-366083",
+     "date": "2025-08-29",
+     "type": "Appartement",
+     "surface": 46.0,
+     "pieces": 2,
+     "prix": 110000.0,
+     "prix_m2": 2391,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-365393",
@@ -831,20 +909,20 @@
      "adresse": "127 RTE DE LAUNAGUET",
      "lat": 43.638073,
      "lon": 1.438195,
-     "distance_m": 499
+     "distance_m": 516
     },
     {
-     "id": "2025-365159",
-     "date": "2025-08-25",
+     "id": "2025-365526",
+     "date": "2025-08-27",
      "type": "Appartement",
-     "surface": 64.0,
+     "surface": 63.0,
      "pieces": 3,
-     "prix": 124000.0,
-     "prix_m2": 1938,
-     "adresse": "122 CHE DE LANUSSE",
-     "lat": 43.635674,
-     "lon": 1.45116,
-     "distance_m": 583
+     "prix": 155500.0,
+     "prix_m2": 2468,
+     "adresse": "4 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-365087",
@@ -857,7 +935,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2025-365455",
@@ -870,7 +948,7 @@
      "adresse": "3 RUE DU COLONEL PAUL PAILLOLE",
      "lat": 43.637779,
      "lon": 1.446456,
-     "distance_m": 241
+     "distance_m": 160
     },
     {
      "id": "2025-364278",
@@ -883,7 +961,20 @@
      "adresse": "155 CHE DE LANUSSE",
      "lat": 43.635726,
      "lon": 1.446355,
-     "distance_m": 208
+     "distance_m": 319
+    },
+    {
+     "id": "2025-364336",
+     "date": "2025-08-18",
+     "type": "Appartement",
+     "surface": 67.0,
+     "pieces": 3,
+     "prix": 180050.0,
+     "prix_m2": 2687,
+     "adresse": "121 RUE EDMOND ROSTAND",
+     "lat": 43.641372,
+     "lon": 1.449741,
+     "distance_m": 537
     },
     {
      "id": "2025-365131",
@@ -896,7 +987,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
+     "distance_m": 161
     },
     {
      "id": "2025-363777",
@@ -909,7 +1000,7 @@
      "adresse": "172 RUE EDMOND ROSTAND",
      "lat": 43.638822,
      "lon": 1.447273,
-     "distance_m": 367
+     "distance_m": 223
     },
     {
      "id": "2025-365216",
@@ -922,7 +1013,20 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
+    },
+    {
+     "id": "2025-364075",
+     "date": "2025-08-12",
+     "type": "Appartement",
+     "surface": 68.0,
+     "pieces": 3,
+     "prix": 140000.0,
+     "prix_m2": 2059,
+     "adresse": "121 RUE EDMOND ROSTAND",
+     "lat": 43.641372,
+     "lon": 1.449741,
+     "distance_m": 537
     },
     {
      "id": "2025-363983",
@@ -935,7 +1039,7 @@
      "adresse": "6 RUE DU COLONEL PAUL PAILLOLE",
      "lat": 43.638487,
      "lon": 1.445679,
-     "distance_m": 256
+     "distance_m": 89
     },
     {
      "id": "2025-364180",
@@ -948,7 +1052,7 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
     },
     {
      "id": "2025-364639",
@@ -961,7 +1065,7 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
      "id": "2025-364735",
@@ -974,7 +1078,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2025-363541",
@@ -987,7 +1091,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-363096",
@@ -1000,20 +1104,7 @@
      "adresse": "155 RUE EDMOND ROSTAND",
      "lat": 43.639282,
      "lon": 1.448016,
-     "distance_m": 445
-    },
-    {
-     "id": "2025-364566",
-     "date": "2025-08-01",
-     "type": "Appartement",
-     "surface": 40.0,
-     "pieces": 2,
-     "prix": 91500.0,
-     "prix_m2": 2288,
-     "adresse": "11 RUE LOUBIAGUE",
-     "lat": 43.632138,
-     "lon": 1.445723,
-     "distance_m": 507
+     "distance_m": 296
     },
     {
      "id": "2025-364631",
@@ -1026,7 +1117,7 @@
      "adresse": "1 RUE CLAUDE BERNARD",
      "lat": 43.636936,
      "lon": 1.440937,
-     "distance_m": 252
+     "distance_m": 332
     },
     {
      "id": "2025-363404",
@@ -1039,7 +1130,7 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634454,
      "lon": 1.448102,
-     "distance_m": 402
+     "distance_m": 512
     },
     {
      "id": "2025-363415",
@@ -1052,20 +1143,20 @@
      "adresse": "147 CHE DE LANUSSE",
      "lat": 43.63585,
      "lon": 1.447225,
-     "distance_m": 269
+     "distance_m": 345
     },
     {
-     "id": "2025-363325",
-     "date": "2025-07-30",
+     "id": "2025-364066",
+     "date": "2025-07-25",
      "type": "Appartement",
-     "surface": 41.0,
-     "pieces": 2,
-     "prix": 115000.0,
-     "prix_m2": 2805,
-     "adresse": "122 CHE DE LANUSSE",
-     "lat": 43.635674,
-     "lon": 1.45116,
-     "distance_m": 583
+     "surface": 69.0,
+     "pieces": 4,
+     "prix": 202000.0,
+     "prix_m2": 2928,
+     "adresse": "2 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
     },
     {
      "id": "2025-363517",
@@ -1078,7 +1169,7 @@
      "adresse": "12 CHE D'AUDIBERT",
      "lat": 43.637005,
      "lon": 1.44236,
-     "distance_m": 143
+     "distance_m": 231
     },
     {
      "id": "2025-362874",
@@ -1091,7 +1182,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2025-362908",
@@ -1104,7 +1195,7 @@
      "adresse": "1 RUE DU COLONEL PAUL PAILLOLE",
      "lat": 43.637779,
      "lon": 1.446456,
-     "distance_m": 241
+     "distance_m": 160
     },
     {
      "id": "2025-363570",
@@ -1117,7 +1208,7 @@
      "adresse": "64 RUE ERNEST RENAN",
      "lat": 43.632998,
      "lon": 1.443968,
-     "distance_m": 392
+     "distance_m": 592
     },
     {
      "id": "2025-362304",
@@ -1130,7 +1221,20 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
+    },
+    {
+     "id": "2025-363273",
+     "date": "2025-07-18",
+     "type": "Appartement",
+     "surface": 60.0,
+     "pieces": 3,
+     "prix": 135692.31,
+     "prix_m2": 2262,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-362160",
@@ -1143,7 +1247,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-363308",
@@ -1156,7 +1260,7 @@
      "adresse": "11 IMP VITRY",
      "lat": 43.635095,
      "lon": 1.443109,
-     "distance_m": 174
+     "distance_m": 376
     },
     {
      "id": "2025-361881",
@@ -1169,7 +1273,7 @@
      "adresse": "71 RUE ERNEST RENAN",
      "lat": 43.633273,
      "lon": 1.442522,
-     "distance_m": 381
+     "distance_m": 583
     },
     {
      "id": "2025-362978",
@@ -1182,7 +1286,7 @@
      "adresse": "145 RUE EDMOND ROSTAND",
      "lat": 43.640354,
      "lon": 1.448859,
-     "distance_m": 578
+     "distance_m": 412
     },
     {
      "id": "2025-362328",
@@ -1195,7 +1299,33 @@
      "adresse": "27 CHE DE NIBOUL",
      "lat": 43.639652,
      "lon": 1.448895,
-     "distance_m": 525
+     "distance_m": 377
+    },
+    {
+     "id": "2025-362302",
+     "date": "2025-07-04",
+     "type": "Appartement",
+     "surface": 62.0,
+     "pieces": 3,
+     "prix": 138570.0,
+     "prix_m2": 2235,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
+    },
+    {
+     "id": "2025-361725",
+     "date": "2025-07-02",
+     "type": "Appartement",
+     "surface": 63.0,
+     "pieces": 3,
+     "prix": 145000.0,
+     "prix_m2": 2302,
+     "adresse": "8 RUE SAINTE NATHALIE",
+     "lat": 43.639002,
+     "lon": 1.450893,
+     "distance_m": 512
     },
     {
      "id": "2025-360865",
@@ -1208,7 +1338,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-360649",
@@ -1221,7 +1351,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2025-360850",
@@ -1234,7 +1364,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2025-360681",
@@ -1247,7 +1377,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-361982",
@@ -1260,7 +1390,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2025-362445",
@@ -1273,7 +1403,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-360411",
@@ -1286,7 +1416,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2025-360384",
@@ -1299,7 +1429,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2025-360659",
@@ -1312,7 +1442,7 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
     },
     {
      "id": "2025-359690",
@@ -1325,7 +1455,20 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
+    },
+    {
+     "id": "2025-359882",
+     "date": "2025-06-11",
+     "type": "Appartement",
+     "surface": 51.0,
+     "pieces": 2,
+     "prix": 101000.0,
+     "prix_m2": 1980,
+     "adresse": "1 RUE VAN DYCK",
+     "lat": 43.641063,
+     "lon": 1.439553,
+     "distance_m": 509
     },
     {
      "id": "2025-360160",
@@ -1338,7 +1481,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2025-360044",
@@ -1351,7 +1494,7 @@
      "adresse": "12 CHE D'AUDIBERT",
      "lat": 43.637005,
      "lon": 1.44236,
-     "distance_m": 143
+     "distance_m": 231
     },
     {
      "id": "2025-360530",
@@ -1364,20 +1507,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
-    },
-    {
-     "id": "2025-360686",
-     "date": "2025-06-06",
-     "type": "Appartement",
-     "surface": 45.0,
-     "pieces": 2,
-     "prix": 97000.0,
-     "prix_m2": 2156,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
+     "distance_m": 161
     },
     {
      "id": "2025-359817",
@@ -1390,7 +1520,7 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
     },
     {
      "id": "2025-360495",
@@ -1403,7 +1533,7 @@
      "adresse": "149 RUE EDMOND ROSTAND",
      "lat": 43.639566,
      "lon": 1.448462,
-     "distance_m": 493
+     "distance_m": 341
     },
     {
      "id": "2025-359859",
@@ -1416,7 +1546,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2025-360567",
@@ -1429,7 +1559,7 @@
      "adresse": "27 CHE DE NIBOUL",
      "lat": 43.639652,
      "lon": 1.448895,
-     "distance_m": 525
+     "distance_m": 377
     },
     {
      "id": "2025-359455",
@@ -1442,20 +1572,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
-     "id": "2025-360038",
-     "date": "2025-05-26",
+     "id": "2025-359112",
+     "date": "2025-05-27",
      "type": "Appartement",
-     "surface": 57.0,
-     "pieces": 3,
-     "prix": 134000.0,
-     "prix_m2": 2351,
-     "adresse": "122 CHE DE LANUSSE",
-     "lat": 43.635674,
-     "lon": 1.45116,
-     "distance_m": 583
+     "surface": 74.0,
+     "pieces": 4,
+     "prix": 206000.0,
+     "prix_m2": 2784,
+     "adresse": "1 RUE DURAND",
+     "lat": 43.641975,
+     "lon": 1.448676,
+     "distance_m": 524
     },
     {
      "id": "2025-358772",
@@ -1468,7 +1598,7 @@
      "adresse": "44 RUE PAUL VALERY",
      "lat": 43.634821,
      "lon": 1.448443,
-     "distance_m": 404
+     "distance_m": 495
     },
     {
      "id": "2025-360013",
@@ -1481,7 +1611,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2025-359145",
@@ -1494,20 +1624,20 @@
      "adresse": "46 RUE PAUL VALERY",
      "lat": 43.635306,
      "lon": 1.448701,
-     "distance_m": 401
+     "distance_m": 469
     },
     {
-     "id": "2025-359763",
-     "date": "2025-05-19",
+     "id": "2025-358610",
+     "date": "2025-05-21",
      "type": "Appartement",
-     "surface": 52.0,
-     "pieces": 3,
-     "prix": 174000.0,
-     "prix_m2": 3346,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "surface": 26.0,
+     "pieces": 1,
+     "prix": 64500.0,
+     "prix_m2": 2481,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2025-358308",
@@ -1520,20 +1650,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
-    },
-    {
-     "id": "2025-358986",
-     "date": "2025-05-13",
-     "type": "Appartement",
-     "surface": 66.0,
-     "pieces": 3,
-     "prix": 144500.0,
-     "prix_m2": 2189,
-     "adresse": "65 RUE ERNEST RENAN",
-     "lat": 43.632508,
-     "lon": 1.44361,
-     "distance_m": 447
+     "distance_m": 292
     },
     {
      "id": "2025-358183",
@@ -1546,7 +1663,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2025-358815",
@@ -1559,20 +1676,7 @@
      "adresse": "4 RUE DES CHAMOIS",
      "lat": 43.638877,
      "lon": 1.443761,
-     "distance_m": 263
-    },
-    {
-     "id": "2025-358178",
-     "date": "2025-05-05",
-     "type": "Appartement",
-     "surface": 46.0,
-     "pieces": 2,
-     "prix": 94000.0,
-     "prix_m2": 2043,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
+     "distance_m": 93
     },
     {
      "id": "2025-358502",
@@ -1585,7 +1689,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-357779",
@@ -1598,7 +1702,7 @@
      "adresse": "70 RUE ERNEST RENAN",
      "lat": 43.63419,
      "lon": 1.444008,
-     "distance_m": 259
+     "distance_m": 459
     },
     {
      "id": "2025-357945",
@@ -1611,7 +1715,7 @@
      "adresse": "1 RUE ARRIA LY",
      "lat": 43.63913,
      "lon": 1.449257,
-     "distance_m": 512
+     "distance_m": 386
     },
     {
      "id": "2025-358340",
@@ -1624,7 +1728,20 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
+    },
+    {
+     "id": "2025-357690",
+     "date": "2025-04-25",
+     "type": "Appartement",
+     "surface": 38.0,
+     "pieces": 2,
+     "prix": 95000.0,
+     "prix_m2": 2500,
+     "adresse": "9 RUE DURAND",
+     "lat": 43.64253,
+     "lon": 1.44847,
+     "distance_m": 564
     },
     {
      "id": "2025-358567",
@@ -1637,7 +1754,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-357634",
@@ -1650,7 +1767,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2025-358434",
@@ -1663,7 +1780,7 @@
      "adresse": "30 CHE DES IZARDS",
      "lat": 43.638608,
      "lon": 1.444904,
-     "distance_m": 243
+     "distance_m": 42
     },
     {
      "id": "2025-358537",
@@ -1676,7 +1793,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2025-357306",
@@ -1689,7 +1806,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-357441",
@@ -1702,7 +1819,20 @@
      "adresse": "66 RUE ERNEST RENAN",
      "lat": 43.633254,
      "lon": 1.445475,
-     "distance_m": 382
+     "distance_m": 565
+    },
+    {
+     "id": "2025-356979",
+     "date": "2025-04-16",
+     "type": "Appartement",
+     "surface": 40.0,
+     "pieces": 2,
+     "prix": 89000.0,
+     "prix_m2": 2225,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-357293",
@@ -1715,7 +1845,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
+    },
+    {
+     "id": "2025-357972",
+     "date": "2025-04-14",
+     "type": "Appartement",
+     "surface": 83.0,
+     "pieces": 4,
+     "prix": 153028.0,
+     "prix_m2": 1844,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-357497",
@@ -1728,7 +1871,20 @@
      "adresse": "145 RUE EDMOND ROSTAND",
      "lat": 43.640354,
      "lon": 1.448859,
-     "distance_m": 578
+     "distance_m": 412
+    },
+    {
+     "id": "2025-356836",
+     "date": "2025-04-09",
+     "type": "Appartement",
+     "surface": 40.0,
+     "pieces": 2,
+     "prix": 110000.0,
+     "prix_m2": 2750,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2025-356692",
@@ -1741,7 +1897,33 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
+    },
+    {
+     "id": "2025-357350",
+     "date": "2025-04-08",
+     "type": "Appartement",
+     "surface": 43.0,
+     "pieces": 2,
+     "prix": 115000.0,
+     "prix_m2": 2674,
+     "adresse": "10 CHE DU SEMINAIRE",
+     "lat": 43.639902,
+     "lon": 1.437829,
+     "distance_m": 573
+    },
+    {
+     "id": "2025-357161",
+     "date": "2025-04-07",
+     "type": "Appartement",
+     "surface": 42.0,
+     "pieces": 2,
+     "prix": 106000.0,
+     "prix_m2": 2524,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-355831",
@@ -1754,7 +1936,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-356625",
@@ -1767,7 +1949,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2025-357232",
@@ -1780,7 +1962,7 @@
      "adresse": "30 CHE DES IZARDS",
      "lat": 43.638608,
      "lon": 1.444904,
-     "distance_m": 243
+     "distance_m": 42
     },
     {
      "id": "2025-358827",
@@ -1793,7 +1975,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2025-355791",
@@ -1806,7 +1988,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-356928",
@@ -1819,7 +2001,20 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634501,
      "lon": 1.448874,
-     "distance_m": 451
+     "distance_m": 545
+    },
+    {
+     "id": "2025-355638",
+     "date": "2025-03-17",
+     "type": "Appartement",
+     "surface": 62.0,
+     "pieces": 3,
+     "prix": 150000.0,
+     "prix_m2": 2419,
+     "adresse": "4 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
     },
     {
      "id": "2025-356064",
@@ -1832,7 +2027,7 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634501,
      "lon": 1.448874,
-     "distance_m": 451
+     "distance_m": 545
     },
     {
      "id": "2025-355025",
@@ -1845,7 +2040,7 @@
      "adresse": "127 RTE DE LAUNAGUET",
      "lat": 43.638073,
      "lon": 1.438195,
-     "distance_m": 499
+     "distance_m": 516
     },
     {
      "id": "2025-356416",
@@ -1858,7 +2053,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2025-354815",
@@ -1871,7 +2066,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2025-355630",
@@ -1884,7 +2079,7 @@
      "adresse": "25 CHE DU SEMINAIRE",
      "lat": 43.638699,
      "lon": 1.437906,
-     "distance_m": 548
+     "distance_m": 541
     },
     {
      "id": "2025-355883",
@@ -1897,7 +2092,7 @@
      "adresse": "194 RUE EDMOND ROSTAND",
      "lat": 43.637199,
      "lon": 1.446579,
-     "distance_m": 220
+     "distance_m": 201
     },
     {
      "id": "2025-356189",
@@ -1910,7 +2105,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2025-354685",
@@ -1923,7 +2118,20 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
+    },
+    {
+     "id": "2025-354879",
+     "date": "2025-03-03",
+     "type": "Appartement",
+     "surface": 54.0,
+     "pieces": 2,
+     "prix": 97500.0,
+     "prix_m2": 1806,
+     "adresse": "4 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-354915",
@@ -1936,7 +2144,7 @@
      "adresse": "46 RUE PAUL VALERY",
      "lat": 43.635306,
      "lon": 1.448701,
-     "distance_m": 401
+     "distance_m": 469
     },
     {
      "id": "2025-354110",
@@ -1949,7 +2157,7 @@
      "adresse": "8 RUE DES BOUQUETINS",
      "lat": 43.640134,
      "lon": 1.446747,
-     "distance_m": 458
+     "distance_m": 267
     },
     {
      "id": "2025-354220",
@@ -1962,7 +2170,7 @@
      "adresse": "30 RUE PAUL VALERY",
      "lat": 43.63372,
      "lon": 1.448367,
-     "distance_m": 469
+     "distance_m": 593
     },
     {
      "id": "2025-354295",
@@ -1975,7 +2183,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2025-354971",
@@ -1988,7 +2196,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2025-354042",
@@ -2001,7 +2209,7 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
      "id": "2025-353987",
@@ -2014,7 +2222,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
+    },
+    {
+     "id": "2025-353976",
+     "date": "2025-02-17",
+     "type": "Appartement",
+     "surface": 70.0,
+     "pieces": 3,
+     "prix": 145000.0,
+     "prix_m2": 2071,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2025-353837",
@@ -2027,7 +2248,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2025-354036",
@@ -2040,7 +2261,7 @@
      "adresse": "155 CHE DE LANUSSE",
      "lat": 43.635726,
      "lon": 1.446355,
-     "distance_m": 208
+     "distance_m": 319
     },
     {
      "id": "2025-354133",
@@ -2053,20 +2274,7 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
-    },
-    {
-     "id": "2025-354525",
-     "date": "2025-02-13",
-     "type": "Appartement",
-     "surface": 48.0,
-     "pieces": 2,
-     "prix": 130000.0,
-     "prix_m2": 2708,
-     "adresse": "23 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "distance_m": 151
     },
     {
      "id": "2025-354693",
@@ -2079,7 +2287,7 @@
      "adresse": "162 RUE EDMOND ROSTAND",
      "lat": 43.640032,
      "lon": 1.447899,
-     "distance_m": 500
+     "distance_m": 328
     },
     {
      "id": "2025-353136",
@@ -2092,20 +2300,20 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
-     "id": "2025-353522",
+     "id": "2025-353731",
      "date": "2025-02-03",
      "type": "Appartement",
-     "surface": 56.0,
+     "surface": 60.0,
      "pieces": 3,
-     "prix": 134200.0,
-     "prix_m2": 2396,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
+     "prix": 163500.0,
+     "prix_m2": 2725,
+     "adresse": "4 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2025-353133",
@@ -2118,7 +2326,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2025-354073",
@@ -2131,7 +2339,20 @@
      "adresse": "7 RUE VIOLETTE SZABO",
      "lat": 43.638262,
      "lon": 1.441058,
-     "distance_m": 306
+     "distance_m": 285
+    },
+    {
+     "id": "2025-352651",
+     "date": "2025-01-24",
+     "type": "Appartement",
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 130400.0,
+     "prix_m2": 2006,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2025-352599",
@@ -2144,7 +2365,7 @@
      "adresse": "46 RUE PAUL VALERY",
      "lat": 43.635306,
      "lon": 1.448701,
-     "distance_m": 401
+     "distance_m": 469
     },
     {
      "id": "2025-352545",
@@ -2157,7 +2378,7 @@
      "adresse": "46 RUE PAUL VALERY",
      "lat": 43.635306,
      "lon": 1.448701,
-     "distance_m": 401
+     "distance_m": 469
     },
     {
      "id": "2025-352696",
@@ -2170,7 +2391,7 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634454,
      "lon": 1.448102,
-     "distance_m": 402
+     "distance_m": 512
     },
     {
      "id": "2025-352925",
@@ -2183,7 +2404,7 @@
      "adresse": "162 RUE EDMOND ROSTAND",
      "lat": 43.640032,
      "lon": 1.447899,
-     "distance_m": 500
+     "distance_m": 328
     },
     {
      "id": "2025-352975",
@@ -2196,7 +2417,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2025-352425",
@@ -2209,7 +2430,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2024-351806",
@@ -2222,7 +2443,7 @@
      "adresse": "27 CHE DE NIBOUL",
      "lat": 43.639652,
      "lon": 1.448895,
-     "distance_m": 525
+     "distance_m": 377
     },
     {
      "id": "2024-353087",
@@ -2235,7 +2456,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2024-352405",
@@ -2248,7 +2469,7 @@
      "adresse": "6 RUE ARSENE D'ARSONVAL",
      "lat": 43.637733,
      "lon": 1.440499,
-     "distance_m": 313
+     "distance_m": 336
     },
     {
      "id": "2024-351597",
@@ -2261,7 +2482,7 @@
      "adresse": "27 CHE DE NIBOUL",
      "lat": 43.639652,
      "lon": 1.448895,
-     "distance_m": 525
+     "distance_m": 377
     },
     {
      "id": "2024-351971",
@@ -2274,7 +2495,20 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634501,
      "lon": 1.448874,
-     "distance_m": 451
+     "distance_m": 545
+    },
+    {
+     "id": "2024-350710",
+     "date": "2024-12-16",
+     "type": "Appartement",
+     "surface": 60.0,
+     "pieces": 3,
+     "prix": 139900.0,
+     "prix_m2": 2332,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2024-350983",
@@ -2287,7 +2521,7 @@
      "adresse": "127 RTE DE LAUNAGUET",
      "lat": 43.638073,
      "lon": 1.438195,
-     "distance_m": 499
+     "distance_m": 516
     },
     {
      "id": "2024-350540",
@@ -2300,7 +2534,7 @@
      "adresse": "145 RUE EDMOND ROSTAND",
      "lat": 43.640354,
      "lon": 1.448859,
-     "distance_m": 578
+     "distance_m": 412
     },
     {
      "id": "2024-352931",
@@ -2313,7 +2547,7 @@
      "adresse": "41 RUE PAUL VALERY",
      "lat": 43.63526,
      "lon": 1.44778,
-     "distance_m": 334
+     "distance_m": 424
     },
     {
      "id": "2024-350115",
@@ -2326,7 +2560,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2024-350155",
@@ -2339,7 +2573,7 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634501,
      "lon": 1.448874,
-     "distance_m": 451
+     "distance_m": 545
     },
     {
      "id": "2024-351127",
@@ -2352,7 +2586,7 @@
      "adresse": "32 CHE DES IZARDS",
      "lat": 43.63893,
      "lon": 1.444659,
-     "distance_m": 273
+     "distance_m": 70
     },
     {
      "id": "2024-351774",
@@ -2365,20 +2599,20 @@
      "adresse": "46 RUE PAUL VALERY",
      "lat": 43.635306,
      "lon": 1.448701,
-     "distance_m": 401
+     "distance_m": 469
     },
     {
-     "id": "2024-351178",
-     "date": "2024-12-03",
+     "id": "2024-349962",
+     "date": "2024-12-05",
      "type": "Appartement",
-     "surface": 51.0,
-     "pieces": 3,
-     "prix": 100000.0,
-     "prix_m2": 1961,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "surface": 25.0,
+     "pieces": 1,
+     "prix": 72000.0,
+     "prix_m2": 2880,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2024-350272",
@@ -2391,7 +2625,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-349563",
@@ -2404,7 +2638,7 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
     },
     {
      "id": "2024-348911",
@@ -2417,7 +2651,7 @@
      "adresse": "155 CHE DE LANUSSE",
      "lat": 43.635726,
      "lon": 1.446355,
-     "distance_m": 208
+     "distance_m": 319
     },
     {
      "id": "2024-349677",
@@ -2430,7 +2664,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2024-349167",
@@ -2443,7 +2677,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
+    },
+    {
+     "id": "2024-350640",
+     "date": "2024-11-15",
+     "type": "Appartement",
+     "surface": 50.0,
+     "pieces": 2,
+     "prix": 102500.0,
+     "prix_m2": 2050,
+     "adresse": "1 RUE VAN DYCK",
+     "lat": 43.641063,
+     "lon": 1.439553,
+     "distance_m": 509
     },
     {
      "id": "2024-349147",
@@ -2456,7 +2703,20 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
+    },
+    {
+     "id": "2024-348180",
+     "date": "2024-10-31",
+     "type": "Appartement",
+     "surface": 43.0,
+     "pieces": 2,
+     "prix": 99000.0,
+     "prix_m2": 2302,
+     "adresse": "9 RUE DURAND",
+     "lat": 43.64253,
+     "lon": 1.44847,
+     "distance_m": 564
     },
     {
      "id": "2024-348220",
@@ -2469,7 +2729,7 @@
      "adresse": "2 RUE DES CHAMOIS",
      "lat": 43.638877,
      "lon": 1.443761,
-     "distance_m": 263
+     "distance_m": 93
     },
     {
      "id": "2024-348279",
@@ -2482,7 +2742,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2024-347516",
@@ -2495,7 +2755,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2024-347781",
@@ -2508,7 +2768,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2024-347240",
@@ -2521,7 +2781,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2024-347442",
@@ -2534,7 +2794,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2024-347544",
@@ -2547,20 +2807,20 @@
      "adresse": "70 RUE ERNEST RENAN",
      "lat": 43.63419,
      "lon": 1.444008,
-     "distance_m": 259
+     "distance_m": 459
     },
     {
-     "id": "2024-348078",
-     "date": "2024-10-09",
+     "id": "2024-348492",
+     "date": "2024-10-11",
      "type": "Appartement",
-     "surface": 65.0,
-     "pieces": 3,
-     "prix": 178700.0,
-     "prix_m2": 2749,
-     "adresse": "21 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "surface": 49.0,
+     "pieces": 2,
+     "prix": 101900.0,
+     "prix_m2": 2080,
+     "adresse": "3 RUE OLYMPE DE GOUGES",
+     "lat": 43.642996,
+     "lon": 1.445773,
+     "distance_m": 531
     },
     {
      "id": "2024-346668",
@@ -2573,7 +2833,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2024-347735",
@@ -2586,7 +2846,20 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
+    },
+    {
+     "id": "2024-346886",
+     "date": "2024-10-04",
+     "type": "Appartement",
+     "surface": 63.0,
+     "pieces": 3,
+     "prix": 151000.0,
+     "prix_m2": 2397,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
     },
     {
      "id": "2024-347162",
@@ -2599,20 +2872,20 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
-     "id": "2024-347141",
-     "date": "2024-10-02",
+     "id": "2024-347607",
+     "date": "2024-09-30",
      "type": "Appartement",
-     "surface": 90.0,
-     "pieces": 4,
-     "prix": 286421.0,
-     "prix_m2": 3182,
-     "adresse": "19 RUE PAUL VALERY",
-     "lat": 43.633098,
-     "lon": 1.447601,
-     "distance_m": 478
+     "surface": 42.0,
+     "pieces": 2,
+     "prix": 112600.0,
+     "prix_m2": 2681,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
     },
     {
      "id": "2024-346392",
@@ -2625,20 +2898,20 @@
      "adresse": "3 RUE DU COLONEL PAUL PAILLOLE",
      "lat": 43.637779,
      "lon": 1.446456,
-     "distance_m": 241
+     "distance_m": 160
     },
     {
-     "id": "2024-346834",
-     "date": "2024-09-25",
+     "id": "2024-347572",
+     "date": "2024-09-24",
      "type": "Appartement",
-     "surface": 32.0,
-     "pieces": 2,
-     "prix": 89000.0,
-     "prix_m2": 2781,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 165000.0,
+     "prix_m2": 2538,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2024-345914",
@@ -2651,7 +2924,7 @@
      "adresse": "77 RUE ERNEST RENAN",
      "lat": 43.634532,
      "lon": 1.443522,
-     "distance_m": 225
+     "distance_m": 428
     },
     {
      "id": "2024-346173",
@@ -2664,7 +2937,7 @@
      "adresse": "27 CHE DE NIBOUL",
      "lat": 43.639652,
      "lon": 1.448895,
-     "distance_m": 525
+     "distance_m": 377
     },
     {
      "id": "2024-346968",
@@ -2677,7 +2950,7 @@
      "adresse": "71 RUE ERNEST RENAN",
      "lat": 43.633273,
      "lon": 1.442522,
-     "distance_m": 381
+     "distance_m": 583
     },
     {
      "id": "2024-345837",
@@ -2690,7 +2963,7 @@
      "adresse": "14 RUE DES BOUQUETINS",
      "lat": 43.6408,
      "lon": 1.447744,
-     "distance_m": 563
+     "distance_m": 376
     },
     {
      "id": "2024-346129",
@@ -2703,7 +2976,7 @@
      "adresse": "12 RUE DES BOUQUETINS",
      "lat": 43.6408,
      "lon": 1.447744,
-     "distance_m": 563
+     "distance_m": 376
     },
     {
      "id": "2024-345347",
@@ -2716,7 +2989,7 @@
      "adresse": "166 RUE EDMOND ROSTAND",
      "lat": 43.6398,
      "lon": 1.447818,
-     "distance_m": 476
+     "distance_m": 308
     },
     {
      "id": "2024-346548",
@@ -2729,7 +3002,7 @@
      "adresse": "9 RUE VIOLETTE SZABO",
      "lat": 43.638262,
      "lon": 1.441058,
-     "distance_m": 306
+     "distance_m": 285
     },
     {
      "id": "2024-345626",
@@ -2742,20 +3015,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
-    },
-    {
-     "id": "2024-344627",
-     "date": "2024-08-29",
-     "type": "Appartement",
-     "surface": 65.0,
-     "pieces": 3,
-     "prix": 176000.0,
-     "prix_m2": 2708,
-     "adresse": "21 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "distance_m": 161
     },
     {
      "id": "2024-344939",
@@ -2768,7 +3028,7 @@
      "adresse": "12 RUE DES BOUQUETINS",
      "lat": 43.6408,
      "lon": 1.447744,
-     "distance_m": 563
+     "distance_m": 376
     },
     {
      "id": "2024-346008",
@@ -2781,7 +3041,46 @@
      "adresse": "42 CHE D'AUDIBERT",
      "lat": 43.636931,
      "lon": 1.439596,
-     "distance_m": 358
+     "distance_m": 431
+    },
+    {
+     "id": "2024-345075",
+     "date": "2024-08-27",
+     "type": "Appartement",
+     "surface": 38.0,
+     "pieces": 1,
+     "prix": 103500.0,
+     "prix_m2": 2724,
+     "adresse": "2 RUE ARRIA LY",
+     "lat": 43.639256,
+     "lon": 1.450662,
+     "distance_m": 499
+    },
+    {
+     "id": "2024-345280",
+     "date": "2024-08-26",
+     "type": "Appartement",
+     "surface": 44.0,
+     "pieces": 2,
+     "prix": 114000.0,
+     "prix_m2": 2591,
+     "adresse": "3 RUE OLYMPE DE GOUGES",
+     "lat": 43.642996,
+     "lon": 1.445773,
+     "distance_m": 531
+    },
+    {
+     "id": "2024-345380",
+     "date": "2024-08-26",
+     "type": "Appartement",
+     "surface": 69.0,
+     "pieces": 3,
+     "prix": 113800.0,
+     "prix_m2": 1649,
+     "adresse": "1 RUE VAN DYCK",
+     "lat": 43.641063,
+     "lon": 1.439553,
+     "distance_m": 509
     },
     {
      "id": "2024-345448",
@@ -2794,7 +3093,7 @@
      "adresse": "44 RUE PAUL VALERY",
      "lat": 43.634821,
      "lon": 1.448443,
-     "distance_m": 404
+     "distance_m": 495
     },
     {
      "id": "2024-345531",
@@ -2807,7 +3106,7 @@
      "adresse": "27 CHE D'AUDIBERT",
      "lat": 43.636526,
      "lon": 1.439538,
-     "distance_m": 360
+     "distance_m": 453
     },
     {
      "id": "2024-344577",
@@ -2820,7 +3119,7 @@
      "adresse": "172 RUE EDMOND ROSTAND",
      "lat": 43.63925,
      "lon": 1.447123,
-     "distance_m": 393
+     "distance_m": 229
     },
     {
      "id": "2024-345196",
@@ -2833,7 +3132,7 @@
      "adresse": "10 RUE DES BOUQUETINS",
      "lat": 43.6408,
      "lon": 1.447744,
-     "distance_m": 563
+     "distance_m": 376
     },
     {
      "id": "2024-344920",
@@ -2846,7 +3145,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2024-345446",
@@ -2859,7 +3158,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2024-344992",
@@ -2872,7 +3171,7 @@
      "adresse": "66 RUE ERNEST RENAN",
      "lat": 43.633254,
      "lon": 1.445475,
-     "distance_m": 382
+     "distance_m": 565
     },
     {
      "id": "2024-345429",
@@ -2885,7 +3184,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
+     "distance_m": 161
     },
     {
      "id": "2024-344287",
@@ -2898,7 +3197,7 @@
      "adresse": "77 RUE ERNEST RENAN",
      "lat": 43.634532,
      "lon": 1.443522,
-     "distance_m": 225
+     "distance_m": 428
     },
     {
      "id": "2024-344590",
@@ -2911,7 +3210,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2024-344229",
@@ -2924,7 +3223,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-344817",
@@ -2937,7 +3236,7 @@
      "adresse": "2 CHE D'AUDIBERT",
      "lat": 43.637126,
      "lon": 1.443648,
-     "distance_m": 73
+     "distance_m": 151
     },
     {
      "id": "2024-343522",
@@ -2950,46 +3249,20 @@
      "adresse": "3 RUE DES BOUQUETINS",
      "lat": 43.641079,
      "lon": 1.445797,
-     "distance_m": 527
+     "distance_m": 324
     },
     {
-     "id": "2024-342732",
-     "date": "2024-07-26",
+     "id": "2024-344676",
+     "date": "2024-08-06",
      "type": "Appartement",
-     "surface": 62.0,
-     "pieces": 3,
-     "prix": 154000.0,
-     "prix_m2": 2484,
-     "adresse": "65 RUE ERNEST RENAN",
-     "lat": 43.632508,
-     "lon": 1.44361,
-     "distance_m": 447
-    },
-    {
-     "id": "2024-343494",
-     "date": "2024-07-26",
-     "type": "Appartement",
-     "surface": 59.0,
-     "pieces": 3,
-     "prix": 144100.0,
-     "prix_m2": 2442,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
-    },
-    {
-     "id": "2024-343218",
-     "date": "2024-07-25",
-     "type": "Appartement",
-     "surface": 57.0,
-     "pieces": 3,
-     "prix": 129000.0,
-     "prix_m2": 2263,
-     "adresse": "122 CHE DE LANUSSE",
-     "lat": 43.635674,
-     "lon": 1.45116,
-     "distance_m": 583
+     "surface": 73.0,
+     "pieces": 4,
+     "prix": 229060.0,
+     "prix_m2": 3138,
+     "adresse": "9 RUE DURAND",
+     "lat": 43.64253,
+     "lon": 1.44847,
+     "distance_m": 564
     },
     {
      "id": "2024-342257",
@@ -3002,7 +3275,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2024-341929",
@@ -3015,7 +3288,7 @@
      "adresse": "85 RUE ERNEST RENAN",
      "lat": 43.63511,
      "lon": 1.443529,
-     "distance_m": 162
+     "distance_m": 365
     },
     {
      "id": "2024-343485",
@@ -3028,7 +3301,7 @@
      "adresse": "122 RTE DE LAUNAGUET",
      "lat": 43.636931,
      "lon": 1.439596,
-     "distance_m": 358
+     "distance_m": 431
     },
     {
      "id": "2024-341575",
@@ -3041,7 +3314,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2024-341517",
@@ -3054,7 +3327,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
+     "distance_m": 161
     },
     {
      "id": "2024-342459",
@@ -3067,7 +3340,7 @@
      "adresse": "28 IMP VITRY",
      "lat": 43.633844,
      "lon": 1.441376,
-     "distance_m": 366
+     "distance_m": 559
     },
     {
      "id": "2024-340727",
@@ -3080,7 +3353,20 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
+    },
+    {
+     "id": "2024-341859",
+     "date": "2024-06-24",
+     "type": "Appartement",
+     "surface": 61.0,
+     "pieces": 3,
+     "prix": 135000.0,
+     "prix_m2": 2213,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
     },
     {
      "id": "2024-341296",
@@ -3093,7 +3379,7 @@
      "adresse": "160 RUE EDMOND ROSTAND",
      "lat": 43.6403,
      "lon": 1.447976,
-     "distance_m": 528
+     "distance_m": 351
     },
     {
      "id": "2024-340614",
@@ -3106,7 +3392,7 @@
      "adresse": "4 RUE DES CHAMOIS",
      "lat": 43.638877,
      "lon": 1.443761,
-     "distance_m": 263
+     "distance_m": 93
     },
     {
      "id": "2024-340770",
@@ -3119,7 +3405,7 @@
      "adresse": "190 RUE EDMOND ROSTAND",
      "lat": 43.637509,
      "lon": 1.446276,
-     "distance_m": 213
+     "distance_m": 161
     },
     {
      "id": "2024-340886",
@@ -3132,7 +3418,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-341199",
@@ -3145,7 +3431,7 @@
      "adresse": "172 RUE EDMOND ROSTAND",
      "lat": 43.63925,
      "lon": 1.447123,
-     "distance_m": 393
+     "distance_m": 229
     },
     {
      "id": "2024-340828",
@@ -3158,7 +3444,7 @@
      "adresse": "4 RUE DES CHAMOIS",
      "lat": 43.638877,
      "lon": 1.443761,
-     "distance_m": 263
+     "distance_m": 93
     },
     {
      "id": "2024-340257",
@@ -3171,7 +3457,7 @@
      "adresse": "71 RUE ERNEST RENAN",
      "lat": 43.633273,
      "lon": 1.442522,
-     "distance_m": 381
+     "distance_m": 583
     },
     {
      "id": "2024-340382",
@@ -3184,20 +3470,7 @@
      "adresse": "12 RUE DES BOUQUETINS",
      "lat": 43.6408,
      "lon": 1.447744,
-     "distance_m": 563
-    },
-    {
-     "id": "2024-340405",
-     "date": "2024-06-14",
-     "type": "Appartement",
-     "surface": 32.0,
-     "pieces": 2,
-     "prix": 90000.0,
-     "prix_m2": 2812,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "distance_m": 376
     },
     {
      "id": "2024-340440",
@@ -3210,7 +3483,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2024-340622",
@@ -3223,7 +3496,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-340491",
@@ -3236,7 +3509,20 @@
      "adresse": "23 CHE D'AUDIBERT",
      "lat": 43.636526,
      "lon": 1.439538,
-     "distance_m": 360
+     "distance_m": 453
+    },
+    {
+     "id": "2024-341581",
+     "date": "2024-06-07",
+     "type": "Appartement",
+     "surface": 63.0,
+     "pieces": 3,
+     "prix": 133500.0,
+     "prix_m2": 2119,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2024-339666",
@@ -3249,7 +3535,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.633486,
      "lon": 1.444292,
-     "distance_m": 338
+     "distance_m": 536
     },
     {
      "id": "2024-340577",
@@ -3262,7 +3548,20 @@
      "adresse": "7 RUE VIOLETTE SZABO",
      "lat": 43.638262,
      "lon": 1.441058,
-     "distance_m": 306
+     "distance_m": 285
+    },
+    {
+     "id": "2024-340466",
+     "date": "2024-05-27",
+     "type": "Appartement",
+     "surface": 45.0,
+     "pieces": 2,
+     "prix": 115000.0,
+     "prix_m2": 2556,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
     },
     {
      "id": "2024-339530",
@@ -3275,7 +3574,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2024-339953",
@@ -3288,7 +3587,20 @@
      "adresse": "37 RUE PAUL VALERY",
      "lat": 43.634904,
      "lon": 1.447723,
-     "distance_m": 349
+     "distance_m": 454
+    },
+    {
+     "id": "2024-339725",
+     "date": "2024-05-22",
+     "type": "Appartement",
+     "surface": 62.0,
+     "pieces": 3,
+     "prix": 130700.0,
+     "prix_m2": 2108,
+     "adresse": "61 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.639728,
+     "lon": 1.451601,
+     "distance_m": 585
     },
     {
      "id": "2024-339818",
@@ -3301,7 +3613,7 @@
      "adresse": "163 CHE DE LANUSSE",
      "lat": 43.63582,
      "lon": 1.445808,
-     "distance_m": 164
+     "distance_m": 292
     },
     {
      "id": "2024-339249",
@@ -3314,7 +3626,7 @@
      "adresse": "149 RUE EDMOND ROSTAND",
      "lat": 43.639566,
      "lon": 1.448462,
-     "distance_m": 493
+     "distance_m": 341
     },
     {
      "id": "2024-338850",
@@ -3327,7 +3639,7 @@
      "adresse": "155 RUE EDMOND ROSTAND",
      "lat": 43.639282,
      "lon": 1.448016,
-     "distance_m": 445
+     "distance_m": 296
     },
     {
      "id": "2024-339909",
@@ -3340,7 +3652,7 @@
      "adresse": "6 RUE DES BOUQUETINS",
      "lat": 43.639489,
      "lon": 1.446768,
-     "distance_m": 398
+     "distance_m": 219
     },
     {
      "id": "2024-338713",
@@ -3353,7 +3665,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-338917",
@@ -3366,7 +3678,20 @@
      "adresse": "64 RUE ERNEST RENAN",
      "lat": 43.632998,
      "lon": 1.443968,
-     "distance_m": 392
+     "distance_m": 592
+    },
+    {
+     "id": "2024-338400",
+     "date": "2024-04-29",
+     "type": "Appartement",
+     "surface": 42.0,
+     "pieces": 2,
+     "prix": 101648.0,
+     "prix_m2": 2420,
+     "adresse": "6 RUE SAINTE NATHALIE",
+     "lat": 43.63888,
+     "lon": 1.451579,
+     "distance_m": 565
     },
     {
      "id": "2024-337955",
@@ -3379,7 +3704,20 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
+    },
+    {
+     "id": "2024-337837",
+     "date": "2024-04-23",
+     "type": "Appartement",
+     "surface": 42.0,
+     "pieces": 2,
+     "prix": 106402.0,
+     "prix_m2": 2533,
+     "adresse": "67 AV MAURICE BOURGES-MAUNOURY",
+     "lat": 43.640771,
+     "lon": 1.450345,
+     "distance_m": 538
     },
     {
      "id": "2024-338131",
@@ -3392,7 +3730,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
     },
     {
      "id": "2024-338156",
@@ -3405,7 +3743,7 @@
      "adresse": "172 RUE EDMOND ROSTAND",
      "lat": 43.63925,
      "lon": 1.447123,
-     "distance_m": 393
+     "distance_m": 229
     },
     {
      "id": "2024-338681",
@@ -3418,7 +3756,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2024-337849",
@@ -3431,7 +3769,7 @@
      "adresse": "149 RUE EDMOND ROSTAND",
      "lat": 43.639566,
      "lon": 1.448462,
-     "distance_m": 493
+     "distance_m": 341
     },
     {
      "id": "2024-337597",
@@ -3444,7 +3782,7 @@
      "adresse": "34 RUE PAUL VALERY",
      "lat": 43.634043,
      "lon": 1.448625,
-     "distance_m": 463
+     "distance_m": 574
     },
     {
      "id": "2024-337545",
@@ -3457,7 +3795,7 @@
      "adresse": "126 CHE DE LANUSSE",
      "lat": 43.635847,
      "lon": 1.450815,
-     "distance_m": 553
+     "distance_m": 570
     },
     {
      "id": "2024-338454",
@@ -3470,7 +3808,7 @@
      "adresse": "75 RUE ERNEST RENAN",
      "lat": 43.633904,
      "lon": 1.4428,
-     "distance_m": 307
+     "distance_m": 510
     },
     {
      "id": "2024-337630",
@@ -3483,7 +3821,20 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
+    },
+    {
+     "id": "2024-336874",
+     "date": "2024-03-29",
+     "type": "Appartement",
+     "surface": 61.0,
+     "pieces": 3,
+     "prix": 137000.0,
+     "prix_m2": 2246,
+     "adresse": "139 RUE EDMOND ROSTAND",
+     "lat": 43.640758,
+     "lon": 1.44914,
+     "distance_m": 456
     },
     {
      "id": "2024-336735",
@@ -3496,7 +3847,7 @@
      "adresse": "70 RUE ERNEST RENAN",
      "lat": 43.63419,
      "lon": 1.444008,
-     "distance_m": 259
+     "distance_m": 459
     },
     {
      "id": "2024-337197",
@@ -3509,7 +3860,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-336642",
@@ -3522,7 +3873,7 @@
      "adresse": "44 RUE PAUL VALERY",
      "lat": 43.634821,
      "lon": 1.448443,
-     "distance_m": 404
+     "distance_m": 495
     },
     {
      "id": "2024-336851",
@@ -3535,20 +3886,7 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
-    },
-    {
-     "id": "2024-337023",
-     "date": "2024-03-18",
-     "type": "Appartement",
-     "surface": 62.0,
-     "pieces": 3,
-     "prix": 167000.0,
-     "prix_m2": 2694,
-     "adresse": "21 AV MAURICE BOURGES-MAUNOURY",
-     "lat": 43.633274,
-     "lon": 1.449898,
-     "distance_m": 596
+     "distance_m": 158
     },
     {
      "id": "2024-336548",
@@ -3561,20 +3899,7 @@
      "adresse": "40 RUE PAUL VALERY",
      "lat": 43.634501,
      "lon": 1.448874,
-     "distance_m": 451
-    },
-    {
-     "id": "2024-336604",
-     "date": "2024-03-12",
-     "type": "Appartement",
-     "surface": 32.0,
-     "pieces": 2,
-     "prix": 128250.0,
-     "prix_m2": 4008,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
+     "distance_m": 545
     },
     {
      "id": "2024-336029",
@@ -3587,7 +3912,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2024-336079",
@@ -3600,7 +3925,20 @@
      "adresse": "4 RUE DES BOUQUETINS",
      "lat": 43.639641,
      "lon": 1.44526,
-     "distance_m": 361
+     "distance_m": 158
+    },
+    {
+     "id": "2024-336953",
+     "date": "2024-03-07",
+     "type": "Appartement",
+     "surface": 69.0,
+     "pieces": 3,
+     "prix": 101600.0,
+     "prix_m2": 1472,
+     "adresse": "1 RUE VAN DYCK",
+     "lat": 43.641063,
+     "lon": 1.439553,
+     "distance_m": 509
     },
     {
      "id": "2024-336351",
@@ -3613,7 +3951,7 @@
      "adresse": "68 RUE ERNEST RENAN",
      "lat": 43.63372,
      "lon": 1.444554,
-     "distance_m": 315
+     "distance_m": 509
     },
     {
      "id": "2024-336503",
@@ -3626,7 +3964,7 @@
      "adresse": "145 RUE EDMOND ROSTAND",
      "lat": 43.640354,
      "lon": 1.448859,
-     "distance_m": 578
+     "distance_m": 412
     },
     {
      "id": "2024-335688",
@@ -3639,7 +3977,7 @@
      "adresse": "66 RUE ERNEST RENAN",
      "lat": 43.633254,
      "lon": 1.445475,
-     "distance_m": 382
+     "distance_m": 565
     },
     {
      "id": "2024-335381",
@@ -3652,7 +3990,7 @@
      "adresse": "151 CHE DE LANUSSE",
      "lat": 43.635844,
      "lon": 1.446546,
-     "distance_m": 218
+     "distance_m": 315
     },
     {
      "id": "2024-335726",
@@ -3665,7 +4003,20 @@
      "adresse": "125 CHE DE LANUSSE",
      "lat": 43.635618,
      "lon": 1.450171,
-     "distance_m": 506
+     "distance_m": 538
+    },
+    {
+     "id": "2024-336302",
+     "date": "2024-02-16",
+     "type": "Appartement",
+     "surface": 69.0,
+     "pieces": 3,
+     "prix": 110000.0,
+     "prix_m2": 1594,
+     "adresse": "1 RUE VAN DYCK",
+     "lat": 43.641063,
+     "lon": 1.439553,
+     "distance_m": 509
     },
     {
      "id": "2024-334859",
@@ -3678,358 +4029,7 @@
      "adresse": "27 CHE D'AUDIBERT",
      "lat": 43.636526,
      "lon": 1.439538,
-     "distance_m": 360
-    },
-    {
-     "id": "2024-335378",
-     "date": "2024-02-09",
-     "type": "Appartement",
-     "surface": 60.0,
-     "pieces": 3,
-     "prix": 127000.0,
-     "prix_m2": 2117,
-     "adresse": "46 RUE PAUL VALERY",
-     "lat": 43.635306,
-     "lon": 1.448701,
-     "distance_m": 401
-    },
-    {
-     "id": "2024-334896",
-     "date": "2024-02-08",
-     "type": "Appartement",
-     "surface": 31.0,
-     "pieces": 1,
-     "prix": 60550.0,
-     "prix_m2": 1953,
-     "adresse": "2 CHE D'AUDIBERT",
-     "lat": 43.637126,
-     "lon": 1.443648,
-     "distance_m": 73
-    },
-    {
-     "id": "2024-335341",
-     "date": "2024-02-06",
-     "type": "Appartement",
-     "surface": 60.0,
-     "pieces": 3,
-     "prix": 142200.0,
-     "prix_m2": 2370,
-     "adresse": "71 RUE ERNEST RENAN",
-     "lat": 43.633273,
-     "lon": 1.442522,
-     "distance_m": 381
-    },
-    {
-     "id": "2024-335753",
-     "date": "2024-02-06",
-     "type": "Appartement",
-     "surface": 67.0,
-     "pieces": 3,
-     "prix": 121660.0,
-     "prix_m2": 1816,
-     "adresse": "25 CHE DU SEMINAIRE",
-     "lat": 43.638699,
-     "lon": 1.437906,
-     "distance_m": 548
-    },
-    {
-     "id": "2024-334965",
-     "date": "2024-02-05",
-     "type": "Appartement",
-     "surface": 67.0,
-     "pieces": 3,
-     "prix": 157000.0,
-     "prix_m2": 2343,
-     "adresse": "172 RUE EDMOND ROSTAND",
-     "lat": 43.638822,
-     "lon": 1.447273,
-     "distance_m": 367
-    },
-    {
-     "id": "2024-335178",
-     "date": "2024-01-26",
-     "type": "Appartement",
-     "surface": 59.0,
-     "pieces": 3,
-     "prix": 146200.0,
-     "prix_m2": 2478,
-     "adresse": "30 RUE PAUL VALERY",
-     "lat": 43.63372,
-     "lon": 1.448367,
-     "distance_m": 469
-    },
-    {
-     "id": "2024-335147",
-     "date": "2024-01-24",
-     "type": "Appartement",
-     "surface": 39.0,
-     "pieces": 2,
-     "prix": 103500.0,
-     "prix_m2": 2654,
-     "adresse": "6 RUE DES BOUQUETINS",
-     "lat": 43.639489,
-     "lon": 1.446768,
-     "distance_m": 398
-    },
-    {
-     "id": "2024-334785",
-     "date": "2024-01-18",
-     "type": "Appartement",
-     "surface": 36.0,
-     "pieces": 2,
-     "prix": 92000.0,
-     "prix_m2": 2556,
-     "adresse": "68 RUE ERNEST RENAN",
-     "lat": 43.63372,
-     "lon": 1.444554,
-     "distance_m": 315
-    },
-    {
-     "id": "2024-334008",
-     "date": "2024-01-15",
-     "type": "Appartement",
-     "surface": 29.0,
-     "pieces": 1,
-     "prix": 76000.0,
-     "prix_m2": 2621,
-     "adresse": "151 CHE DE LANUSSE",
-     "lat": 43.635844,
-     "lon": 1.446546,
-     "distance_m": 218
-    },
-    {
-     "id": "2024-334885",
-     "date": "2024-01-15",
-     "type": "Appartement",
-     "surface": 65.0,
-     "pieces": 3,
-     "prix": 131560.0,
-     "prix_m2": 2024,
-     "adresse": "40 RUE PAUL VALERY",
-     "lat": 43.634501,
-     "lon": 1.448874,
-     "distance_m": 451
-    },
-    {
-     "id": "2024-334801",
-     "date": "2024-01-11",
-     "type": "Appartement",
-     "surface": 64.0,
-     "pieces": 3,
-     "prix": 137250.0,
-     "prix_m2": 2145,
-     "adresse": "127 RTE DE LAUNAGUET",
-     "lat": 43.638073,
-     "lon": 1.438195,
-     "distance_m": 499
-    },
-    {
-     "id": "2024-334101",
-     "date": "2024-01-10",
-     "type": "Appartement",
-     "surface": 60.0,
-     "pieces": 3,
-     "prix": 140000.0,
-     "prix_m2": 2333,
-     "adresse": "12 RUE DES BOUQUETINS",
-     "lat": 43.6408,
-     "lon": 1.447744,
-     "distance_m": 563
-    },
-    {
-     "id": "2024-333936",
-     "date": "2024-01-05",
-     "type": "Appartement",
-     "surface": 52.0,
-     "pieces": 3,
-     "prix": 166250.0,
-     "prix_m2": 3197,
-     "adresse": "5 RUE PAUL VALERY",
-     "lat": 43.632702,
-     "lon": 1.4459,
-     "distance_m": 451
-    },
-    {
-     "id": "2024-333963",
-     "date": "2024-01-02",
-     "type": "Appartement",
-     "surface": 62.0,
-     "pieces": 3,
-     "prix": 117000.0,
-     "prix_m2": 1887,
-     "adresse": "46 RUE PAUL VALERY",
-     "lat": 43.635306,
-     "lon": 1.448701,
-     "distance_m": 401
-    },
-    {
-     "id": "2023-391884",
-     "date": "2023-12-29",
-     "type": "Appartement",
-     "surface": 43.0,
-     "pieces": 2,
-     "prix": 100925.93,
-     "prix_m2": 2347,
-     "adresse": "85 RUE ERNEST RENAN",
-     "lat": 43.63511,
-     "lon": 1.443529,
-     "distance_m": 162
-    },
-    {
-     "id": "2023-391949",
-     "date": "2023-12-27",
-     "type": "Appartement",
-     "surface": 43.0,
-     "pieces": 2,
-     "prix": 110000.0,
-     "prix_m2": 2558,
-     "adresse": "46 RUE PAUL VALERY",
-     "lat": 43.635306,
-     "lon": 1.448701,
-     "distance_m": 401
-    },
-    {
-     "id": "2023-390596",
-     "date": "2023-12-05",
-     "type": "Appartement",
-     "surface": 54.0,
-     "pieces": 3,
-     "prix": 142000.0,
-     "prix_m2": 2630,
-     "adresse": "77 RUE ERNEST RENAN",
-     "lat": 43.634532,
-     "lon": 1.443522,
-     "distance_m": 225
-    },
-    {
-     "id": "2023-390125",
-     "date": "2023-12-01",
-     "type": "Appartement",
-     "surface": 71.0,
-     "pieces": 3,
-     "prix": 150000.0,
-     "prix_m2": 2113,
-     "adresse": "160 RUE EDMOND ROSTAND",
-     "lat": 43.6403,
-     "lon": 1.447976,
-     "distance_m": 528
-    },
-    {
-     "id": "2023-390013",
-     "date": "2023-11-30",
-     "type": "Appartement",
-     "surface": 67.0,
-     "pieces": 4,
-     "prix": 85000.0,
-     "prix_m2": 1269,
-     "adresse": "25 CHE D'AUDIBERT",
-     "lat": 43.636526,
-     "lon": 1.439538,
-     "distance_m": 360
-    },
-    {
-     "id": "2023-390017",
-     "date": "2023-11-30",
-     "type": "Appartement",
-     "surface": 38.0,
-     "pieces": 2,
-     "prix": 98500.0,
-     "prix_m2": 2592,
-     "adresse": "75 RUE ERNEST RENAN",
-     "lat": 43.633904,
-     "lon": 1.4428,
-     "distance_m": 307
-    },
-    {
-     "id": "2023-389780",
-     "date": "2023-11-24",
-     "type": "Appartement",
-     "surface": 55.0,
-     "pieces": 3,
-     "prix": 126316.0,
-     "prix_m2": 2297,
-     "adresse": "68 RUE ERNEST RENAN",
-     "lat": 43.63372,
-     "lon": 1.444554,
-     "distance_m": 315
-    },
-    {
-     "id": "2023-389310",
-     "date": "2023-11-16",
-     "type": "Appartement",
-     "surface": 66.0,
-     "pieces": 3,
-     "prix": 135000.0,
-     "prix_m2": 2045,
-     "adresse": "160 RUE EDMOND ROSTAND",
-     "lat": 43.6403,
-     "lon": 1.447976,
-     "distance_m": 528
-    },
-    {
-     "id": "2023-389512",
-     "date": "2023-11-16",
-     "type": "Appartement",
-     "surface": 38.0,
-     "pieces": 2,
-     "prix": 108500.0,
-     "prix_m2": 2855,
-     "adresse": "41 RUE PAUL VALERY",
-     "lat": 43.63526,
-     "lon": 1.44778,
-     "distance_m": 334
-    },
-    {
-     "id": "2023-389280",
-     "date": "2023-11-14",
-     "type": "Appartement",
-     "surface": 34.0,
-     "pieces": 2,
-     "prix": 95000.0,
-     "prix_m2": 2794,
-     "adresse": "75 RUE ERNEST RENAN",
-     "lat": 43.633904,
-     "lon": 1.4428,
-     "distance_m": 307
-    },
-    {
-     "id": "2023-389449",
-     "date": "2023-11-13",
-     "type": "Appartement",
-     "surface": 52.0,
-     "pieces": 3,
-     "prix": 134000.0,
-     "prix_m2": 2577,
-     "adresse": "68 RUE ERNEST RENAN",
-     "lat": 43.63372,
-     "lon": 1.444554,
-     "distance_m": 315
-    },
-    {
-     "id": "2023-389984",
-     "date": "2023-11-13",
-     "type": "Appartement",
-     "surface": 49.0,
-     "pieces": 3,
-     "prix": 147600.0,
-     "prix_m2": 3012,
-     "adresse": "77 RUE ERNEST RENAN",
-     "lat": 43.634532,
-     "lon": 1.443522,
-     "distance_m": 225
-    },
-    {
-     "id": "2023-388392",
-     "date": "2023-11-07",
-     "type": "Appartement",
-     "surface": 46.0,
-     "pieces": 2,
-     "prix": 130000.0,
-     "prix_m2": 2826,
-     "adresse": "63 RUE ERNEST RENAN",
-     "lat": 43.632449,
-     "lon": 1.44304,
-     "distance_m": 460
+     "distance_m": 453
     }
    ],
    "sources": [
@@ -4051,48 +4051,48 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "mis_a_jour": "2026-12-20T15:57:09+00:00",
    "type": "pages",
    "pages": [],
    "items": [],
    "erreurs": [
-    "Toulouse Métropole — Trois-Cocus, cultivons la ville : HTTPStatusError"
+    "Toulouse Métropole — Trois-Cocus, cultivons la ville : HTTP 403"
    ],
    "statut": "partiel"
   },
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "mis_a_jour": "2026-12-20T15:57:09+00:00",
    "type": "pages",
    "pages": [],
    "items": [],
    "erreurs": [
-    "Toulouse Métropole — chantier de la ligne C : HTTPStatusError"
+    "Toulouse Métropole — chantier de la ligne C : HTTP 403"
    ],
    "statut": "partiel"
   },
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "mis_a_jour": "2026-12-20T15:57:09+00:00",
    "type": "pages",
    "pages": [],
    "items": [],
    "erreurs": [
-    "Toulouse — actualités des conseils : HTTPStatusError"
+    "Toulouse — actualités des conseils : HTTP 403"
    ],
    "statut": "partiel"
   },
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "mis_a_jour": "2026-12-20T15:57:09+00:00",
    "type": "pages",
    "pages": [],
    "items": [],
    "erreurs": [
-    "PLUi-H approuvé le 18 décembre 2025 : HTTPStatusError"
+    "PLUi-H approuvé le 18 décembre 2025 : HTTP 403"
    ],
    "statut": "partiel"
   }
