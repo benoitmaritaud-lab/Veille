@@ -133,3 +133,16 @@ onglets:
         filtre_liens: "primopierre"
         # Liens techniques et formulaires sans intérêt pour la veille.
         exclure_liens: "p_p_id=|update_language|mandat"
+
+      - id: collectif-cap
+        titre: Procédure du Collectif Arkéa Primonial (CAP)
+        type: pages
+        pages:
+          - nom: Collectif CAP — site du collectif
+            url: https://www.collectif-cap.fr/
+          - nom: Collectif CAP — le collectif
+            url: https://www.collectif-cap.fr/le-collectif
+          - nom: Google Actualités — Collectif Arkéa Primonial
+            url: https://news.google.com/rss/search?q=%22Collectif+Ark%C3%A9a+Primonial%22+OR+%22collectif-cap%22+OR+%22plainte+Ark%C3%A9a%22&hl=fr&gl=FR&ceid=FR:fr
+        filtre_liens: "collectif|plainte|ark[ée]a|primonial|d[ée]cryptage"
+        exclure_liens: "contact|mentions|confidentialit"

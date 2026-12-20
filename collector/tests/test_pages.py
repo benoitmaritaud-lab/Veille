@@ -65,3 +65,13 @@ def test_pdf_avec_suffixe_et_exclusion():
     sujet = {"pages": [{"nom": "Gestion", "url": "https://scpi.fr/p"}], "filtre_liens": "documents", "exclure_liens": "mandat"}
     r = pages.collecter(http_avec(html), sujet, {}, today=date(2026, 11, 12))
     assert [(i["titre"], i["pdf"]) for i in r["items"]] == [("Bulletin 3T 2026", True)]
+
+
+def test_date_document():
+    from veille.pages import date_document
+    assert date_document("Procès-verbal CM du 05-02-2025", "x") == "2025-02-05"
+    assert date_document("Ordre du jour conseil municipal du mercredi 19 mars 2025", "x") == "2025-03-19"
+    assert date_document("ojcm", "https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-01/ojcm_06_02_2026.pdf") == "2026-02-06"
+    assert date_document("PV", "https://gpge.fr/app/uploads/1/2026/04/CT2026.04.14_PV-.pdf") == "2026-04-14"
+    assert date_document("Rapport", "https://x.fr/files/2026-10/rapport.pdf") == "2026-10"
+    assert date_document("Statuts", "https://x.fr/documents/14836074/abc") is None

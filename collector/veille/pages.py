@@ -89,6 +89,36 @@ def extraire_liens(html: str, base_url: str, filtre: str | None) -> tuple[list[d
     return list(vus.values()), titre_page
 
 
+MOIS = {"janvier": 1, "fevrier": 2, "février": 2, "mars": 3, "avril": 4, "mai": 5, "juin": 6, "juillet": 7,
+        "aout": 8, "août": 8, "septembre": 9, "octobre": 10, "novembre": 11, "decembre": 12, "décembre": 12}
+_RE_JMA = re.compile(r"(?<!\d)(\d{1,2})[-_/. ](\d{1,2})[-_/. ](20\d{2})(?!\d)")
+_RE_AMJ = re.compile(r"(?<!\d)(20\d{2})[-_/.]?(\d{2})[-_/.]?(\d{2})(?!\d)")
+_RE_JMOIS = re.compile(r"(?<!\d)(\d{1,2})(?:er)?\s+(" + "|".join(MOIS) + r")\s+(20\d{2})", re.I)
+_RE_AM = re.compile(r"/(20\d{2})-(\d{2})/")  # dossiers mensuels (…/files/2026-10/…)
+
+
+def date_document(titre: str, url: str) -> str | None:
+    """Devine la date d'un document d'après son titre ou son adresse (ex. « CM du 05-02-2025 »)."""
+    from urllib.parse import unquote
+    for texte in (titre, unquote(url)):
+        for motif, ordre in ((_RE_JMOIS, "jma_mois"), (_RE_JMA, "jma"), (_RE_AMJ, "amj")):
+            for m in motif.finditer(texte):
+                try:
+                    if ordre == "jma_mois":
+                        d = date(int(m[3]), MOIS[m[2].lower()], int(m[1]))
+                    elif ordre == "jma":
+                        d = date(int(m[3]), int(m[2]), int(m[1]))
+                    else:
+                        d = date(int(m[1]), int(m[2]), int(m[3]))
+                    return d.isoformat()
+                except ValueError:
+                    continue
+    m = _RE_AM.search(url)
+    if m and 1 <= int(m[2]) <= 12:
+        return f"{m[1]}-{m[2]}-01"[:7]
+    return None
+
+
 def _urls_page(page: dict, today: date) -> list[str]:
     url = page["url"]
     if "{annee}" in url:
@@ -144,12 +174,14 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
                         l["groupe"] = sous["titre"]
                     liens.extend(sous_liens)
 
-            empreinte = hashlib.sha256(r.text.encode()).hexdigest()[:16]
+            # Empreinte du texte visible (et non du HTML brut, dont les jetons changent à chaque visite).
+            texte = r.text if est_flux(r.text) else _texte_principal(BeautifulSoup(r.text, "html.parser"))
+            empreinte = hashlib.sha256(texte.encode()).hexdigest()[:16]
             ancienne = pages_etat.get(url, {})
             modifiee_le = ancienne.get("modifiee_le")
-            if ancienne.get("empreinte") != empreinte:
-                modifiee_le = None if premier_passage or not ancienne else today.isoformat()
-            pages_etat[url] = {"empreinte": empreinte, "modifiee_le": modifiee_le}
+            if ancienne.get("empreinte") != empreinte and ancienne.get("v") == 2:
+                modifiee_le = None if premier_passage else today.isoformat()
+            pages_etat[url] = {"empreinte": empreinte, "modifiee_le": modifiee_le, "v": 2}
             pages_out.append({"nom": page["nom"], "url": url, "titre": titre, "modifiee_le": modifiee_le})
 
             for l in liens:
@@ -158,10 +190,14 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
                     vu = "initial" if premier_passage else today.isoformat()
                     connus[l["url"]] = vu
                 nouveau = vu != "initial" and (today - date.fromisoformat(vu)).days <= NOUVEAU_JOURS
+                if not l.get("publie_le"):
+                    d = date_document(l["titre"], l["url"])
+                    if d:
+                        l["date_doc"] = d
                 items.append({**l, "source": page["nom"], "vu_le": None if vu == "initial" else vu, "nouveau": nouveau})
 
     dedup: dict[str, dict] = {}
     for it in items:
         dedup.setdefault(it["url"], it)
-    tri = sorted(dedup.values(), key=lambda i: (i.get("publie_le") or i["vu_le"] or "", i["titre"]), reverse=True)
+    tri = sorted(dedup.values(), key=lambda i: (i["vu_le"] or "", i.get("publie_le") or i.get("date_doc") or "", i["titre"]), reverse=True)
     return {"type": "pages", "pages": pages_out, "items": tri[:200], "erreurs": erreurs}

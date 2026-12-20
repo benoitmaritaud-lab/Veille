@@ -11,6 +11,12 @@ export function fmtDate(iso: string | null | undefined): string {
   return d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'short', year: 'numeric' })
 }
 
+/** Date d'un document : jour complet, ou mois seul (« oct. 2026 ») si le jour est inconnu. */
+export function fmtDateDoc(iso: string): string {
+  if (iso.length === 7) return new Date(iso + '-15T12:00:00').toLocaleDateString('fr-FR', { month: 'short', year: 'numeric' })
+  return fmtDate(iso)
+}
+
 export function fmtPeriode(p: string): string {
   const [annee, s] = p.split('-')
   return `${s === 'S1' ? '1er' : '2e'} sem. ${annee}`
