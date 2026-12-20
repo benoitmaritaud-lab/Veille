@@ -87,11 +87,11 @@
   },
   "pages": {
    "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025": {
-    "empreinte": "c51323186b4070bb",
+    "empreinte": "30a823dc848993d2",
     "modifiee_le": "2026-12-20"
    },
    "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026": {
-    "empreinte": "b0da4951c55280c1",
+    "empreinte": "1b698a87f841a41d",
     "modifiee_le": "2026-12-20"
    }
   }
@@ -151,8 +151,12 @@
   },
   "pages": {
    "https://www.mairie-neuillyplaisance.com/services/urbanisme/": {
-    "empreinte": "2cab4c69516c7da7",
+    "empreinte": "58887be3595c3a19",
     "modifiee_le": "2026-12-20"
+   },
+   "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui": {
+    "empreinte": "a29540d7e49eeb78",
+    "modifiee_le": null
    }
   }
  },
