@@ -87,11 +87,11 @@
   },
   "pages": {
    "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025": {
-    "empreinte": "aa9b6c811258b5f1",
+    "empreinte": "cdb8edb4b2bbed38",
     "modifiee_le": "2026-12-20"
    },
    "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026": {
-    "empreinte": "cba79b8b559fb85e",
+    "empreinte": "d671f09c14162b41",
     "modifiee_le": "2026-12-20"
    }
   }
@@ -101,8 +101,60 @@
   "pages": {}
  },
  "neuilly-plaisance/plui": {
-  "liens": {},
-  "pages": {}
+  "liens": {
+   "https://www.mairie-neuillyplaisance.com/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/actualites/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/actualites/plan-de-circulation-les-noceens-ont-les-cartes-en-main": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/agenda": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/associations/devenir-benevole": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/infos-pratiques/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/infos-pratiques/emmenager-a-neuilly-plaisance": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/le-7eme-art-et-le-cinema-la-fauvette-/programme-cinema": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/mentions-legales": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/newsletter/modify": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/plan-du-site": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/art-culture/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/associations/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/demarches-administratives/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/economie/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/emploi/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/enfance-jeunesse/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/environnement/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/sante/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/securite/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/senior-solidarite/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/services/sport/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/aide?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/annuaire?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/cinema?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/education?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/restauration-scolaire?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/senior?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/sorties?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/tags/vacances?module=137": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/classement-sonore-des-infrastructures-des-transports-terrestres": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/faq": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/information-sur-les-risques-majeurs": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/infos-antennes-relais-5g": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/la-fibre-a-neuilly-plaisance": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/le-guichet-numerique-des-autorisations-d-urbanisme": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/le-reglement-local-de-publicite-intercommunal": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/rehabilitation-thermique-du-8-rue-paul-letombe": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/urbanisme/vos-demarches": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/vie-municipale/": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/vie-municipale/a-votre-ecoute": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/vie-municipale/contact": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/vie-municipale/partager-une-idee": "2026-12-20",
+   "https://www.mairie-neuillyplaisance.com/vie-municipale/plan-interactif": "2026-12-20"
+  },
+  "pages": {
+   "https://www.mairie-neuillyplaisance.com/services/urbanisme/": {
+    "empreinte": "8dac547d74036996",
+    "modifiee_le": null
+   }
+  }
  },
  "toulouse-trois-cocus/conseils": {
   "liens": {},
