@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-20T21:14:32+00:00",
+ "genere_le": "2026-12-20T21:17:36+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "mis_a_jour": "2026-12-20T21:17:36+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "mis_a_jour": "2026-12-20T21:17:36+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "mis_a_jour": "2026-12-20T21:17:36+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,20 +1599,20 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "mis_a_jour": "2026-12-20T21:17:36+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Mairie — conseils municipaux (dossier de l'année)",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
      "titre": "Conseils Municipaux 2026 | Ville de Neuilly-Plaisance",
-     "modifiee_le": "2026-12-20"
+     "modifiee_le": null
     },
     {
      "nom": "Mairie — conseils municipaux (dossier de l'année)",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025",
      "titre": "Conseils Municipaux 2025 | Ville de Neuilly-Plaisance",
-     "modifiee_le": "2026-12-20"
+     "modifiee_le": null
     },
     {
      "nom": "Grand Paris Grand Est — conseils de territoire (année)",
@@ -2394,7 +2394,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "mis_a_jour": "2026-12-20T21:17:36+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2408,13 +2408,13 @@
      "nom": "Mairie — urbanisme",
      "url": "https://www.mairie-neuillyplaisance.com/services/urbanisme/",
      "titre": "PLU de Neuilly Urbanisme & Démarches | Ville de Neuilly-Plaisance",
-     "modifiee_le": "2026-12-20"
+     "modifiee_le": null
     },
     {
      "nom": "Mairie — page PLUi",
      "url": "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui",
      "titre": "Urbanisme - Plan Local d’Urbanisme Intercommunal (PLUi) | Ville de Neuilly-Plaisance",
-     "modifiee_le": "2026-12-20"
+     "modifiee_le": null
     }
    ],
    "items": [
