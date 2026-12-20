@@ -18,7 +18,7 @@ QUARTIERS = [
 def ventes(centre, base_app, base_mai, rnd):
     out = []
     for k in range(120):
-        t = "Maison" if rnd.random() < 0.3 else "Appartement"
+        t = "Appartement"
         d = date(2021, 7, 1) + timedelta(days=rnd.randint(0, 1600))
         surf = rnd.randint(25, 90) if t == "Appartement" else rnd.randint(70, 140)
         m2 = round((base_app if t == "Appartement" else base_mai) * (1 + (d.year - 2021) * 0.01) * rnd.uniform(0.8, 1.2))
@@ -32,7 +32,7 @@ def ventes(centre, base_app, base_mai, rnd):
 def stats(vs):
     import statistics
     res = {}
-    for t in ("Appartement", "Maison"):
+    for t in ("Appartement",):
         x = [v for v in vs if v["type"] == t]
         sem = {}
         for v in x:

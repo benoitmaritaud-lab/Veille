@@ -23,7 +23,7 @@ function Tuile({ label, valeur, detail }: { label: string; valeur: string; detai
 export function CarteDvf({ s }: { s: SujetDvf }) {
   const [tout, setTout] = useState(false)
   if (s.statut === 'erreur' || !s.quartier) return <section className="card"><Entete s={s} /><p className="muted">{s.erreur}</p></section>
-  const types: TypeLogement[] = ['Appartement', 'Maison']
+  const types: TypeLogement[] = ['Appartement']
   const ventes = s.ventes ?? []
   const visibles = tout ? ventes : ventes.slice(0, 8)
   return (
@@ -31,7 +31,7 @@ export function CarteDvf({ s }: { s: SujetDvf }) {
       <Entete s={s} extra={<>Dernière vente connue : {fmtDate(s.derniere_vente)}</>} />
       <div className="tiles">
         {types.map(t => s.quartier![t].nombre > 0 && (
-          <Tuile key={t} label={`${t}s, médiane quartier`} valeur={fmtM2(s.quartier![t].mediane_m2)}
+          <Tuile key={t} label="Appartements, médiane du quartier" valeur={fmtM2(s.quartier![t].mediane_m2)}
             detail={`${s.quartier![t].nombre} ventes à moins de ${s.rayon_m} m · commune : ${fmtM2(s.commune?.[t].mediane_m2)}`} />
         ))}
       </div>
@@ -41,7 +41,6 @@ export function CarteDvf({ s }: { s: SujetDvf }) {
       <ul className="ventes">
         {visibles.map(v => (
           <li key={v.id}>
-            <span className={`tag ${v.type === 'Maison' ? 's2' : 's1'}`}>{v.type === 'Maison' ? 'Maison' : 'Appart.'}</span>
             <span className="v-main">{v.surface} m²{v.pieces ? ` · ${v.pieces} p.` : ''} · <strong>{fmtM2(v.prix_m2)}</strong></span>
             <span className="v-sub">{fmtEuros(v.prix)} · {v.adresse} · {fmtDate(v.date)}</span>
           </li>

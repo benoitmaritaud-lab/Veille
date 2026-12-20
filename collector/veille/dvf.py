@@ -18,6 +18,7 @@ import httpx
 GEO_DVF_URL = "https://files.data.gouv.fr/geo-dvf/latest/csv/{annee}/communes/{dep}/{insee}.csv"
 GEOCODE_URL = "https://data.geopf.fr/geocodage/search"
 TYPES_LOGEMENT = {"Appartement", "Maison"}
+TYPES_SUIVIS = {"Appartement"}  # seuls les appartements sont suivis
 PRIX_M2_MIN, PRIX_M2_MAX = 500, 25000
 
 
@@ -76,6 +77,8 @@ def parse_ventes(csv_text: str) -> list[Vente]:
         if len(locaux) != 1 or autres_bati:
             continue
         type_local, surface_s, pieces_s, _ = next(iter(locaux))
+        if type_local not in TYPES_SUIVIS:
+            continue
         surface, prix = _float(surface_s), _float(first.get("valeur_fonciere", ""))
         if not surface or surface < 9 or not prix:
             continue
@@ -111,7 +114,7 @@ def _mediane(vals: list[float]) -> int | None:
 
 def statistiques(ventes: list[Vente]) -> dict:
     par_type = {}
-    for t in sorted(TYPES_LOGEMENT):
+    for t in sorted(TYPES_SUIVIS):
         vs = [v for v in ventes if v.type == t]
         series: dict[str, list[float]] = {}
         for v in vs:

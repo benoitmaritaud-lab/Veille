@@ -8,7 +8,6 @@
   --grid: #ececec;
   --accent: #1f4e79;
   --series-1: #257de0;
-  --series-2: #f47230;
   --new: #fff4d6;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color: var(--text-primary);
@@ -26,7 +25,6 @@
     --grid: #2a2a2a;
     --accent: #8cb8e6;
     --series-1: #338ced;
-    --series-2: #e76624;
     --new: #3a3220;
   }
 }
@@ -65,15 +63,12 @@ a { color: var(--accent); }
 .legend { display: flex; gap: 14px; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 4px; }
 .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 5px; vertical-align: -1px; }
 .swatch.s1, .tag.s1 { background: var(--series-1); }
-.swatch.s2, .tag.s2 { background: var(--series-2); }
 .grid { stroke: var(--grid); stroke-width: 1; }
 .axis { fill: var(--text-secondary); font-size: 10px; }
 .crosshair { stroke: var(--text-secondary); stroke-width: 1; stroke-dasharray: 3 3; }
 .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .s1 .line { stroke: var(--series-1); }
-.s2 .line { stroke: var(--series-2); }
 .s1 .dot { fill: var(--series-1); stroke: var(--surface-1); stroke-width: 2; }
-.s2 .dot { fill: var(--series-2); stroke: var(--surface-1); stroke-width: 2; }
 .tooltip { position: absolute; top: 28px; transform: translateX(-50%); background: var(--surface-1); color: var(--text-primary);
   border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; font-size: 0.75rem; pointer-events: none;
   box-shadow: 0 2px 8px rgb(0 0 0 / 0.12); white-space: nowrap; }
@@ -84,7 +79,7 @@ a { color: var(--accent); }
 .carte { height: 260px; border-radius: 10px; margin-top: 12px; z-index: 0; }
 
 .ventes, .items { list-style: none; padding: 0; margin: 0; }
-.ventes li, .items li { display: grid; grid-template-columns: auto 1fr; column-gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); }
+.ventes li, .items li { display: grid; grid-template-columns: 1fr; column-gap: 8px; padding: 7px 0; border-bottom: 1px solid var(--border); }
 .items li { grid-template-columns: 1fr; }
 .items li.nouveau { background: var(--new); margin: 0 -14px; padding: 7px 14px; }
 .tag { color: #fff; border-radius: 6px; padding: 1px 6px; font-size: 0.7rem; font-weight: 600; grid-row: span 2; align-self: center; }

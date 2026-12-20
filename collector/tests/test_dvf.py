@@ -15,11 +15,16 @@ def test_vente_simple_appartement():
 
 def test_lignes_dupliquees_meme_logement_gardees():
     v = parse_ventes(csv(
-        "M2,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P2,Maison,100,5,2.5,48.86",
-        "M2,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P2,Maison,100,5,2.5,48.86",
+        "M2,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P2,Appartement,100,5,2.5,48.86",
+        "M2,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P2,Appartement,100,5,2.5,48.86",
         "M2,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P2,Dépendance,,,2.5,48.86",
     ))
     assert len(v) == 1 and v[0].prix_m2 == 4000
+
+
+def test_maisons_exclues():
+    v = parse_ventes(csv("M9,2025-04-01,1,Vente,400000,1,RUE A,93360,93049,P9,Maison,100,5,2.5,48.86"))
+    assert v == []
 
 
 def test_plusieurs_logements_ou_non_vente_exclus():

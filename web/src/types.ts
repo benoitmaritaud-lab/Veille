@@ -2,7 +2,7 @@ export interface Source { nom: string; url: string }
 
 export interface Semestre { periode: string; mediane_m2: number | null; nombre: number }
 export interface StatType { nombre: number; mediane_m2: number | null; par_semestre: Semestre[] }
-export type TypeLogement = 'Appartement' | 'Maison'
+export type TypeLogement = 'Appartement'
 
 export interface Vente {
   id: string; date: string; type: TypeLogement; surface: number; pieces: number | null

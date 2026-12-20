@@ -4,7 +4,6 @@ import { fmtM2, fmtPeriode } from './format'
 
 const SERIES: { type: TypeLogement; label: string; cls: string }[] = [
   { type: 'Appartement', label: 'Appartements', cls: 's1' },
-  { type: 'Maison', label: 'Maisons', cls: 's2' },
 ]
 
 const W = 360, H = 200, M = { t: 10, r: 10, b: 24, l: 44 }
@@ -31,12 +30,12 @@ export function PrixChart({ stats }: { stats: Record<TypeLogement, StatType> }) 
 
   return (
     <div className="chart">
-      <div className="legend" aria-hidden="true">
+      {SERIES.length > 1 && <div className="legend" aria-hidden="true">
         {SERIES.filter(s => stats[s.type]?.nombre).map(s => (
           <span key={s.type}><i className={`swatch ${s.cls}`} />{s.label}</span>
         ))}
-      </div>
-      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Évolution de la médiane du prix au m² par semestre"
+      </div>}
+      <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Évolution de la médiane du prix au m² des appartements par semestre"
         onMouseLeave={() => setSurvol(null)}>
         {tous.map(g => (
           <g key={g}>
