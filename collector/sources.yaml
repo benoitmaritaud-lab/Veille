@@ -143,6 +143,6 @@ onglets:
           - nom: Collectif CAP — le collectif
             url: https://www.collectif-cap.fr/le-collectif
           - nom: Google Actualités — Collectif Arkéa Primonial
-            url: https://news.google.com/rss/search?q=%22Collectif+Ark%C3%A9a+Primonial%22+OR+%22collectif-cap%22+OR+%22plainte+Ark%C3%A9a%22&hl=fr&gl=FR&ceid=FR:fr
-        filtre_liens: "collectif|plainte|ark[ée]a|primonial|d[ée]cryptage"
+            url: https://news.google.com/rss/search?q=%22Ark%C3%A9a+Primonial%22+OR+%22plainte+Ark%C3%A9a%22+OR+%22collectif-cap.fr%22&hl=fr&gl=FR&ceid=FR:fr
+        filtre_liens: "ark[ée]a|primonial|collectif-cap\\.fr"
         exclure_liens: "contact|mentions|confidentialit"
