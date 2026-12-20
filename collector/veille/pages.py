@@ -69,6 +69,9 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
                 if r.status_code == 404 and "{annee}" in page["url"]:
                     continue
                 r.raise_for_status()
+            except httpx.HTTPStatusError as e:
+                erreurs.append(f"{page['nom']} : HTTP {e.response.status_code}")
+                continue
             except httpx.HTTPError as e:
                 erreurs.append(f"{page['nom']} : {e.__class__.__name__}")
                 continue

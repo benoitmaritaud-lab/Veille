@@ -139,8 +139,11 @@ def geocode(http: httpx.Client, adresse: str) -> tuple[float, float]:
 
 def collecter(http: httpx.Client, quartier: dict, annees: int = 5, today: date | None = None) -> dict:
     today = today or date.today()
-    adresse = os.environ.get(quartier.get("adresse_secret", ""), "").strip() or quartier["adresse"]
-    lat, lon = geocode(http, adresse)
+    adresse = os.environ.get(quartier.get("adresse_secret", ""), "").strip()
+    if adresse:
+        lat, lon = geocode(http, adresse)
+    else:
+        lat, lon = quartier["centre_defaut"]
     rayon = quartier.get("rayon_m", 600)
     toutes: list[Vente] = []
     fichiers = []

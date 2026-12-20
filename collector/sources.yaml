@@ -7,9 +7,9 @@ quartiers:
   - id: neuilly-plaisance
     nom: Neuilly-Plaisance
     # L'adresse exacte est lue dans le secret GitHub ADRESSE_NEUILLY_PLAISANCE ;
-    # à défaut, le centre est la gare RER.
+    # à défaut, centre_defaut (la gare RER).
     adresse_secret: ADRESSE_NEUILLY_PLAISANCE
-    adresse: Gare de Neuilly-Plaisance, 93360 Neuilly-Plaisance
+    centre_defaut: [48.8626, 2.5082]   # gare RER A
     code_insee: "93049"
     departement: "93"
     rayon_m: 600
@@ -61,9 +61,9 @@ quartiers:
   - id: toulouse-trois-cocus
     nom: Toulouse · Trois-Cocus
     # Adresse exacte dans le secret GitHub ADRESSE_TOULOUSE_TROIS_COCUS ;
-    # à défaut, la place des Trois Cocus.
+    # à défaut, centre_defaut.
     adresse_secret: ADRESSE_TOULOUSE_TROIS_COCUS
-    adresse: Place des Trois Cocus, 31200 Toulouse
+    centre_defaut: [43.6383, 1.4446]   # place des Trois Cocus
     code_insee: "31555"
     departement: "31"
     rayon_m: 600
