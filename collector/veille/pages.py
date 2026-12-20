@@ -10,6 +10,8 @@ import httpx
 from bs4 import BeautifulSoup
 
 NOUVEAU_JOURS = 45
+# Codes renvoyés par les sites qui refusent les lectures automatiques.
+ACCES_REFUSE = {401, 403, 429}
 
 
 def _texte_principal(soup: BeautifulSoup) -> str:
@@ -70,7 +72,14 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
                     continue
                 r.raise_for_status()
             except httpx.HTTPStatusError as e:
-                erreurs.append(f"{page['nom']} : HTTP {e.response.status_code}")
+                code = e.response.status_code
+                if code in ACCES_REFUSE:
+                    # Le site bloque les robots : on garde la page comme lien à ouvrir à la main.
+                    pages_out.append({"nom": page["nom"], "url": url, "titre": page["nom"],
+                                      "modifiee_le": pages_etat.get(url, {}).get("modifiee_le"),
+                                      "acces_refuse": True})
+                else:
+                    erreurs.append(f"{page['nom']} : HTTP {code}")
                 continue
             except httpx.HTTPError as e:
                 erreurs.append(f"{page['nom']} : {e.__class__.__name__}")

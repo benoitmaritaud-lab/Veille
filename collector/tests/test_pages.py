@@ -36,3 +36,11 @@ def test_erreur_reseau_signalee_sans_planter():
     http = httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(503)))
     r = pages.collecter(http, SUJET, {}, today=date(2026, 3, 1))
     assert r["items"] == [] and r["erreurs"]
+
+
+def test_site_qui_refuse_les_robots_devient_un_lien_a_ouvrir():
+    http = httpx.Client(transport=httpx.MockTransport(lambda req: httpx.Response(403)))
+    r = pages.collecter(http, SUJET, {}, today=date(2026, 3, 1))
+    assert r["erreurs"] == []
+    assert r["pages"] == [{"nom": "Mairie", "url": "https://ville.fr/conseils", "titre": "Mairie",
+                           "modifiee_le": None, "acces_refuse": True}]

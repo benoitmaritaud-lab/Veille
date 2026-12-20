@@ -57,6 +57,8 @@ export function CartePages({ s }: { s: SujetPages }) {
   const items = s.items ?? []
   const nouveaux = items.filter(i => i.nouveau).length
   const visibles = tout ? items : items.slice(0, 10)
+  const refusees = (s.pages ?? []).filter(p => p.acces_refuse)
+  const lues = (s.pages ?? []).filter(p => !p.acces_refuse)
   return (
     <section className="card">
       <Entete s={s} extra={nouveaux > 0 ? <span className="badge">{nouveaux} nouveau{nouveaux > 1 ? 'x' : ''}</span> : null} />
@@ -72,11 +74,17 @@ export function CartePages({ s }: { s: SujetPages }) {
       </ul>
       {items.length > 10 && <button className="lien" onClick={() => setTout(!tout)}>{tout ? 'Voir moins' : `Voir les ${items.length} documents`}</button>}
       <div className="sources">
-        <span>Pages suivies :</span>
-        {(s.pages ?? []).map(p => (
+        {lues.length > 0 && <span>Pages suivies :</span>}
+        {lues.map(p => (
           <a key={p.url} href={p.url} target="_blank" rel="noreferrer">{p.nom}{p.modifiee_le ? ` (modifiée le ${fmtDate(p.modifiee_le)})` : ''}</a>
         ))}
       </div>
+      {refusees.length > 0 && (
+        <div className="sources">
+          <span>{refusees.length > 1 ? 'Ces sites bloquent' : 'Ce site bloque'} la lecture automatique, à ouvrir directement :</span>
+          {refusees.map(p => <a key={p.url} href={p.url} target="_blank" rel="noreferrer">{p.nom}</a>)}
+        </div>
+      )}
       {s.erreurs?.length ? <p className="note">⚠ {s.erreurs.join(' · ')}</p> : null}
     </section>
   )
