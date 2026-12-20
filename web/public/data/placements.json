@@ -1,31 +1,31 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-20T20:00:03+00:00",
+ "genere_le": "2026-12-20T20:03:08+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-20T20:00:03+00:00",
+   "mis_a_jour": "2026-12-20T20:03:08+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-20"
     },
     {
      "nom": "Praemia REIM — actualités",
      "url": "https://www.praemiareim.fr/media",
      "titre": "Actualités et espace presse | Praemia REIM France",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-20"
     },
     {
      "nom": "Google Actualités — Primopierre",
      "url": "https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr",
      "titre": "\"\"Primopierre\"\" - Google Actualités",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-20"
     }
    ],
    "items": [
@@ -192,17 +192,9 @@
      "nouveau": false
     },
     {
-     "titre": "scpi-primopierre?p_p_id=com_preim_portlet_fixed_capital_FixedCapitalPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=historicDownloadPDF&p_p_cacheability=cacheLevelPage",
-     "url": "https://www.praemiareim.fr/fr/scpi-primopierre?p_p_id=com_preim_portlet_fixed_capital_FixedCapitalPortlet&p_p_lifecycle=2&p_p_state=normal&p_p_mode=view&p_p_resource_id=historicDownloadPDF&p_p_cacheability=cacheLevelPage",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Statuts",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/2026+08+01+Primopierre+Statuts.pdf/75cbe25a-999a-c063-3d2d-1c63dde932f9?t=1786105480858",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -218,7 +210,7 @@
     {
      "titre": "Rapport annuel 2025",
      "url": "https://www.praemiareim.fr/documents/14836074/14836290/Primopierre+Rapport+Annuel+2025.pdf/32234cef-d9b6-60b3-9ad5-08bfa8420b37?t=1780564491137",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -226,7 +218,7 @@
     {
      "titre": "Rapport ISR",
      "url": "https://www.praemiareim.fr/documents/14836074/14836290/Rapport+ISR+Primopierre+2026_0626_VDEF.pdf/98ff6a4e-e58c-b826-e33c-4173379200af?t=1782836382956",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -264,57 +256,9 @@
      "nouveau": false
     },
     {
-     "titre": "PRIMOPIERRE Mandat de vente Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398034/PRIMOPIERRE Mandat de vente/dc0d642d-6725-1741-9157-5b627c95a8c3",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "PRIMOPIERRE Mandat d'achat - Personne Morale Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398038/PRIMOPIERRE Mandat d'achat - Personne Morale/27859641-8be8-f786-0dfb-ee562643182a",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "PRIMOPIERRE - Mandat d'achat - Personne Physique Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398036/PRIMOPIERRE - Mandat d'achat - Personne Physique/dc631e45-bbdd-40fa-23b6-9d52b2160104",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "PREIM PRIMOPIERRE Mandat Vente Modification Annulation Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398034/PREIM PRIMOPIERRE Mandat Vente Modification Annulation/9e08cab5-30cb-6a50-6046-82333cfa7559",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "PREIM PRIMOPIERRE Mandat Achat Modification Annulation Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398036/PREIM PRIMOPIERRE Mandat Achat Modification Annulation/b4d6ac31-be20-3e70-c9cc-07f6111fc3ea",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "PREIM PRIMOPIERRE Mandat Achat Modification Annulation Format : application/pdf • Date : 05/08/2026 Télécharger",
-     "url": "https://www.praemiareim.fr/documents/14836074/1099398038/PREIM PRIMOPIERRE Mandat Achat Modification Annulation/18f3d037-aca6-efc3-25c8-d4360d52ef3e",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Note d'information",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/2026+08+01+PRIMOPIERRE+Note+d+information+v1c.pdf/9f7ca363-89d3-c809-5bda-e0990c3bea00?t=1786105513135",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -338,7 +282,7 @@
     {
      "titre": "L'essentiel",
      "url": "https://www.praemiareim.fr/documents/14836074/14836296/PRIMOPIERRE_brochure+march%C3%A9+secondaire+T3_2026.pdf/48eac179-528c-ec0a-8673-94730bdb40f8?t=1795018448395",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -354,7 +298,7 @@
     {
      "titre": "Information précontractuelle art 8 SFDR",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/PRIMOPIERRE+Annexe+SFDR+1er+juillet+2026+v1c.pdf/7a625607-150d-9a4a-05b0-55b62f9d4cd0?t=1785513760033",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -368,17 +312,9 @@
      "nouveau": false
     },
     {
-     "titre": "EN",
-     "url": "https://www.praemiareim.fr//fr/c/portal/update_language?p_l_id=14816895&redirect=/scpi-primopierre&languageId=en_US",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "DIC",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/PRIIPS+2+2026-08-01+DIC+PRIMOPIERRE+v1c.pdf/323b8ba7-f70a-e57a-9ed3-229624cfa55f?t=1786093156701",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -386,7 +322,7 @@
     {
      "titre": "Bulletin d'information - 3T 2026",
      "url": "https://www.praemiareim.fr/documents/14836074/14836287/PRAEMIA_BTI_Primopierre_T3_2026_VDEF.pdf/0bb6f71c-7025-6b46-57a8-d731c41c2715?t=1793985969977",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
@@ -394,7 +330,7 @@
     {
      "titre": "Article 10 SFDR",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/ARTICLE10_Primopierre_072026.pdf/23ddfd7e-5253-383c-4bf6-0e5919844bf7?t=1785513728310",
-     "pdf": false,
+     "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
