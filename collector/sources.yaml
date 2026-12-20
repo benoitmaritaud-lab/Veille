@@ -61,9 +61,9 @@ quartiers:
             url: https://www.grandparisgrandest.fr/a-mon-service/pour-mon-logement-et-mon-habitat/consulter-le-plui/consulter-les-pieces-du-plui/
           - nom: Mairie — urbanisme
             url: https://www.mairie-neuillyplaisance.com/services/urbanisme/
-        # Les liens dont l'adresse ou le texte évoque Neuilly, une OAP, la centralité
-        # ou une procédure du PLUi.
-        filtre_liens: "neuilly|oap|centralit|plui|modification|revision|enquete"
+        # Les liens qui évoquent une OAP, la centralité, le PLU(i) ou une de ses procédures.
+        # (Pas « neuilly » : le nom de domaine de la mairie le contient.)
+        filtre_liens: "\\boap|centralit|plui|plan-local|plan local|modification|revision|enquete|\\.pdf"
 
   - id: toulouse-trois-cocus
     nom: Toulouse · Trois-Cocus

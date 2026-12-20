@@ -11,7 +11,7 @@ from bs4 import BeautifulSoup
 
 NOUVEAU_JOURS = 45
 # Codes renvoyés par les sites qui refusent les lectures automatiques.
-ACCES_REFUSE = {401, 403, 429}
+ACCES_REFUSE = {401, 403, 418, 429}
 
 
 def _texte_principal(soup: BeautifulSoup) -> str:
@@ -74,6 +74,8 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
             except httpx.HTTPStatusError as e:
                 code = e.response.status_code
                 if code in ACCES_REFUSE:
+                    if any(p.get("acces_refuse") and p["nom"] == page["nom"] for p in pages_out):
+                        continue  # page « {annee} » : un seul lien suffit
                     # Le site bloque les robots : on garde la page comme lien à ouvrir à la main.
                     pages_out.append({"nom": page["nom"], "url": url, "titre": page["nom"],
                                       "modifiee_le": pages_etat.get(url, {}).get("modifiee_le"),
