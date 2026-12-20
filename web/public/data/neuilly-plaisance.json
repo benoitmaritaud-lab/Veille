@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-20T16:35:43+00:00",
+ "genere_le": "2026-12-20T20:00:03+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T16:35:43+00:00",
+   "mis_a_jour": "2026-12-20T20:00:03+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-20T16:35:43+00:00",
+   "mis_a_jour": "2026-12-20T20:00:03+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-20T16:35:43+00:00",
+   "mis_a_jour": "2026-12-20T20:00:03+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-20T16:35:43+00:00",
+   "mis_a_jour": "2026-12-20T20:00:03+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1798,6 +1798,15 @@
      "nouveau": false
     },
     {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 21 mai 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2086-ordre-du-jour-conseil-municipal-du-mercredi-21-mai-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Ordre du Jour - Conseil municipal du mercredi 1er avril 2026",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2543-ordre-du-jour-conseil-municipal-du-mercredi-1er-avril-2026/file",
      "pdf": false,
@@ -1807,8 +1816,26 @@
      "nouveau": false
     },
     {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 19 mars 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1932-ordre-du-jour-conseil-municipal-du-mercredi-19-mars-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Ordre du Jour - Conseil municipal du mercredi 16 décembre 2026",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/3020-ordre-du-jour-conseil-municipal-du-mercredi-16-decembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 octobre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2332-ordre-du-jour-conseil-municipal-du-mercredi-15-octobre-2025/file",
      "pdf": false,
      "groupe": "Ordres du jour",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
@@ -1834,8 +1861,44 @@
      "nouveau": false
     },
     {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 10 décembre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2388-ordre-du-jour-conseil-municipal-du-mercredi-10-decembre-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 05 février 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1877-ordre-du-jour-conseil-municipal-du-mercredi-05-fevrier-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Ordre du Jour - Conseil municipal du mercredi 04 novembre 2026",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2957-ordre-du-jour-conseil-municipal-du-mercredi-04-novembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 juillet 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2206-ordre-du-jour-conseil-municipal-du-mercredi-02-juillet-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 avril 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1957-ordre-du-jour-conseil-municipal-du-mercredi-02-avril-2025/file",
      "pdf": false,
      "groupe": "Ordres du jour",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
@@ -2012,7 +2075,7 @@
      "titre": "Conseils Municipaux 2026",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
      "pdf": false,
-     "groupe": "Ordres du jour",
+     "groupe": "Les conseils municipaux",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
@@ -2276,7 +2339,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-20T16:35:43+00:00",
+   "mis_a_jour": "2026-12-20T20:00:03+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2296,7 +2359,7 @@
      "nom": "Mairie — page PLUi",
      "url": "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui",
      "titre": "Urbanisme - Plan Local d’Urbanisme Intercommunal (PLUi) | Ville de Neuilly-Plaisance",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-20"
     }
    ],
    "items": [
