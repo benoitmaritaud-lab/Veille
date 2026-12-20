@@ -1,12 +1,12 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-20T20:03:08+00:00",
+ "genere_le": "2026-12-20T21:14:32+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "pages",
    "pages": [
     {
@@ -53,6 +53,24 @@
      "pdf": false,
      "publie_le": "2026-08-31",
      "source": "Google Actualités — Primopierre",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "DIC",
+     "url": "https://www.praemiareim.fr/documents/14836074/14836293/PRIIPS+2+2026-08-01+DIC+PRIMOPIERRE+v1c.pdf/323b8ba7-f70a-e57a-9ed3-229624cfa55f?t=1786093156701",
+     "pdf": true,
+     "date_doc": "2026-08-01",
+     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Rapport ISR",
+     "url": "https://www.praemiareim.fr/documents/14836074/14836290/Rapport+ISR+Primopierre+2026_0626_VDEF.pdf/98ff6a4e-e58c-b826-e33c-4173379200af?t=1782836382956",
+     "pdf": true,
+     "date_doc": "2026-06-26",
+     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
      "nouveau": false
     },
@@ -120,6 +138,15 @@
      "nouveau": false
     },
     {
+     "titre": "INFORMATION Primopierre – Suspension de variabilité du capital par décision de l’AGE du 7 janvier 2026",
+     "url": "https://www.praemiareim.fr/-/primopierre-suspension-variabilite-capital-par-decision-age",
+     "pdf": false,
+     "date_doc": "2026-01-07",
+     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Un fonds de remboursement pour Primopierre début 2025 - cfnews immo",
      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUTNoNDhjUTNDQTQ2a0dBY19xaFVYTDFzR1UxOU9pUnc4a2Noekpla09mdWM1ajIxWWJNZDZabFF3bm9BRDM0OWZXN0VXSV82em5uWlJUckt4QWZTRzE0ZzdPSDNEbXNtbjlNU3AxWUVJcVJZdTRaQ2JyS1I0SXVOblFYUW1tS0poWUNjTlk3QUJIZ1BDdmtMYlFtUkpYeWJDMllFdl80bVNyYTJLNHBVUGZLYjA?oc=5",
      "pdf": false,
@@ -174,6 +201,15 @@
      "nouveau": false
     },
     {
+     "titre": "L'actualité de la SCPI Primopierre au 1er Janvier 2021",
+     "url": "https://www.praemiareim.fr/fr/actualites-de-la-scpi-primopierre-au-1er-janvier-2021",
+     "pdf": false,
+     "date_doc": "2021-01-01",
+     "source": "Praemia REIM — actualités",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Un nouvel actif de près de 80 M€ pour la SCPI Primopierre - Pierrepapier.fr",
      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaXZzQjhUMjNXTy1OYV83Y19xbVJVUTkzSEtZTkZ0SWdLblB4dWhGYnJTR1dLZU96UXNhYXdMVmx6WF9Qb0tqcnMweXNob3FweUY5ZkQyZVZsbE5oampGU0E2a0JXUFFfeHRjYll2OHBmbTdWTW5GejNXLTI0Q0pmYjd0cUdPVEtuVzF6S0p3S3M0UU14akhB?oc=5",
      "pdf": false,
@@ -210,14 +246,6 @@
     {
      "titre": "Rapport annuel 2025",
      "url": "https://www.praemiareim.fr/documents/14836074/14836290/Primopierre+Rapport+Annuel+2025.pdf/32234cef-d9b6-60b3-9ad5-08bfa8420b37?t=1780564491137",
-     "pdf": true,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Rapport ISR",
-     "url": "https://www.praemiareim.fr/documents/14836074/14836290/Rapport+ISR+Primopierre+2026_0626_VDEF.pdf/98ff6a4e-e58c-b826-e33c-4173379200af?t=1782836382956",
      "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
@@ -288,32 +316,8 @@
      "nouveau": false
     },
     {
-     "titre": "L'actualité de la SCPI Primopierre au 1er Janvier 2021",
-     "url": "https://www.praemiareim.fr/fr/actualites-de-la-scpi-primopierre-au-1er-janvier-2021",
-     "pdf": false,
-     "source": "Praemia REIM — actualités",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Information précontractuelle art 8 SFDR",
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/PRIMOPIERRE+Annexe+SFDR+1er+juillet+2026+v1c.pdf/7a625607-150d-9a4a-05b0-55b62f9d4cd0?t=1785513760033",
-     "pdf": true,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "INFORMATION Primopierre – Suspension de variabilité du capital par décision de l’AGE du 7 janvier 2026",
-     "url": "https://www.praemiareim.fr/-/primopierre-suspension-variabilite-capital-par-decision-age",
-     "pdf": false,
-     "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "DIC",
-     "url": "https://www.praemiareim.fr/documents/14836074/14836293/PRIIPS+2+2026-08-01+DIC+PRIMOPIERRE+v1c.pdf/323b8ba7-f70a-e57a-9ed3-229624cfa55f?t=1786093156701",
      "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "vu_le": null,
@@ -332,6 +336,244 @@
      "url": "https://www.praemiareim.fr/documents/14836074/14836293/ARTICLE10_Primopierre_072026.pdf/23ddfd7e-5253-383c-4bf6-0e5919844bf7?t=1785513728310",
      "pdf": true,
      "source": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
+     "vu_le": null,
+     "nouveau": false
+    }
+   ],
+   "erreurs": [],
+   "statut": "ok"
+  },
+  {
+   "id": "collectif-cap",
+   "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
+   "type": "pages",
+   "pages": [
+    {
+     "nom": "Collectif CAP — site du collectif",
+     "url": "https://www.collectif-cap.fr/",
+     "titre": "Collectif Arkéa Primonial (CAP)",
+     "modifiee_le": null
+    },
+    {
+     "nom": "Collectif CAP — le collectif",
+     "url": "https://www.collectif-cap.fr/le-collectif",
+     "titre": "Collectif Arkéa Primonial (CAP) - Le Collectif",
+     "modifiee_le": null
+    },
+    {
+     "nom": "Google Actualités — Collectif Arkéa Primonial",
+     "url": "https://news.google.com/rss/search?q=%22Collectif+Ark%C3%A9a+Primonial%22+OR+%22collectif-cap%22+OR+%22plainte+Ark%C3%A9a%22&hl=fr&gl=FR&ceid=FR:fr",
+     "titre": "\"\"Collectif Arkéa Primonial\" OR \"collectif-cap\" OR \"plainte Arkéa\"\" - Google Actualités",
+     "modifiee_le": null
+    }
+   ],
+   "items": [
+    {
+     "titre": "SCPI à crédit : ce que révèle la plainte Arkéa-Primonial - https://www.leconseilpatrimoine.fr/",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjJ6bGthUUlucHQ1Vm5ON0VoY19nWk1BdlRfc0JTRzdITG9BOFJKLXl1Qk9qdHJ1bEdiUUJCU2ViV19JaG9Icmc2ZnJxcmlzSlF4UE42MmFSeG1FTEd6NkVRMmtEYXQ0TTVBMm9WZW5rRkh3em5WRE9XT0Vqd1lGUXhrb2I4RmltYnV2Mzh4Z1dRd2pBRktrbVlhcXBORWdBNE00VFpvM08?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-05",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Placements immobiliers toxiques - Première plainte d'un collectif de clients du Crédit mutuel Arkéa - Que Choisir",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUlZteTBneWhUc0R1VmFxbnFONFB5bVR3WlY2X1dBUTRZWjVCUV81SjVReDRqS2tNcS13LW9QSHdQcThxemVXazU4bHVDb3llS3gtY1dFQ21JMGFOOHNNUzJLOGxGV3N6UkM1TnRfdEVHR1ZNel9zNkhWcDVGQ01lWWxwNmZfQ1pKcnJFVlJyakJBcHo2LWNmV3Zzd3kyd1d4RTh4aWZCaHZDM25JeFMyZXUyX3B1NGxmekNxaHV5a1Z4M1lmdW50R09wRGdVVnltdk5RbDUyTlNGQ1E?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-04",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Des clients d’Arkéa portent plainte après avoir perdu de l’argent dans des placements immobiliers - Le Télégramme",
+     "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNNzZEcnBYVVFQZVI1THBtZ1UtS214ZTVpN2V0Q05WeW1tb2E1WUZ6OVFKSFhYQlVPNFhkVkk5NHZYYjYwc3FBR0Zja1F6VzcwVE9kS0QzVER5dU1pR0ExTUJKTTJEZjRGZVRYUEhoaTd4ZFp1QTRGVzI4NGFzN1ZJYnhHeGRteTNjMjdDV1ROY1N4Y3FWbFJfLTh6LUNrQnlJb05mVkZKWTFOalRkOW5PNDVwNUVUekxQZXYxSkVsa3hSTWVlUVlxdHNJNXlVdVhFR3lwdVdjU1lESUFqWGpLZWYwelMxamlVOFhLNWRCZ1l4SHNw?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-03",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Crédit Mutuel Arkéa : une trentaine d'épargnants portent plainte pour escroquerie après des pertes sur des placements immobiliers - France 3 Régions",
+     "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONHF0QVRidmpqVndsV3RVX2ZSX1NzbVFBWXZJVHg0VXI4a2Q3TGlMNGE2VmZZektqcnJoRXBzLUMwV2ZMN0RYUjlSelVDc1h6WlBFWnVqcHUwTHE1eER2X20zdVllS0NSNUlSV0NsODVkdWtnbWJ3VGs0OXJ6RWtHX0JfdjR6R2R0YmQ1N2Y5U2swR1dpM3NkeGowam9QT0lmemk5WVRuQ2wteWlVQmVQU1VsbmlzWS1zOHhwUHdJR0o5azM4SHVuTjNFWnppYkVFeXh4ZnRDdWJ0Q1hFZHNXbldWNWVERE51Sm9Xa0ItZ3R6Q1B6YXdYbVJ5V2EtVHZuUHhrMlp5VEtlci1Eek1OV3FCZmd4azFmM2xPTFBiZ3FWT0xTbkRkVnZyUQ?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-03",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Saint-Étienne-Lardeyrol. Compostage collectif : cap sur le zéro déchet dans le village - Le Progrès",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdDd4MGEtYkZxU0ZOVjBGTXNORTJ2UUVwU1hqTG1zNEZxNEtmR01CUjduWFdmY05WZWF0M01TaDJDdHg3dV9CMHE4MGVCeTRfS19MWVBsc1Vydzh4d05JNHV4ODhHcjZpOUQ3dERqYVY5TWoxZTVBM0JoUUtoWWVzUzAtT1VwOElQV1N3TFpDZnpVeWMydHowWU9KWm0zMDBMX3hwblhCMWdNM3NsTVE?oc=5",
+     "pdf": false,
+     "publie_le": "2026-10-01",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Haut-Jura. Le collectif CAP Loup appelle à renforcer la coexistence avec le prédateur - Hebdo39",
+     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcnd6NDhBRW8wZU5sdlZON0lGOF94R1d5NUVlbThxZTY3MkljLTRYUDNTTThSSDA4bXhfam1SdXZqUFN3alh4Q1kzODgwa0dVYlVZZ3VDUnlOdkdvcmE3RWo4VlhTbno2RjFYelN3RWtyYVpLMkpXUTFmdGhHWEFIRXdwbWMwSEV1RjYzRm5GXzM?oc=5",
+     "pdf": false,
+     "publie_le": "2026-09-06",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Le collectif Cap Créa publie ses résultats d'impact et confirme son rôle moteur pour les réussites entrepreneuriales dans toutes leurs diversités - Bpifrance | Presse",
+     "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTXhGMnRzelB3S09lNVJCd0FkZVlFd3BNbjhYcXJ4VUxWUVJVVVg0MEVCWVFLR3RYaTdGNDJZTERsYmtFYXptVUNDcENrOXl2bXBqTldXTkpydW1ObThOdDY3c2dMR2JwMFhZYW1uMkZXTGZfcEtQcm9GQ0RuUUItNU1TRWhMSE9GQnhHdnE5UWx0YzR4d1ZQUF9lQTJtQjA4MnZlMldNNWtza3hQbm96dERMOHBnRlNWXzJMN2c0NHJMSVl6NjV5bFI0Qjl1UzJwcWM4cDVvcmNsTl85ck5oV1doLW1CTDA3OEVYNDI2WTNZWWxvd1VQVW95TG1GQ0pv?oc=5",
+     "pdf": false,
+     "publie_le": "2025-11-24",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Pays royannais : la gauche se cherche des candidats pour les élections municipales et créer le collectif Cap 2026 - Sud Ouest",
+     "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNM3B5ekNJeFhxUENoQm96cWJPbnlHc3NOdGJiZGRtLUp1OTAzOF9PUHRRcU1UelF6bmxPeVJ2WTByZHlNV3F0TUFVUXJKZjZPME9YQ2pDWjVndk9kVHpGMEQ3V1VWRkdVMmloQ1dJZUZoR2laa3VjTFktYnZKLTlLSm9YMjdZUUxILVhKTGVDOXZ3MHM4OFQtUU52V240T1ZId1Bxb2ZmeTNmRUhjOVotNElNdVVGZno0c19RemtONEppdzRhUzdFVFpLemUxVVdGVXBaYzhCVUlBQ0EzOUZxNHRKOS1SNHZya0dTVTdXVEZKa2V3MFVFdEFLTDFGaWN2eXc?oc=5",
+     "pdf": false,
+     "publie_le": "2025-04-23",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Oullins-Pierre-Bénite. Le collectif Cap Téléthon recherche de nouveaux bénévoles - Le Progrès",
+     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZjA0aWFZS2tDR2NPeGJsYmxGSWFxeDBRNUl6MUc3TnVzaXhsQ204OVdzWEpvVUJabE10V3dwZV9LNFZ4V1lsRWQ3dkxIRjhUMDc4MTdtcUNVeVFscldVeF9rN3FTeHg0U3B5WE1UT2hfbmJNTkxxWVdXUzdOR1QzSl8xU3FMMnFBbThqUXhhMHY1c3MtcWpqNUJQbk55aGNLNENV?oc=5",
+     "pdf": false,
+     "publie_le": "2024-12-24",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Interview | Williams Hurst, collectif CAP’Handi de Nicomatic & Violaine Berny, DRH AFB - Radio Mont Blanc",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdkRKOG9IX3ZoS0p5SC1vSllScXJvY3RjMjJZQUFld0lTQk8yMG5RRWNYUXdfcDdab0l0UWtSN1pmNWEydF9QVTc0UG5KRkZuSVdjRXZKOFk3NUg5a1d4RXBoeGZ6VUNKTUwtU20xcW8yT0FsQUpCcVJTZ284bWFrRGUyTkdPRHptbzBiMF9IbkZTdHk4YVVOWTZLMnVlTVRudF9yMi00LXpOcUVzN1FQZlFPTWIyQ2dXZ3hv?oc=5",
+     "pdf": false,
+     "publie_le": "2024-12-03",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Drôme. Le collectif Cap Web Baronnies aide les entreprises à passer le cap du digital - Le Dauphiné Libéré",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2RWN0MyWGFncXIzekVFLWRyMmlhcWtKcGNIYmtsdFlvWlgwUS1nTE5wVVVUSVRTU1BYNjN2TGVCZ0ZjUWYzcXZ4SGQ1OVJkTS13OWltNVhoZk5fUjh2czQydzdyOVAybWZIVF9icjJYWXNjM00yWjFOMHFmWDZNOEdTdXZvbm82Tm8tVVdfcXB3NVdEbmpsWkJycDlqeFhiWFRVSg?oc=5",
+     "pdf": false,
+     "publie_le": "2024-08-16",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Tram nord à Strasbourg : pourquoi le collectif Cap Tram Nord défend le projet - BFM",
+     "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbk9DbU9kQkIyTVRPMWxMWTVORC1WN193UlpINXpRalVna3N6NkxKNFhEaW5BeFpONlVmeWo4MHpYYUU2Mjdwa2JOTTRPcDhhWHNNZzRmSnZ4YjNvcUtWX1NCZnVZTmxVb2hPQm5fNktTSVc5bE82d2ZXdmI4S3NFNThuR1V6czFXYVpfZXBZbVlia2JKNTVBTTBqUW5MVk04WWRXSjBBTWY1NnVaU2FlLU9Yd2RUUVRSWTg1QVgxRkFfQXJnTTExOWJWY0ozYlY0d3FIVnJZblVJR3I5S19VZWluZXVLOGIwM0p0bml1M2M?oc=5",
+     "pdf": false,
+     "publie_le": "2024-05-28",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "26 acteurs engagés en faveur de la création et de l'entrepreneuriat partenaires, de Bpifrance, s'unissent pour créer le collectif Cap Créa avec une ambition commune : doubler d'ici 5 ans le nombre de ",
+     "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQUVV4c2FERnBxS1RjV2FpeDdnUUtzSGRsSEFMX0lUazJDX2JUbWk0U0NYMFF5SjFzTFNMbVhkQjB1VFNZT3dJR1M0djFja2pRYllBaF91aVRGd1B1RGFxYmRMQ2hpMExFTEpURXRGTHBwVHJ2RUhEX0pRWmFPYlo1QmpMSlQ4czdZcWo0em1MUzJyUElWOGFqYmFuRUFsT3FzM2xwZEFMVUQwLWZZZ1hIUlJGaGxLWGJKeUsyMjNWbk8ydjNZUFRHMWF5YjlsVnV4SHBRekVpMWZJdU1CdnFKdjV5eVp3Q2hPQmNGM3gzVW9pNGduWm5oMnJxSHZUUUQ2dHhzbk5sWjRCc2tUOHFCbWpkckZWZnZDbnZiSm5vcS1mUUNTeG4zcU5Ea3hzQUp4RXRfLTlCc3RLMXdkUlE?oc=5",
+     "pdf": false,
+     "publie_le": "2024-05-10",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "A l'occasion de la 9ème édition de BIG, Bpifrance et ses 26 réseaux partenaires, membres du Collectif Cap Créa, sous le patronage d'Olivia Grégoire, Ministre chargée des Petites et Moyennes Entreprise",
+     "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPblNqR29xSGs2U2xUZW1VWkhtQTRzYXVrU1prbFFtRnd2bmtDWFJBelB2ZWJOa05kUGpTQlB4R2RqWjZjejVidHAzZy1WRGR4bGJ3SGdaMXlHcnZySlpZWUxBQ3lFdVA2SVlBVFFLd2hyY0dZNkZGUzNiTjR6anJHd3A4aHE5Z1JDU1k3RkxuakNIV2dzWHdZc184ZHpuLThxR05XRktTMGJrd2w4SXRNXzhwUW1aU1hvbWRLVFM2ZzB4MHNqb1pjX3RYZFBwaDFCX1BldXhvZWVtbW9hb3JvVUtuY2dNb2pfcnF0d3hmN1pzRVQ1V3JsTWxUcG1TVlpQTEx4TXhLOWx0cGp1MWF3WHRLbUhSQVlMR0dWZ0xyUllGUGNSVEg3QXJMLW41Y2xEaE1ieDhJSG9iQW02aUE1dUhvdXNnU0RFdkE?oc=5",
+     "pdf": false,
+     "publie_le": "2024-05-07",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Cap Créa : un collectif au service de l’entrepreneuriat - Bpifrance Création",
+     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaGNpTlllTWpZMEREbExoTGE1ckk5TWxnS2gweU5uX2NiUVJOVnNCQVVOcmU0RWhmMjFVM1lFa1M3dWxJRTZrNmVhc2puTXN2MkRJRlJfcDdIRmo4OXppdDRaZTJUbzJhb2VmdGRBSmMzcjhWa2tyV1I2ZGdVOGtjNzJ2eU5KeUxEel94NFo5T0sxeE83Sl9LM2ZHWlp1MzdUenc?oc=5",
+     "pdf": false,
+     "publie_le": "2022-10-06",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Saint-Julien-en-Genevois. Futur cœur de ville : le collectif Cap ou Cap présente ses conclusions - Le Dauphiné Libéré",
+     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRXFQNU9sZkYzejRLeS0xRWNINm51N3dsX1FzeUdBMGZOUWhLaDRnSjcxWkpnZkZUa0k5VmllSkxIMVdVa3ZoeWJMb01sdDluUzBfdTNNZ200dlhHQnN6bzVTQzV0cnRQaDhienNyMUVHNjZBMGg3a1FCYU8yNzRqQ19MZjlIZ3NweE5RNGlKY3llcEt1TUVCYlBFSUNGd2F1N29MUHhkclRnSndrdDRhZjUtUzhBa3ZFRXEzRw?oc=5",
+     "pdf": false,
+     "publie_le": "2016-11-13",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "SCPI notée 3/7 : l'illusion de sécurité",
+     "url": "https://www.collectif-cap.fr/décryptage/scpi-notée-37-lillusion-de-sécurité",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Rejoindre le collectif",
+     "url": "https://www.collectif-cap.fr/rejoindre-le-collectif",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Le Collectif",
+     "url": "https://www.collectif-cap.fr/le-collectif",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Effet de levier et produits Primonial",
+     "url": "https://www.collectif-cap.fr/décryptage/effet-de-levier-et-produits-primonial",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Décryptage – Rôle du CGP",
+     "url": "https://www.collectif-cap.fr/décryptage/décryptage-rôle-du-cgp",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Décryptage",
+     "url": "https://www.collectif-cap.fr/décryptage",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Collectif Arkéa Primonial (CAP)",
+     "url": "https://www.collectif-cap.fr/accueil",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Assurance Vie Sérénipierre",
+     "url": "https://www.collectif-cap.fr/décryptage/assurance-vie-sérénipierre",
+     "pdf": false,
+     "source": "Collectif CAP — site du collectif",
      "vu_le": null,
      "nouveau": false
     }

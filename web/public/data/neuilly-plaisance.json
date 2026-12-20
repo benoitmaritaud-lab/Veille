@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-20T20:03:08+00:00",
+ "genere_le": "2026-12-20T21:14:32+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1631,6 +1631,556 @@
    ],
    "items": [
     {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 16 décembre 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/3020-ordre-du-jour-conseil-municipal-du-mercredi-16-decembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-12-16",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 16.12.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du16-12-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-12-16",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 12 16 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/3025-2026-12-16-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-12-16",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 04/11/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/3026-proces-verbal-cm-du-04-11-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-11-04",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 04 novembre 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2957-ordre-du-jour-conseil-municipal-du-mercredi-04-novembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-11-04",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 04.11.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-du-conseil-municipal-du-04-11-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-11-04",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 11 04 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2961-2026-11-04-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-11-04",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 01/07/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2960-proces-verbal-cm-du-01-07-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-07-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 01.07.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-07-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-07-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 07 01 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2834-2026-07-01-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-07-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 24 juin 2026 reporté au mercredi 1er juillet 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2816-ordre-du-jour-conseil-municipal-du-mercredi-24-juin-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-06-24",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 15/04/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2833-proces-verbal-cm-du-15-04-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-04-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 avril 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2578-ordre-du-jour-conseil-municipal-du-mercredi-15-avril-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-04-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 15.04.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-15-04-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-04-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 04 15 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2626-2026-04-15-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-04-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 01/04/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2627-proces-verbal-cm-du-01-04-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-04-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 1er avril 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2543-ordre-du-jour-conseil-municipal-du-mercredi-1er-avril-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-04-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 01.04.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-04-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-04-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 04 01 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2544-2026-04-01-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-04-01",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 21/03/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2545-proces-verbal-cm-du-21-03-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-03-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du samedi 21 mars 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2526-ordre-du-jour-conseil-municipal-du-samedi-21-mars-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-03-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 21.03.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-21-03-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-03-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 03 21 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2536-2026-03-21-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-03-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 11/02/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2535-proces-verbal-cm-du-11-02-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2026-02-11",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 11 février 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2473-ordre-du-jour-conseil-municipal-du-mercredi-11-fevrier-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2026-02-11",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 11.02.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-11-02-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2026-02-11",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 02 11 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2479-2026-02-11-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2026-02-11",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 10/12/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2481-proces-verbal-cm-du-10-12-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-12-10",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 10 décembre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2388-ordre-du-jour-conseil-municipal-du-mercredi-10-decembre-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-12-10",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 10.12.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-10-12-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-12-10",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 12 10 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2392-2025-12-10-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-12-10",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 15/10/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2391-proces-verbal-cm-du-15-10-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-10-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 octobre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2332-ordre-du-jour-conseil-municipal-du-mercredi-15-octobre-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-10-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 15.10.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-15-10-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-10-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 10 15 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2334-2025-10-15-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-10-15",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 02/07/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2341-proces-verbal-cm-du-02-07-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-07-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 juillet 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2206-ordre-du-jour-conseil-municipal-du-mercredi-02-juillet-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-07-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 02.07.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-du-conseil-municipal-du-02-07-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-07-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 07 02 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2213-2025-07-02-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-07-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 21/05/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2214-proces-verbal-cm-du-21-05-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-05-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 21 mai 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2086-ordre-du-jour-conseil-municipal-du-mercredi-21-mai-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-05-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 21.05.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-21-05-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-05-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 05 21 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2119-2025-05-21-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-05-21",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 02/04/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2120-proces-verbal-cm-du-02-04-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-04-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 avril 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1957-ordre-du-jour-conseil-municipal-du-mercredi-02-avril-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-04-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 02.04.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-02-04-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-04-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 04 02 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1980-2025-04-02-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-04-02",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès Verbal CM du 19/03/2025 modifié après CM du 02/04/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2008-proces-verbal-cm-du-19-03-2025-modifie-apres-cm-du-02-04-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-03-19",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 19 mars 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1932-ordre-du-jour-conseil-municipal-du-mercredi-19-mars-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-03-19",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 19.03.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-19-03-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-03-19",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 03 19 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1946-2025-03-19-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-03-19",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 05/02/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/1945-proces-verbal-cm-du-05-02-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "date_doc": "2025-02-05",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 05 février 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1877-ordre-du-jour-conseil-municipal-du-mercredi-05-fevrier-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "date_doc": "2025-02-05",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 05.02.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-05-02-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "date_doc": "2025-02-05",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 02 05 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1878-2025-02-05-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "date_doc": "2025-02-05",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
      "titre": "Procès-Verbaux",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3",
      "pdf": false,
@@ -1647,123 +2197,6 @@
      "nouveau": false
     },
     {
-     "titre": "Procès verbal CM du 21/05/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2214-proces-verbal-cm-du-21-05-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 21/03/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2545-proces-verbal-cm-du-21-03-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 15/10/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2391-proces-verbal-cm-du-15-10-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 15/04/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2833-proces-verbal-cm-du-15-04-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 11/02/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2535-proces-verbal-cm-du-11-02-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 10/12/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2481-proces-verbal-cm-du-10-12-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 05/02/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/1945-proces-verbal-cm-du-05-02-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 04/11/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/3026-proces-verbal-cm-du-04-11-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 02/07/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2341-proces-verbal-cm-du-02-07-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 02/04/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2120-proces-verbal-cm-du-02-04-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 01/07/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2960-proces-verbal-cm-du-01-07-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 01/04/2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2627-proces-verbal-cm-du-01-04-2026/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès Verbal CM du 19/03/2025 modifié après CM du 02/04/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2008-proces-verbal-cm-du-19-03-2025-modifie-apres-cm-du-02-04-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Ordres du jour",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3",
      "pdf": false,
@@ -1775,132 +2208,6 @@
      "titre": "Ordres du jour",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2",
      "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du samedi 21 mars 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2526-ordre-du-jour-conseil-municipal-du-samedi-21-mars-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 24 juin 2026 reporté au mercredi 1er juillet 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2816-ordre-du-jour-conseil-municipal-du-mercredi-24-juin-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 21 mai 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2086-ordre-du-jour-conseil-municipal-du-mercredi-21-mai-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 1er avril 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2543-ordre-du-jour-conseil-municipal-du-mercredi-1er-avril-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 19 mars 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1932-ordre-du-jour-conseil-municipal-du-mercredi-19-mars-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 16 décembre 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/3020-ordre-du-jour-conseil-municipal-du-mercredi-16-decembre-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 octobre 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2332-ordre-du-jour-conseil-municipal-du-mercredi-15-octobre-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 avril 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2578-ordre-du-jour-conseil-municipal-du-mercredi-15-avril-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 11 février 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2473-ordre-du-jour-conseil-municipal-du-mercredi-11-fevrier-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 10 décembre 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2388-ordre-du-jour-conseil-municipal-du-mercredi-10-decembre-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 05 février 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1877-ordre-du-jour-conseil-municipal-du-mercredi-05-fevrier-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 04 novembre 2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2957-ordre-du-jour-conseil-municipal-du-mercredi-04-novembre-2026/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 juillet 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2206-ordre-du-jour-conseil-municipal-du-mercredi-02-juillet-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 avril 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1957-ordre-du-jour-conseil-municipal-du-mercredi-02-avril-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
@@ -1941,132 +2248,6 @@
      "titre": "Délibérations et annexes",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2",
      "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 21.05.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-21-05-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 21.03.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-21-03-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 19.03.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-19-03-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 16.12.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du16-12-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 15.10.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-15-10-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 15.04.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-15-04-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 11.02.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-11-02-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 10.12.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-10-12-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 05.02.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-05-02-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 04.11.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-du-conseil-municipal-du-04-11-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 02.07.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-du-conseil-municipal-du-02-07-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 02.04.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-02-04-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 01.07.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-07-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 01.04.2026",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-04-2026",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
@@ -2205,132 +2386,6 @@
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
-    },
-    {
-     "titre": "2026 12 16 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/3025-2026-12-16-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 11 04 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2961-2026-11-04-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 07 01 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2834-2026-07-01-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 04 15 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2626-2026-04-15-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 04 01 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2544-2026-04-01-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 03 21 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2536-2026-03-21-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2026 02 11 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2479-2026-02-11-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 12 10 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2392-2025-12-10-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 10 15 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2334-2025-10-15-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 07 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2213-2025-07-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 05 21 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2119-2025-05-21-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 04 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1980-2025-04-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 03 19 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1946-2025-03-19-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 02 05 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1878-2025-02-05-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
     }
    ],
    "erreurs": [],
@@ -2339,7 +2394,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-20T20:03:08+00:00",
+   "mis_a_jour": "2026-12-20T21:14:32+00:00",
    "type": "pages",
    "pages": [
     {
