@@ -1,0 +1,105 @@
+# Configuration de la veille : quartiers et sources surveillées.
+# Chaque sujet de type "pages" liste des pages web à surveiller. Le collecteur
+# relève les liens (PDF ou pages) qui correspondent au filtre et signale ceux
+# qui sont nouveaux depuis le dernier passage.
+
+quartiers:
+  - id: neuilly-plaisance
+    nom: Neuilly-Plaisance
+    # L'adresse exacte est lue dans le secret GitHub ADRESSE_NEUILLY_PLAISANCE ;
+    # à défaut, le centre est la gare RER.
+    adresse_secret: ADRESSE_NEUILLY_PLAISANCE
+    adresse: Gare de Neuilly-Plaisance, 93360 Neuilly-Plaisance
+    code_insee: "93049"
+    departement: "93"
+    rayon_m: 600
+    sujets:
+      - id: dvf
+        titre: Prix au m² (DVF)
+        type: dvf
+
+      - id: gare
+        titre: Modernisation de la gare RER A
+        type: pages
+        pages:
+          - nom: IDFM — réaménagement de la gare
+            url: https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/reamenagement-gare-rer-neuilly-plaisance
+          - nom: RATP — la gare de Neuilly-Plaisance se transforme
+            url: https://www.ratp.fr/decouvrir/coulisses/modernisation-du-reseau/la-gare-de-neuilly-plaisance-se-transforme
+        filtre_liens: "neuilly|gare|travaux|\\.pdf"
+
+      - id: bus-bords-de-marne
+        titre: Bus Bords de Marne
+        type: pages
+        pages:
+          - nom: IDFM — actualités du projet
+            url: https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/actualites
+          - nom: IDFM — calendrier et acteurs
+            url: https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bordsdemarne/calendrier-et-acteurs-bbm
+          - nom: IDFM — avis publiés
+            url: https://www.iledefrance-mobilites.fr/le-reseau/projets/bus-bords-de-marne-nouvelle-ligne-val-de-fontenay-chelles-gournay/avis-publies
+        filtre_liens: "bus-bordsdemarne/actualites/|bus-bords-de-marne|\\.pdf"
+
+      - id: conseils
+        titre: Conseils municipaux et de territoire
+        type: pages
+        pages:
+          - nom: Mairie — conseils municipaux (dossier de l'année)
+            url: https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-{annee}
+            suivre: "conseil|cm-"
+          # À compléter : page des séances du conseil de territoire sur grandparisgrandest.fr
+          # (le site refuse les lectures automatiques depuis l'environnement de développement).
+        filtre_liens: "\\.pdf|ordre|compte|proces|pv|deliber"
+
+      - id: plui
+        titre: PLUi — OAP centralité Sud
+        type: pages
+        pages: []
+        # À compléter : pages PLUi de Grand Paris Grand Est (OAP sectorielles, modifications).
+        filtre_liens: "plui|oap|\\.pdf"
+
+  - id: toulouse-trois-cocus
+    nom: Toulouse · Trois-Cocus
+    # Adresse exacte dans le secret GitHub ADRESSE_TOULOUSE_TROIS_COCUS ;
+    # à défaut, la place des Trois Cocus.
+    adresse_secret: ADRESSE_TOULOUSE_TROIS_COCUS
+    adresse: Place des Trois Cocus, 31200 Toulouse
+    code_insee: "31555"
+    departement: "31"
+    rayon_m: 600
+    sujets:
+      - id: dvf
+        titre: Prix au m² (DVF)
+        type: dvf
+
+      - id: projet-quartier
+        titre: Renouvellement urbain des Trois-Cocus
+        type: pages
+        pages:
+          - nom: Toulouse Métropole — Trois-Cocus, cultivons la ville
+            url: https://metropole.toulouse.fr/trois-cocus-cultivons-la-ville
+        filtre_liens: "cocus|\\.pdf"
+
+      - id: transports
+        titre: Transports et travaux (Tisséo, ligne C)
+        type: pages
+        pages:
+          - nom: Toulouse Métropole — chantier de la ligne C
+            url: https://metropole.toulouse.fr/actualites/chantier-ligne-c-toute-linformation-sur-les-travaux
+        filtre_liens: "ligne-c|travaux|\\.pdf"
+
+      - id: conseils
+        titre: Conseils municipaux et métropolitains
+        type: pages
+        pages:
+          - nom: Toulouse — actualités des conseils
+            url: https://metropole.toulouse.fr/actualites
+        filtre_liens: "conseil-municipal|conseil-metropolitain|ojcm|\\.pdf"
+
+      - id: plui
+        titre: PLUi-H de Toulouse Métropole
+        type: pages
+        pages:
+          - nom: PLUi-H approuvé le 18 décembre 2025
+            url: https://metropole.toulouse.fr/plui-h-approuve-par-deliberation-du-18122025
+        filtre_liens: "plui|oap|\\.pdf"

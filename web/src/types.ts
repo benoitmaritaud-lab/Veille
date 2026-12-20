@@ -1,0 +1,31 @@
+export interface Source { nom: string; url: string }
+
+export interface Semestre { periode: string; mediane_m2: number | null; nombre: number }
+export interface StatType { nombre: number; mediane_m2: number | null; par_semestre: Semestre[] }
+export type TypeLogement = 'Appartement' | 'Maison'
+
+export interface Vente {
+  id: string; date: string; type: TypeLogement; surface: number; pieces: number | null
+  prix: number; prix_m2: number; adresse: string; lat: number | null; lon: number | null; distance_m: number | null
+}
+
+interface SujetBase { id: string; titre: string; mis_a_jour: string; statut: 'ok' | 'partiel' | 'erreur'; erreur?: string }
+
+export interface SujetDvf extends SujetBase {
+  type: 'dvf'
+  centre?: [number, number]; rayon_m?: number; derniere_vente?: string | null
+  quartier?: Record<TypeLogement, StatType>; commune?: Record<TypeLogement, StatType>
+  ventes?: Vente[]; sources?: Source[]; avertissement?: string
+}
+
+export interface Item { titre: string; url: string; pdf: boolean; source: string; vu_le: string | null; nouveau: boolean; groupe?: string }
+export interface PageSuivie { nom: string; url: string; titre: string; modifiee_le: string | null }
+
+export interface SujetPages extends SujetBase {
+  type: 'pages'; pages?: PageSuivie[]; items?: Item[]; erreurs?: string[]
+}
+
+export type Sujet = SujetDvf | SujetPages
+
+export interface Quartier { id: string; nom: string; genere_le: string; demo?: boolean; sujets: Sujet[] }
+export interface Index { genere_le: string; demo?: boolean; quartiers: { id: string; nom: string }[] }

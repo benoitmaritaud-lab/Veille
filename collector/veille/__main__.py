@@ -1,0 +1,63 @@
+"""Point d'entrée : python -m veille [--sortie DOSSIER]."""
+from __future__ import annotations
+
+import argparse
+import json
+import traceback
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+from . import dvf, pages
+from .http import client
+
+ICI = Path(__file__).resolve().parent.parent
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--config", default=str(ICI / "sources.yaml"))
+    ap.add_argument("--sortie", default=str(ICI.parent / "web" / "public" / "data"))
+    ap.add_argument("--etat", default=str(ICI / "etat.json"))
+    ap.add_argument("--seulement", help="id de quartier à traiter")
+    args = ap.parse_args()
+
+    config = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
+    sortie = Path(args.sortie)
+    sortie.mkdir(parents=True, exist_ok=True)
+    etat_path = Path(args.etat)
+    etat = json.loads(etat_path.read_text()) if etat_path.exists() else {}
+    maintenant = datetime.now(timezone.utc).isoformat(timespec="seconds")
+
+    index = {"genere_le": maintenant, "quartiers": []}
+    with client() as http:
+        for q in config["quartiers"]:
+            if args.seulement and q["id"] != args.seulement:
+                continue
+            sujets_out = []
+            for s in q["sujets"]:
+                cle = f"{q['id']}/{s['id']}"
+                base = {"id": s["id"], "titre": s["titre"], "mis_a_jour": maintenant}
+                try:
+                    if s["type"] == "dvf":
+                        data = dvf.collecter(http, q)
+                    else:
+                        data = pages.collecter(http, s, etat.setdefault(cle, {}))
+                    sujets_out.append({**base, **data, "statut": "ok" if not data.get("erreurs") else "partiel"})
+                except Exception as e:  # une source cassée ne bloque pas les autres
+                    traceback.print_exc()
+                    sujets_out.append({**base, "type": s["type"], "statut": "erreur", "erreur": f"{e.__class__.__name__}: {e}"[:300]})
+                print(f"{cle}: {sujets_out[-1]['statut']}")
+            (sortie / f"{q['id']}.json").write_text(
+                json.dumps({"id": q["id"], "nom": q["nom"], "genere_le": maintenant, "sujets": sujets_out}, ensure_ascii=False, indent=1),
+                encoding="utf-8",
+            )
+            index["quartiers"].append({"id": q["id"], "nom": q["nom"]})
+
+    (sortie / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
+    etat_path.write_text(json.dumps(etat, ensure_ascii=False, indent=1, sort_keys=True))
+
+
+if __name__ == "__main__":
+    main()

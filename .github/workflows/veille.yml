@@ -1,0 +1,52 @@
+name: Collecte et publication
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # chaque jour vers 6 h, heure de Paris
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: veille
+  cancel-in-progress: false
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r collector/requirements.txt
+      - run: cd collector && python -m pytest -q
+      - name: Collecte
+        run: cd collector && python -m veille
+        env:
+          ADRESSE_NEUILLY_PLAISANCE: ${{ secrets.ADRESSE_NEUILLY_PLAISANCE }}
+          ADRESSE_TOULOUSE_TROIS_COCUS: ${{ secrets.ADRESSE_TOULOUSE_TROIS_COCUS }}
+      - name: Enregistre l'état et les données
+        run: |
+          git config user.name "veille-bot"
+          git config user.email "veille-bot@users.noreply.github.com"
+          git add collector/etat.json web/public/data
+          git diff --cached --quiet || git commit -m "Collecte du $(date -u +%F)"
+          git push
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: cd web && npm ci && npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web/dist }
+
+  publication:
+    needs: collecte
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
