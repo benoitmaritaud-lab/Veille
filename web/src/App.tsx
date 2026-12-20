@@ -28,7 +28,7 @@ export default function App() {
   return (
     <div className="app">
       <header className="top">
-        <h1>Veille quartier</h1>
+        <h1>Ma veille</h1>
         {index && <span className="maj">Mis à jour le {fmtDate(index.genere_le)}</span>}
       </header>
       {index?.demo && <div className="demo">Données de démonstration : le collecteur n'a pas encore tourné.</div>}

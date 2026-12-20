@@ -68,7 +68,7 @@ export function CartePages({ s }: { s: SujetPages }) {
         {visibles.map(i => (
           <li key={i.url} className={i.nouveau ? 'nouveau' : ''}>
             <a href={i.url} target="_blank" rel="noreferrer">{i.pdf && <span className="pdf">PDF</span>}{i.titre}</a>
-            <span className="v-sub">{i.groupe ? `${i.groupe} · ` : ''}{i.source}{i.vu_le ? ` · repéré le ${fmtDate(i.vu_le)}` : ''}</span>
+            <span className="v-sub">{i.groupe ? `${i.groupe} · ` : ''}{i.source}{i.publie_le ? ` · publié le ${fmtDate(i.publie_le)}` : i.vu_le ? ` · repéré le ${fmtDate(i.vu_le)}` : ''}</span>
           </li>
         ))}
       </ul>

@@ -18,7 +18,7 @@ export interface SujetDvf extends SujetBase {
   ventes?: Vente[]; sources?: Source[]; avertissement?: string
 }
 
-export interface Item { titre: string; url: string; pdf: boolean; source: string; vu_le: string | null; nouveau: boolean; groupe?: string }
+export interface Item { titre: string; url: string; pdf: boolean; source: string; vu_le: string | null; nouveau: boolean; groupe?: string; publie_le?: string }
 export interface PageSuivie { nom: string; url: string; titre: string; modifiee_le: string | null; acces_refuse?: boolean }
 
 export interface SujetPages extends SujetBase {

@@ -20,7 +20,7 @@ def main() -> None:
     ap.add_argument("--config", default=str(ICI / "sources.yaml"))
     ap.add_argument("--sortie", default=str(ICI.parent / "web" / "public" / "data"))
     ap.add_argument("--etat", default=str(ICI / "etat.json"))
-    ap.add_argument("--seulement", help="id de quartier à traiter")
+    ap.add_argument("--seulement", help="id de l'onglet à traiter")
     args = ap.parse_args()
 
     config = yaml.safe_load(Path(args.config).read_text(encoding="utf-8"))
@@ -32,7 +32,8 @@ def main() -> None:
 
     index = {"genere_le": maintenant, "quartiers": []}
     with client() as http:
-        for q in config["quartiers"]:
+        # « quartiers » : veille locale (DVF + pages) ; « onglets » : autres thèmes (placements…).
+        for q in config.get("quartiers", []) + config.get("onglets", []):
             if args.seulement and q["id"] != args.seulement:
                 continue
             sujets_out = []

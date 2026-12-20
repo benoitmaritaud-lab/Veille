@@ -22,3 +22,11 @@ cd ../web && npm install && npm run dev
 
 Ajouter une page sous le sujet voulu dans `collector/sources.yaml`, avec un `filtre_liens`
 (expression régulière) pour ne garder que les liens utiles.
+
+## Ajouter un onglet ou un placement
+
+Les onglets hors quartiers (par ex. « Placements ») sont sous `onglets:` dans `collector/sources.yaml`.
+Pour suivre un nouveau placement, copier le bloc `scpi-primopierre` et changer `id`, `titre`,
+les `pages` (page de la société de gestion, flux Google Actualités
+`https://news.google.com/rss/search?q=%22NOM%22&hl=fr&gl=FR&ceid=FR:fr`) et `filtre_liens`.
+Pour un nouveau thème, ajouter un onglet avec ses propres sujets.

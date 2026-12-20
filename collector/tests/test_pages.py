@@ -44,3 +44,16 @@ def test_site_qui_refuse_les_robots_devient_un_lien_a_ouvrir():
     assert r["erreurs"] == []
     assert r["pages"] == [{"nom": "Mairie", "url": "https://ville.fr/conseils", "titre": "Mairie",
                            "modifiee_le": None, "acces_refuse": True}]
+
+
+RSS = """<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Primopierre - Google Actualités</title>
+<item><title>La SCPI Primopierre publie son bulletin du 3T 2026</title><link>https://news.example/a</link><pubDate>Tue, 10 Nov 2026 08:00:00 GMT</pubDate></item>
+<item><title>Autre sujet</title><link>https://news.example/b</link></item>
+</channel></rss>"""
+
+
+def test_flux_rss_lu_et_filtre():
+    sujet = {"pages": [{"nom": "Actualités", "url": "https://news.example/rss"}], "filtre_liens": "primopierre"}
+    r = pages.collecter(http_avec(RSS), sujet, {}, today=date(2026, 11, 12))
+    assert [(i["titre"], i["publie_le"]) for i in r["items"]] == [("La SCPI Primopierre publie son bulletin du 3T 2026", "2026-11-10")]
+    assert r["pages"][0]["titre"] == "Primopierre - Google Actualités"

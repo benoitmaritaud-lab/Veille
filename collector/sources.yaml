@@ -1,4 +1,5 @@
-# Configuration de la veille : quartiers et sources surveillées.
+# Configuration de la veille : un onglet par quartier ou par thème, et les sources surveillées.
+# Une page peut aussi être un flux RSS (par ex. une recherche Google Actualités).
 # Chaque sujet de type "pages" liste des pages web à surveiller. Le collecteur
 # relève les liens (PDF ou pages) qui correspondent au filtre et signale ceux
 # qui sont nouveaux depuis le dernier passage.
@@ -112,3 +113,21 @@ quartiers:
           - nom: PLUi-H approuvé le 18 décembre 2025
             url: https://metropole.toulouse.fr/plui-h-approuve-par-deliberation-du-18122025
         filtre_liens: "plui|oap|\\.pdf"
+
+# Autres onglets de veille (sans DVF). Chaque onglet liste des sujets de type "pages".
+onglets:
+  - id: placements
+    nom: Placements
+    sujets:
+      # Pour suivre un autre placement, copier ce bloc et changer id, titre, pages et filtre.
+      - id: scpi-primopierre
+        titre: SCPI Primopierre (Praemia REIM)
+        type: pages
+        pages:
+          - nom: Praemia REIM — page Primopierre (bulletins, rapports annuels)
+            url: https://www.praemiareim.fr/scpi-primopierre
+          - nom: Praemia REIM — actualités
+            url: https://www.praemiareim.fr/media
+          - nom: Google Actualités — Primopierre
+            url: https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr
+        filtre_liens: "primopierre"

@@ -10,7 +10,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'Veille quartier',
+        name: 'Ma veille',
         short_name: 'Veille',
         description: 'Tableaux de bord de veille sur mes quartiers',
         lang: 'fr',

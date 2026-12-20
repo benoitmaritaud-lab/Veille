@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import hashlib
 import re
+import xml.etree.ElementTree as ET
+from email.utils import parsedate_to_datetime
 from datetime import date
 from urllib.parse import urljoin, urldefrag, urlparse
 
@@ -21,8 +23,47 @@ def _texte_principal(soup: BeautifulSoup) -> str:
     return re.sub(r"\s+", " ", main.get_text(" ", strip=True))
 
 
+def extraire_flux(xml: str, filtre: str | None) -> tuple[list[dict], str]:
+    """Lit un flux RSS 2.0 ou Atom (par ex. Google Actualités) et renvoie ses articles filtrés."""
+    racine = ET.fromstring(xml)
+    motif = re.compile(filtre, re.I) if filtre else None
+    atom = "{http://www.w3.org/2005/Atom}"
+    titre_flux = racine.findtext("channel/title") or racine.findtext(f"{atom}title") or "Flux"
+    liens = []
+    for it in racine.iter("item"):
+        titre = re.sub(r"\s+", " ", it.findtext("title") or "").strip()
+        url = (it.findtext("link") or "").strip()
+        date_pub = it.findtext("pubDate")
+        if url:
+            liens.append((titre, url, date_pub))
+    for it in racine.iter(f"{atom}entry"):
+        lien = it.find(f"{atom}link")
+        url = lien.get("href", "") if lien is not None else ""
+        if url:
+            liens.append(((it.findtext(f"{atom}title") or "").strip(), url, it.findtext(f"{atom}updated")))
+    out = []
+    for titre, url, date_pub in liens:
+        if motif and not (motif.search(url) or motif.search(titre)):
+            continue
+        item = {"titre": titre[:200] or url, "url": url, "pdf": url.lower().endswith(".pdf")}
+        if date_pub:
+            try:
+                item["publie_le"] = parsedate_to_datetime(date_pub).date().isoformat()
+            except (TypeError, ValueError):
+                item["publie_le"] = date_pub[:10]
+        out.append(item)
+    return out, titre_flux
+
+
+def est_flux(texte: str) -> bool:
+    debut = texte.lstrip()[:400].lower()
+    return debut.startswith("<?xml") and ("<rss" in debut or "<feed" in debut) or debut.startswith(("<rss", "<feed"))
+
+
 def extraire_liens(html: str, base_url: str, filtre: str | None) -> tuple[list[dict], str]:
-    """Renvoie les liens filtrés de la page et une empreinte de son texte principal."""
+    """Renvoie les liens filtrés de la page (ou du flux RSS) et le titre de la page."""
+    if est_flux(html):
+        return extraire_flux(html, filtre)
     soup = BeautifulSoup(html, "html.parser")
     titre_page = soup.title.get_text(strip=True) if soup.title else base_url
     motif = re.compile(filtre, re.I) if filtre else None
@@ -118,5 +159,5 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
     dedup: dict[str, dict] = {}
     for it in items:
         dedup.setdefault(it["url"], it)
-    tri = sorted(dedup.values(), key=lambda i: (i["vu_le"] or "", i["titre"]), reverse=True)
+    tri = sorted(dedup.values(), key=lambda i: (i.get("publie_le") or i["vu_le"] or "", i["titre"]), reverse=True)
     return {"type": "pages", "pages": pages_out, "items": tri[:200], "erreurs": erreurs}
