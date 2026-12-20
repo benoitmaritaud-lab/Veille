@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-20T16:29:39+00:00",
+ "genere_le": "2026-12-20T16:32:39+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T16:29:39+00:00",
+   "mis_a_jour": "2026-12-20T16:32:39+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-20T16:29:39+00:00",
+   "mis_a_jour": "2026-12-20T16:32:39+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-20T16:29:39+00:00",
+   "mis_a_jour": "2026-12-20T16:32:39+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-20T16:29:39+00:00",
+   "mis_a_jour": "2026-12-20T16:32:39+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1613,6 +1613,20 @@
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025",
      "titre": "Conseils Municipaux 2025 | Ville de Neuilly-Plaisance",
      "modifiee_le": "2026-12-20"
+    },
+    {
+     "nom": "Grand Paris Grand Est — conseils de territoire (année)",
+     "url": "https://www.grandparisgrandest.fr/fr/publications/conseils-de-territoire-2026",
+     "titre": "Grand Paris Grand Est — conseils de territoire (année)",
+     "modifiee_le": null,
+     "acces_refuse": true
+    },
+    {
+     "nom": "Grand Paris Grand Est — les instances",
+     "url": "https://www.grandparisgrandest.fr/fr/les-instances",
+     "titre": "Grand Paris Grand Est — les instances",
+     "modifiee_le": null,
+     "acces_refuse": true
     }
    ],
    "items": [
@@ -2254,340 +2268,32 @@
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
-    },
-    {
-     "titre": "2025 12 10 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2392-2025-12-10-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 10 15 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2334-2025-10-15-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 07 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2213-2025-07-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 05 21 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2119-2025-05-21-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 04 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1980-2025-04-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 03 19 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1946-2025-03-19-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 02 05 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1878-2025-02-05-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
     }
    ],
-   "erreurs": [
-    "Grand Paris Grand Est — conseils de territoire (année) : HTTP 418",
-    "Grand Paris Grand Est — conseils de territoire (année) : HTTP 418",
-    "Grand Paris Grand Est — les instances : HTTP 418"
-   ],
-   "statut": "partiel"
+   "erreurs": [],
+   "statut": "ok"
   },
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-20T16:29:39+00:00",
+   "mis_a_jour": "2026-12-20T16:32:39+00:00",
    "type": "pages",
    "pages": [
+    {
+     "nom": "Grand Paris Grand Est — pièces du PLUi (dont OAP sectorielles)",
+     "url": "https://www.grandparisgrandest.fr/a-mon-service/pour-mon-logement-et-mon-habitat/consulter-le-plui/consulter-les-pieces-du-plui/",
+     "titre": "Grand Paris Grand Est — pièces du PLUi (dont OAP sectorielles)",
+     "modifiee_le": null,
+     "acces_refuse": true
+    },
     {
      "nom": "Mairie — urbanisme",
      "url": "https://www.mairie-neuillyplaisance.com/services/urbanisme/",
      "titre": "PLU de Neuilly Urbanisme & Démarches | Ville de Neuilly-Plaisance",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-20"
     }
    ],
    "items": [
-    {
-     "titre": "Économie",
-     "url": "https://www.mairie-neuillyplaisance.com/services/economie/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "À votre écoute",
-     "url": "https://www.mairie-neuillyplaisance.com/vie-municipale/a-votre-ecoute",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "sorties",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/sorties?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "senior",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/senior?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "education",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/education?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "cinema",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/cinema?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "aide",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/aide?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Vie municipale",
-     "url": "https://www.mairie-neuillyplaisance.com/vie-municipale/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Vacances",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/vacances?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Vos démarches",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/vos-demarches",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Remise en conformité du réseau fibre",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/la-fibre-a-neuilly-plaisance",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Le Règlement Local de Publicité intercommunal",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/le-reglement-local-de-publicite-intercommunal",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Le Guichet Numérique des Autorisations d'Urbanisme",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/le-guichet-numerique-des-autorisations-d-urbanisme",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Infos antennes relais 5G",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/infos-antennes-relais-5g",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Information sur les risques majeurs",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/information-sur-les-risques-majeurs",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme FAQ",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/faq",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Urbanisme Classement sonore des infrastructures de transports terrestres",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/classement-sonore-des-infrastructures-des-transports-terrestres",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Sécurité",
-     "url": "https://www.mairie-neuillyplaisance.com/services/securite/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Sport",
-     "url": "https://www.mairie-neuillyplaisance.com/services/sport/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Services",
-     "url": "https://www.mairie-neuillyplaisance.com/services/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Senior & Solidarité",
-     "url": "https://www.mairie-neuillyplaisance.com/services/senior-solidarite/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Santé",
-     "url": "https://www.mairie-neuillyplaisance.com/services/sante/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "S'installer à Neuilly-Plaisance",
-     "url": "https://www.mairie-neuillyplaisance.com/infos-pratiques/emmenager-a-neuilly-plaisance",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Restauration scolaire",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/restauration-scolaire?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Programme cinéma",
-     "url": "https://www.mairie-neuillyplaisance.com/le-7eme-art-et-le-cinema-la-fauvette-/programme-cinema",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Plan interactif",
-     "url": "https://www.mairie-neuillyplaisance.com/vie-municipale/plan-interactif",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Plan du site",
-     "url": "https://www.mairie-neuillyplaisance.com/plan-du-site",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Plan de circulation",
-     "url": "https://www.mairie-neuillyplaisance.com/actualites/plan-de-circulation-les-noceens-ont-les-cartes-en-main",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Petite enfance, Enfance & Jeunesse",
-     "url": "https://www.mairie-neuillyplaisance.com/services/enfance-jeunesse/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Partager une idée",
-     "url": "https://www.mairie-neuillyplaisance.com/vie-municipale/partager-une-idee",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Neuilly-Plaisance Réhabilitation thermique du 8 rue Paul Letombe",
-     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/rehabilitation-thermique-du-8-rue-paul-letombe",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
     {
      "titre": "Neuilly-Plaisance Plan Local d’Urbanisme Intercommunal (PLUi)",
      "url": "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui",
@@ -2595,124 +2301,10 @@
      "source": "Mairie — urbanisme",
      "vu_le": "2026-12-20",
      "nouveau": true
-    },
-    {
-     "titre": "Mentions légales",
-     "url": "https://www.mairie-neuillyplaisance.com/mentions-legales",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Inscription newsletter",
-     "url": "https://www.mairie-neuillyplaisance.com/newsletter/modify",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Infos pratiques",
-     "url": "https://www.mairie-neuillyplaisance.com/infos-pratiques/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Emploi",
-     "url": "https://www.mairie-neuillyplaisance.com/services/emploi/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Démarches administratives",
-     "url": "https://www.mairie-neuillyplaisance.com/services/demarches-administratives/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Devenir bénévole",
-     "url": "https://www.mairie-neuillyplaisance.com/associations/devenir-benevole",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Contact",
-     "url": "https://www.mairie-neuillyplaisance.com/vie-municipale/contact",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Cadre de vie / Environnement",
-     "url": "https://www.mairie-neuillyplaisance.com/services/environnement/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Associations",
-     "url": "https://www.mairie-neuillyplaisance.com/services/associations/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Art & Culture",
-     "url": "https://www.mairie-neuillyplaisance.com/services/art-culture/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Annuaire",
-     "url": "https://www.mairie-neuillyplaisance.com/tags/annuaire?module=137",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Agenda",
-     "url": "https://www.mairie-neuillyplaisance.com/agenda",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Actualités",
-     "url": "https://www.mairie-neuillyplaisance.com/actualites/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Accueil",
-     "url": "https://www.mairie-neuillyplaisance.com/",
-     "pdf": false,
-     "source": "Mairie — urbanisme",
-     "vu_le": "2026-12-20",
-     "nouveau": true
     }
    ],
-   "erreurs": [
-    "Grand Paris Grand Est — pièces du PLUi (dont OAP sectorielles) : HTTP 418"
-   ],
-   "statut": "partiel"
+   "erreurs": [],
+   "statut": "ok"
   }
  ]
 }
