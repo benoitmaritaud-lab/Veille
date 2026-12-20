@@ -1,1 +1,13 @@
-{"genere_le": "2026-12-20T06:00:00+00:00", "demo": true, "quartiers": [{"id": "neuilly-plaisance", "nom": "Neuilly-Plaisance"}, {"id": "toulouse-trois-cocus", "nom": "Toulouse · Trois-Cocus"}]}
+{
+ "genere_le": "2026-12-20T15:51:41+00:00",
+ "quartiers": [
+  {
+   "id": "neuilly-plaisance",
+   "nom": "Neuilly-Plaisance"
+  },
+  {
+   "id": "toulouse-trois-cocus",
+   "nom": "Toulouse · Trois-Cocus"
+  }
+ ]
+}

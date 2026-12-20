@@ -1,1 +1,1786 @@
-{"id": "neuilly-plaisance", "nom": "Neuilly-Plaisance", "genere_le": "2026-12-20T06:00:00+00:00", "demo": true, "sujets": [{"id": "dvf", "titre": "Prix au m² (DVF)", "type": "dvf", "statut": "ok", "mis_a_jour": "2026-12-20T06:00:00+00:00", "centre": [48.8627, 2.5086], "rayon_m": 600, "derniere_vente": "2025-10-19", "quartier": {"Appartement": {"nombre": 120, "mediane_m2": 4910, "par_semestre": [{"periode": "2021-S2", "mediane_m2": 4824, "nombre": 16}, {"periode": "2022-S1", "mediane_m2": 4654, "nombre": 11}, {"periode": "2022-S2", "mediane_m2": 5201, "nombre": 17}, {"periode": "2023-S1", "mediane_m2": 5122, "nombre": 11}, {"periode": "2023-S2", "mediane_m2": 4739, "nombre": 13}, {"periode": "2024-S1", "mediane_m2": 4937, "nombre": 13}, {"periode": "2024-S2", "mediane_m2": 4960, "nombre": 16}, {"periode": "2025-S1", "mediane_m2": 4757, "nombre": 17}, {"periode": "2025-S2", "mediane_m2": 5076, "nombre": 6}]}}, "commune": {"Appartement": {"nombre": 120, "mediane_m2": 4910, "par_semestre": [{"periode": "2021-S2", "mediane_m2": 4824, "nombre": 16}, {"periode": "2022-S1", "mediane_m2": 4654, "nombre": 11}, {"periode": "2022-S2", "mediane_m2": 5201, "nombre": 17}, {"periode": "2023-S1", "mediane_m2": 5122, "nombre": 11}, {"periode": "2023-S2", "mediane_m2": 4739, "nombre": 13}, {"periode": "2024-S1", "mediane_m2": 4937, "nombre": 13}, {"periode": "2024-S2", "mediane_m2": 4960, "nombre": 16}, {"periode": "2025-S1", "mediane_m2": 4757, "nombre": 17}, {"periode": "2025-S2", "mediane_m2": 5076, "nombre": 6}]}}, "ventes": [{"id": "demo-99", "date": "2025-10-19", "type": "Appartement", "surface": 34, "pieces": 1, "prix": 191148, "prix_m2": 5622, "adresse": "Adresse fictive", "lat": 48.86354369915784, "lon": 2.5070945008838668, "distance_m": 290}, {"id": "demo-91", "date": "2025-10-01", "type": "Appartement", "surface": 66, "pieces": 3, "prix": 263670, "prix_m2": 3995, "adresse": "Adresse fictive", "lat": 48.862238514656894, "lon": 2.5080955214373923, "distance_m": 332}, {"id": "demo-16", "date": "2025-08-25", "type": "Appartement", "surface": 90, "pieces": 4, "prix": 504810, "prix_m2": 5609, "adresse": "Adresse fictive", "lat": 48.862849426268184, "lon": 2.509213578647784, "distance_m": 456}, {"id": "demo-59", "date": "2025-08-02", "type": "Appartement", "surface": 34, "pieces": 1, "prix": 137258, "prix_m2": 4037, "adresse": "Adresse fictive", "lat": 48.85877933570688, "lon": 2.5111072873973983, "distance_m": 387}, {"id": "demo-51", "date": "2025-07-27", "type": "Appartement", "surface": 65, "pieces": 2, "prix": 317980, "prix_m2": 4892, "adresse": "Adresse fictive", "lat": 48.86120624688855, "lon": 2.5042296479004764, "distance_m": 344}, {"id": "demo-98", "date": "2025-07-17", "type": "Appartement", "surface": 44, "pieces": 2, "prix": 231396, "prix_m2": 5259, "adresse": "Adresse fictive", "lat": 48.86619694367631, "lon": 2.511424736853708, "distance_m": 202}, {"id": "demo-100", "date": "2025-06-20", "type": "Appartement", "surface": 77, "pieces": 3, "prix": 441903, "prix_m2": 5739, "adresse": "Adresse fictive", "lat": 48.86305397406242, "lon": 2.505120699669575, "distance_m": 285}, {"id": "demo-95", "date": "2025-06-09", "type": "Appartement", "surface": 46, "pieces": 2, "prix": 224986, "prix_m2": 4891, "adresse": "Adresse fictive", "lat": 48.86405072335785, "lon": 2.5055736112176943, "distance_m": 558}, {"id": "demo-2", "date": "2025-05-26", "type": "Appartement", "surface": 82, "pieces": 3, "prix": 371050, "prix_m2": 4525, "adresse": "Adresse fictive", "lat": 48.86511461093597, "lon": 2.509511534350013, "distance_m": 124}, {"id": "demo-103", "date": "2025-05-15", "type": "Appartement", "surface": 36, "pieces": 1, "prix": 172656, "prix_m2": 4796, "adresse": "Adresse fictive", "lat": 48.86421126589035, "lon": 2.5096499391931597, "distance_m": 233}, {"id": "demo-53", "date": "2025-05-10", "type": "Appartement", "surface": 85, "pieces": 3, "prix": 451775, "prix_m2": 5315, "adresse": "Adresse fictive", "lat": 48.860772687934826, "lon": 2.5090160226291296, "distance_m": 334}, {"id": "demo-4", "date": "2025-05-06", "type": "Appartement", "surface": 52, "pieces": 2, "prix": 308308, "prix_m2": 5929, "adresse": "Adresse fictive", "lat": 48.86450682081157, "lon": 2.508876294143624, "distance_m": 468}, {"id": "demo-86", "date": "2025-04-30", "type": "Appartement", "surface": 82, "pieces": 3, "prix": 456986, "prix_m2": 5573, "adresse": "Adresse fictive", "lat": 48.86516923696131, "lon": 2.5133361610954985, "distance_m": 578}, {"id": "demo-29", "date": "2025-03-13", "type": "Appartement", "surface": 79, "pieces": 3, "prix": 324769, "prix_m2": 4111, "adresse": "Adresse fictive", "lat": 48.86108884759698, "lon": 2.513279033101509, "distance_m": 68}, {"id": "demo-105", "date": "2025-03-11", "type": "Appartement", "surface": 72, "pieces": 3, "prix": 354816, "prix_m2": 4928, "adresse": "Adresse fictive", "lat": 48.86316120743374, "lon": 2.504097423795503, "distance_m": 324}, {"id": "demo-106", "date": "2025-02-27", "type": "Appartement", "surface": 59, "pieces": 2, "prix": 277536, "prix_m2": 4704, "adresse": "Adresse fictive", "lat": 48.86461875924063, "lon": 2.5075255913019956, "distance_m": 429}, {"id": "demo-50", "date": "2025-02-25", "type": "Appartement", "surface": 65, "pieces": 2, "prix": 264745, "prix_m2": 4073, "adresse": "Adresse fictive", "lat": 48.85878404921215, "lon": 2.5134258362655046, "distance_m": 322}, {"id": "demo-93", "date": "2025-02-16", "type": "Appartement", "surface": 73, "pieces": 3, "prix": 347261, "prix_m2": 4757, "adresse": "Adresse fictive", "lat": 48.8631551085236, "lon": 2.5135483084140433, "distance_m": 543}, {"id": "demo-13", "date": "2025-02-15", "type": "Appartement", "surface": 46, "pieces": 2, "prix": 199180, "prix_m2": 4330, "adresse": "Adresse fictive", "lat": 48.86051549876821, "lon": 2.503723015848586, "distance_m": 224}, {"id": "demo-73", "date": "2025-02-11", "type": "Appartement", "surface": 72, "pieces": 3, "prix": 310464, "prix_m2": 4312, "adresse": "Adresse fictive", "lat": 48.86482822287037, "lon": 2.5124300956937553, "distance_m": 339}, {"id": "demo-28", "date": "2025-01-12", "type": "Appartement", "surface": 82, "pieces": 3, "prix": 363998, "prix_m2": 4439, "adresse": "Adresse fictive", "lat": 48.86388805134479, "lon": 2.507548980098583, "distance_m": 348}, {"id": "demo-7", "date": "2025-01-09", "type": "Appartement", "surface": 62, "pieces": 2, "prix": 262570, "prix_m2": 4235, "adresse": "Adresse fictive", "lat": 48.86136156148288, "lon": 2.5108148440758327, "distance_m": 532}, {"id": "demo-110", "date": "2025-01-02", "type": "Appartement", "surface": 46, "pieces": 2, "prix": 263718, "prix_m2": 5733, "adresse": "Adresse fictive", "lat": 48.863333172717304, "lon": 2.509414331390943, "distance_m": 171}, {"id": "demo-19", "date": "2024-12-28", "type": "Appartement", "surface": 67, "pieces": 3, "prix": 325687, "prix_m2": 4861, "adresse": "Adresse fictive", "lat": 48.85892379987267, "lon": 2.5058960503127703, "distance_m": 201}, {"id": "demo-64", "date": "2024-12-28", "type": "Appartement", "surface": 51, "pieces": 2, "prix": 219708, "prix_m2": 4308, "adresse": "Adresse fictive", "lat": 48.862161104007804, "lon": 2.5051789694375217, "distance_m": 273}, {"id": "demo-111", "date": "2024-11-23", "type": "Appartement", "surface": 58, "pieces": 2, "prix": 282112, "prix_m2": 4864, "adresse": "Adresse fictive", "lat": 48.86000028636089, "lon": 2.5113846323801647, "distance_m": 471}, {"id": "demo-26", "date": "2024-11-22", "type": "Appartement", "surface": 80, "pieces": 3, "prix": 445680, "prix_m2": 5571, "adresse": "Adresse fictive", "lat": 48.85886654486807, "lon": 2.503778645208278, "distance_m": 169}, {"id": "demo-52", "date": "2024-11-13", "type": "Appartement", "surface": 83, "pieces": 3, "prix": 346525, "prix_m2": 4175, "adresse": "Adresse fictive", "lat": 48.86042154616028, "lon": 2.5097780688001157, "distance_m": 575}, {"id": "demo-40", "date": "2024-11-11", "type": "Appartement", "surface": 89, "pieces": 4, "prix": 500091, "prix_m2": 5619, "adresse": "Adresse fictive", "lat": 48.861644863995245, "lon": 2.50700285235002, "distance_m": 318}, {"id": "demo-75", "date": "2024-10-30", "type": "Appartement", "surface": 35, "pieces": 1, "prix": 197715, "prix_m2": 5649, "adresse": "Adresse fictive", "lat": 48.865872834968926, "lon": 2.5132007881696485, "distance_m": 406}, {"id": "demo-34", "date": "2024-10-24", "type": "Appartement", "surface": 49, "pieces": 2, "prix": 241521, "prix_m2": 4929, "adresse": "Adresse fictive", "lat": 48.866203631214255, "lon": 2.507500605387693, "distance_m": 536}, {"id": "demo-32", "date": "2024-09-10", "type": "Appartement", "surface": 83, "pieces": 3, "prix": 356402, "prix_m2": 4294, "adresse": "Adresse fictive", "lat": 48.86564224851548, "lon": 2.513337752361597, "distance_m": 541}, {"id": "demo-20", "date": "2024-08-01", "type": "Appartement", "surface": 48, "pieces": 2, "prix": 271584, "prix_m2": 5658, "adresse": "Adresse fictive", "lat": 48.865087511524614, "lon": 2.511570975626355, "distance_m": 281}, {"id": "demo-89", "date": "2024-07-21", "type": "Appartement", "surface": 62, "pieces": 2, "prix": 363506, "prix_m2": 5863, "adresse": "Adresse fictive", "lat": 48.864788525278826, "lon": 2.5133351978458003, "distance_m": 159}, {"id": "demo-78", "date": "2024-07-19", "type": "Appartement", "surface": 30, "pieces": 1, "prix": 149760, "prix_m2": 4992, "adresse": "Adresse fictive", "lat": 48.85942321431684, "lon": 2.5061518392494655, "distance_m": 123}, {"id": "demo-49", "date": "2024-07-16", "type": "Appartement", "surface": 62, "pieces": 2, "prix": 312666, "prix_m2": 5043, "adresse": "Adresse fictive", "lat": 48.86439288757306, "lon": 2.5067445974186158, "distance_m": 232}, {"id": "demo-66", "date": "2024-07-13", "type": "Appartement", "surface": 81, "pieces": 3, "prix": 456759, "prix_m2": 5639, "adresse": "Adresse fictive", "lat": 48.86232647742097, "lon": 2.5075571044472076, "distance_m": 366}, {"id": "demo-14", "date": "2024-07-10", "type": "Appartement", "surface": 54, "pieces": 2, "prix": 256770, "prix_m2": 4755, "adresse": "Adresse fictive", "lat": 48.861450607130074, "lon": 2.5120746098948863, "distance_m": 381}, {"id": "demo-92", "date": "2024-07-09", "type": "Appartement", "surface": 76, "pieces": 3, "prix": 351576, "prix_m2": 4626, "adresse": "Adresse fictive", "lat": 48.864549069040024, "lon": 2.5093141504058463, "distance_m": 135}, {"id": "demo-70", "date": "2024-06-17", "type": "Appartement", "surface": 65, "pieces": 2, "prix": 321490, "prix_m2": 4946, "adresse": "Adresse fictive", "lat": 48.86389071673872, "lon": 2.507983169556417, "distance_m": 251}, {"id": "demo-104", "date": "2024-06-16", "type": "Appartement", "surface": 51, "pieces": 2, "prix": 225624, "prix_m2": 4424, "adresse": "Adresse fictive", "lat": 48.861371563402955, "lon": 2.5042855417098764, "distance_m": 555}, {"id": "demo-9", "date": "2024-04-30", "type": "Appartement", "surface": 75, "pieces": 3, "prix": 384000, "prix_m2": 5120, "adresse": "Adresse fictive", "lat": 48.85897620664121, "lon": 2.5060273997354305, "distance_m": 433}, {"id": "demo-35", "date": "2024-04-19", "type": "Appartement", "surface": 27, "pieces": 1, "prix": 124173, "prix_m2": 4599, "adresse": "Adresse fictive", "lat": 48.865672972059386, "lon": 2.5125967826963476, "distance_m": 38}, {"id": "demo-5", "date": "2024-04-11", "type": "Appartement", "surface": 54, "pieces": 2, "prix": 250506, "prix_m2": 4639, "adresse": "Adresse fictive", "lat": 48.864114788318794, "lon": 2.5112094773754183, "distance_m": 316}, {"id": "demo-77", "date": "2024-04-09", "type": "Appartement", "surface": 75, "pieces": 3, "prix": 402975, "prix_m2": 5373, "adresse": "Adresse fictive", "lat": 48.86148385206365, "lon": 2.5087505580429332, "distance_m": 188}, {"id": "demo-115", "date": "2024-04-08", "type": "Appartement", "surface": 81, "pieces": 3, "prix": 375192, "prix_m2": 4632, "adresse": "Adresse fictive", "lat": 48.865402948944244, "lon": 2.504780671052131, "distance_m": 196}, {"id": "demo-60", "date": "2024-04-06", "type": "Appartement", "surface": 85, "pieces": 3, "prix": 481185, "prix_m2": 5661, "adresse": "Adresse fictive", "lat": 48.859933436769296, "lon": 2.508614295859467, "distance_m": 355}, {"id": "demo-97", "date": "2024-04-05", "type": "Appartement", "surface": 56, "pieces": 2, "prix": 292432, "prix_m2": 5222, "adresse": "Adresse fictive", "lat": 48.863889963477305, "lon": 2.5098967535868866, "distance_m": 436}, {"id": "demo-101", "date": "2024-03-19", "type": "Appartement", "surface": 46, "pieces": 2, "prix": 224434, "prix_m2": 4879, "adresse": "Adresse fictive", "lat": 48.859063104478764, "lon": 2.508702809227901, "distance_m": 452}, {"id": "demo-15", "date": "2024-01-27", "type": "Appartement", "surface": 59, "pieces": 2, "prix": 310281, "prix_m2": 5259, "adresse": "Adresse fictive", "lat": 48.863571558604065, "lon": 2.5108940018032273, "distance_m": 412}, {"id": "demo-24", "date": "2024-01-18", "type": "Appartement", "surface": 66, "pieces": 3, "prix": 325842, "prix_m2": 4937, "adresse": "Adresse fictive", "lat": 48.859613525165535, "lon": 2.5067200492670056, "distance_m": 371}, {"id": "demo-118", "date": "2024-01-12", "type": "Appartement", "surface": 58, "pieces": 2, "prix": 267264, "prix_m2": 4608, "adresse": "Adresse fictive", "lat": 48.86344894869988, "lon": 2.512694870627958, "distance_m": 100}, {"id": "demo-80", "date": "2023-12-29", "type": "Appartement", "surface": 55, "pieces": 2, "prix": 320045, "prix_m2": 5819, "adresse": "Adresse fictive", "lat": 48.86175882650256, "lon": 2.5116271153080034, "distance_m": 463}, {"id": "demo-84", "date": "2023-12-16", "type": "Appartement", "surface": 27, "pieces": 1, "prix": 107379, "prix_m2": 3977, "adresse": "Adresse fictive", "lat": 48.86648473184142, "lon": 2.506022391909013, "distance_m": 286}, {"id": "demo-8", "date": "2023-11-12", "type": "Appartement", "surface": 89, "pieces": 4, "prix": 493238, "prix_m2": 5542, "adresse": "Adresse fictive", "lat": 48.86406244453131, "lon": 2.506633685109329, "distance_m": 531}, {"id": "demo-25", "date": "2023-11-10", "type": "Appartement", "surface": 49, "pieces": 2, "prix": 216727, "prix_m2": 4423, "adresse": "Adresse fictive", "lat": 48.860727665191874, "lon": 2.5109015223078517, "distance_m": 234}, {"id": "demo-31", "date": "2023-10-31", "type": "Appartement", "surface": 57, "pieces": 2, "prix": 237804, "prix_m2": 4172, "adresse": "Adresse fictive", "lat": 48.86318573856823, "lon": 2.5121052666096326, "distance_m": 242}, {"id": "demo-10", "date": "2023-10-27", "type": "Appartement", "surface": 47, "pieces": 2, "prix": 217892, "prix_m2": 4636, "adresse": "Adresse fictive", "lat": 48.86576185619253, "lon": 2.5113583764995995, "distance_m": 403}, {"id": "demo-18", "date": "2023-10-25", "type": "Appartement", "surface": 87, "pieces": 3, "prix": 479370, "prix_m2": 5510, "adresse": "Adresse fictive", "lat": 48.86201539615071, "lon": 2.5036158474995553, "distance_m": 573}, {"id": "demo-42", "date": "2023-10-11", "type": "Appartement", "surface": 34, "pieces": 1, "prix": 158474, "prix_m2": 4661, "adresse": "Adresse fictive", "lat": 48.866629867016556, "lon": 2.5050732838294287, "distance_m": 148}, {"id": "demo-69", "date": "2023-09-23", "type": "Appartement", "surface": 76, "pieces": 3, "prix": 323304, "prix_m2": 4254, "adresse": "Adresse fictive", "lat": 48.859413977827636, "lon": 2.50845996700879, "distance_m": 201}, {"id": "demo-81", "date": "2023-09-22", "type": "Appartement", "surface": 46, "pieces": 2, "prix": 262154, "prix_m2": 5699, "adresse": "Adresse fictive", "lat": 48.86220503159322, "lon": 2.509824025481111, "distance_m": 519}, {"id": "demo-12", "date": "2023-07-29", "type": "Appartement", "surface": 87, "pieces": 3, "prix": 465624, "prix_m2": 5352, "adresse": "Adresse fictive", "lat": 48.86245456112882, "lon": 2.5066852942692774, "distance_m": 423}, {"id": "demo-112", "date": "2023-07-10", "type": "Appartement", "surface": 64, "pieces": 2, "prix": 344832, "prix_m2": 5388, "adresse": "Adresse fictive", "lat": 48.860623948831304, "lon": 2.5107815814231476, "distance_m": 332}, {"id": "demo-87", "date": "2023-07-02", "type": "Appartement", "surface": 87, "pieces": 3, "prix": 412293, "prix_m2": 4739, "adresse": "Adresse fictive", "lat": 48.859674400089325, "lon": 2.5056894522644986, "distance_m": 412}, {"id": "demo-38", "date": "2023-06-05", "type": "Appartement", "surface": 87, "pieces": 3, "prix": 471627, "prix_m2": 5421, "adresse": "Adresse fictive", "lat": 48.86296016332117, "lon": 2.5042532276962297, "distance_m": 61}, {"id": "demo-43", "date": "2023-05-30", "type": "Appartement", "surface": 39, "pieces": 1, "prix": 199758, "prix_m2": 5122, "adresse": "Adresse fictive", "lat": 48.86495522881306, "lon": 2.507380396288384, "distance_m": 583}, {"id": "demo-37", "date": "2023-05-26", "type": "Appartement", "surface": 79, "pieces": 3, "prix": 342386, "prix_m2": 4334, "adresse": "Adresse fictive", "lat": 48.864095640557785, "lon": 2.5119770107015396, "distance_m": 580}, {"id": "demo-72", "date": "2023-05-22", "type": "Appartement", "surface": 60, "pieces": 2, "prix": 349260, "prix_m2": 5821, "adresse": "Adresse fictive", "lat": 48.860455753460414, "lon": 2.5128160350882673, "distance_m": 543}, {"id": "demo-57", "date": "2023-05-16", "type": "Appartement", "surface": 37, "pieces": 1, "prix": 184371, "prix_m2": 4983, "adresse": "Adresse fictive", "lat": 48.86333188349053, "lon": 2.50955962540001, "distance_m": 270}, {"id": "demo-62", "date": "2023-04-16", "type": "Appartement", "surface": 64, "pieces": 2, "prix": 264064, "prix_m2": 4126, "adresse": "Adresse fictive", "lat": 48.86281486600844, "lon": 2.5127935693921066, "distance_m": 320}, {"id": "demo-3", "date": "2023-04-12", "type": "Appartement", "surface": 28, "pieces": 1, "prix": 110908, "prix_m2": 3961, "adresse": "Adresse fictive", "lat": 48.8638963690842, "lon": 2.5036920493855437, "distance_m": 410}, {"id": "demo-109", "date": "2023-04-10", "type": "Appartement", "surface": 80, "pieces": 3, "prix": 459520, "prix_m2": 5744, "adresse": "Adresse fictive", "lat": 48.86068741196307, "lon": 2.5062909146599397, "distance_m": 94}, {"id": "demo-30", "date": "2023-03-20", "type": "Appartement", "surface": 34, "pieces": 1, "prix": 190332, "prix_m2": 5598, "adresse": "Adresse fictive", "lat": 48.86118290901882, "lon": 2.5129928843213527, "distance_m": 182}, {"id": "demo-74", "date": "2023-03-04", "type": "Appartement", "surface": 63, "pieces": 2, "prix": 351477, "prix_m2": 5579, "adresse": "Adresse fictive", "lat": 48.86167291464598, "lon": 2.510612826629078, "distance_m": 495}, {"id": "demo-83", "date": "2023-01-20", "type": "Appartement", "surface": 56, "pieces": 2, "prix": 260904, "prix_m2": 4659, "adresse": "Adresse fictive", "lat": 48.86317499299073, "lon": 2.5131980412654458, "distance_m": 561}, {"id": "demo-79", "date": "2022-12-30", "type": "Appartement", "surface": 35, "pieces": 1, "prix": 200865, "prix_m2": 5739, "adresse": "Adresse fictive", "lat": 48.859813009272166, "lon": 2.511357572503157, "distance_m": 103}, {"id": "demo-108", "date": "2022-12-12", "type": "Appartement", "surface": 56, "pieces": 2, "prix": 308840, "prix_m2": 5515, "adresse": "Adresse fictive", "lat": 48.858944275799495, "lon": 2.512593933116528, "distance_m": 432}, {"id": "demo-65", "date": "2022-11-30", "type": "Appartement", "surface": 33, "pieces": 1, "prix": 171633, "prix_m2": 5201, "adresse": "Adresse fictive", "lat": 48.862273559928425, "lon": 2.507901714118516, "distance_m": 276}, {"id": "demo-22", "date": "2022-11-24", "type": "Appartement", "surface": 59, "pieces": 2, "prix": 241369, "prix_m2": 4091, "adresse": "Adresse fictive", "lat": 48.863698416673216, "lon": 2.507044228640965, "distance_m": 91}, {"id": "demo-71", "date": "2022-11-01", "type": "Appartement", "surface": 65, "pieces": 2, "prix": 314470, "prix_m2": 4838, "adresse": "Adresse fictive", "lat": 48.86253061510065, "lon": 2.5058506208503877, "distance_m": 442}, {"id": "demo-41", "date": "2022-10-25", "type": "Appartement", "surface": 87, "pieces": 3, "prix": 360267, "prix_m2": 4141, "adresse": "Adresse fictive", "lat": 48.86310936379255, "lon": 2.504642749980146, "distance_m": 60}, {"id": "demo-117", "date": "2022-10-18", "type": "Appartement", "surface": 55, "pieces": 2, "prix": 300795, "prix_m2": 5469, "adresse": "Adresse fictive", "lat": 48.862400606438335, "lon": 2.509399327447235, "distance_m": 236}, {"id": "demo-44", "date": "2022-10-02", "type": "Appartement", "surface": 35, "pieces": 1, "prix": 200375, "prix_m2": 5725, "adresse": "Adresse fictive", "lat": 48.86161913443152, "lon": 2.506555526081059, "distance_m": 567}, {"id": "demo-58", "date": "2022-09-24", "type": "Appartement", "surface": 27, "pieces": 1, "prix": 147042, "prix_m2": 5446, "adresse": "Adresse fictive", "lat": 48.861914189235705, "lon": 2.5062806381755474, "distance_m": 92}, {"id": "demo-82", "date": "2022-09-08", "type": "Appartement", "surface": 40, "pieces": 1, "prix": 188600, "prix_m2": 4715, "adresse": "Adresse fictive", "lat": 48.86297243634511, "lon": 2.5126929603664645, "distance_m": 322}, {"id": "demo-1", "date": "2022-09-03", "type": "Appartement", "surface": 37, "pieces": 1, "prix": 178488, "prix_m2": 4824, "adresse": "Adresse fictive", "lat": 48.865846536340456, "lon": 2.507498088070211, "distance_m": 22}, {"id": "demo-85", "date": "2022-08-28", "type": "Appartement", "surface": 47, "pieces": 2, "prix": 208257, "prix_m2": 4431, "adresse": "Adresse fictive", "lat": 48.86303871544602, "lon": 2.5063322569721294, "distance_m": 276}, {"id": "demo-88", "date": "2022-08-24", "type": "Appartement", "surface": 61, "pieces": 2, "prix": 332450, "prix_m2": 5450, "adresse": "Adresse fictive", "lat": 48.865932142436954, "lon": 2.503841506406521, "distance_m": 33}, {"id": "demo-54", "date": "2022-08-12", "type": "Appartement", "surface": 56, "pieces": 2, "prix": 256312, "prix_m2": 4577, "adresse": "Adresse fictive", "lat": 48.865259816377204, "lon": 2.504494148125006, "distance_m": 478}, {"id": "demo-94", "date": "2022-08-12", "type": "Appartement", "surface": 84, "pieces": 3, "prix": 423696, "prix_m2": 5044, "adresse": "Adresse fictive", "lat": 48.862835299766594, "lon": 2.5129747657347195, "distance_m": 332}, {"id": "demo-47", "date": "2022-07-20", "type": "Appartement", "surface": 55, "pieces": 2, "prix": 297110, "prix_m2": 5402, "adresse": "Adresse fictive", "lat": 48.86339434299594, "lon": 2.5052201983478337, "distance_m": 481}, {"id": "demo-56", "date": "2022-07-18", "type": "Appartement", "surface": 65, "pieces": 2, "prix": 352040, "prix_m2": 5416, "adresse": "Adresse fictive", "lat": 48.86333205307087, "lon": 2.5128135146485873, "distance_m": 271}, {"id": "demo-76", "date": "2022-06-27", "type": "Appartement", "surface": 44, "pieces": 2, "prix": 192016, "prix_m2": 4364, "adresse": "Adresse fictive", "lat": 48.860440949508046, "lon": 2.509295173495978, "distance_m": 73}, {"id": "demo-107", "date": "2022-06-18", "type": "Appartement", "surface": 86, "pieces": 3, "prix": 465260, "prix_m2": 5410, "adresse": "Adresse fictive", "lat": 48.865633742917204, "lon": 2.5068964356032053, "distance_m": 247}, {"id": "demo-67", "date": "2022-06-17", "type": "Appartement", "surface": 58, "pieces": 2, "prix": 279560, "prix_m2": 4820, "adresse": "Adresse fictive", "lat": 48.86504453658142, "lon": 2.512926394380382, "distance_m": 39}, {"id": "demo-23", "date": "2022-06-08", "type": "Appartement", "surface": 45, "pieces": 2, "prix": 196785, "prix_m2": 4373, "adresse": "Adresse fictive", "lat": 48.86631566121388, "lon": 2.5101665650571072, "distance_m": 321}, {"id": "demo-48", "date": "2022-06-08", "type": "Appartement", "surface": 55, "pieces": 2, "prix": 230285, "prix_m2": 4187, "adresse": "Adresse fictive", "lat": 48.865460151213576, "lon": 2.5079510283463273, "distance_m": 407}, {"id": "demo-36", "date": "2022-05-18", "type": "Appartement", "surface": 50, "pieces": 2, "prix": 277050, "prix_m2": 5541, "adresse": "Adresse fictive", "lat": 48.8651891124956, "lon": 2.5092334053563103, "distance_m": 158}, {"id": "demo-0", "date": "2022-04-02", "type": "Appartement", "surface": 33, "pieces": 1, "prix": 144309, "prix_m2": 4373, "adresse": "Adresse fictive", "lat": 48.86266348069673, "lon": 2.508094910647887, "distance_m": 408}, {"id": "demo-63", "date": "2022-03-16", "type": "Appartement", "surface": 51, "pieces": 2, "prix": 211803, "prix_m2": 4153, "adresse": "Adresse fictive", "lat": 48.865983853395136, "lon": 2.5039175994589735, "distance_m": 343}, {"id": "demo-45", "date": "2022-02-20", "type": "Appartement", "surface": 83, "pieces": 3, "prix": 466211, "prix_m2": 5617, "adresse": "Adresse fictive", "lat": 48.85956184548062, "lon": 2.504057517342848, "distance_m": 322}, {"id": "demo-116", "date": "2022-01-12", "type": "Appartement", "surface": 53, "pieces": 2, "prix": 246662, "prix_m2": 4654, "adresse": "Adresse fictive", "lat": 48.86266018305121, "lon": 2.5073789427303232, "distance_m": 192}, {"id": "demo-55", "date": "2022-01-02", "type": "Appartement", "surface": 68, "pieces": 3, "prix": 387804, "prix_m2": 5703, "adresse": "Adresse fictive", "lat": 48.86182382840911, "lon": 2.506667842948515, "distance_m": 355}, {"id": "demo-11", "date": "2021-12-25", "type": "Appartement", "surface": 81, "pieces": 3, "prix": 414234, "prix_m2": 5114, "adresse": "Adresse fictive", "lat": 48.85956345009675, "lon": 2.5052369829714998, "distance_m": 422}, {"id": "demo-39", "date": "2021-12-21", "type": "Appartement", "surface": 42, "pieces": 1, "prix": 174972, "prix_m2": 4166, "adresse": "Adresse fictive", "lat": 48.86598790226806, "lon": 2.505729681949914, "distance_m": 360}, {"id": "demo-61", "date": "2021-12-05", "type": "Appartement", "surface": 90, "pieces": 4, "prix": 509670, "prix_m2": 5663, "adresse": "Adresse fictive", "lat": 48.860085936866966, "lon": 2.511362089829859, "distance_m": 164}, {"id": "demo-90", "date": "2021-12-01", "type": "Appartement", "surface": 89, "pieces": 4, "prix": 405662, "prix_m2": 4558, "adresse": "Adresse fictive", "lat": 48.86514383116431, "lon": 2.507971691830682, "distance_m": 385}, {"id": "demo-102", "date": "2021-11-20", "type": "Appartement", "surface": 70, "pieces": 3, "prix": 277830, "prix_m2": 3969, "adresse": "Adresse fictive", "lat": 48.862239868177156, "lon": 2.505241387604711, "distance_m": 185}, {"id": "demo-113", "date": "2021-11-17", "type": "Appartement", "surface": 38, "pieces": 1, "prix": 162526, "prix_m2": 4277, "adresse": "Adresse fictive", "lat": 48.8612709613259, "lon": 2.512886063171921, "distance_m": 211}, {"id": "demo-68", "date": "2021-11-05", "type": "Appartement", "surface": 70, "pieces": 3, "prix": 346780, "prix_m2": 4954, "adresse": "Adresse fictive", "lat": 48.863448370654886, "lon": 2.5049849579735928, "distance_m": 303}, {"id": "demo-17", "date": "2021-10-23", "type": "Appartement", "surface": 86, "pieces": 3, "prix": 473860, "prix_m2": 5510, "adresse": "Adresse fictive", "lat": 48.863259994671004, "lon": 2.505598394201771, "distance_m": 536}, {"id": "demo-119", "date": "2021-10-03", "type": "Appartement", "surface": 26, "pieces": 1, "prix": 139646, "prix_m2": 5371, "adresse": "Adresse fictive", "lat": 48.865560702602885, "lon": 2.506795744372072, "distance_m": 412}, {"id": "demo-114", "date": "2021-10-01", "type": "Appartement", "surface": 32, "pieces": 1, "prix": 172608, "prix_m2": 5394, "adresse": "Adresse fictive", "lat": 48.85888626742892, "lon": 2.5111242628318484, "distance_m": 55}, {"id": "demo-33", "date": "2021-09-15", "type": "Appartement", "surface": 73, "pieces": 3, "prix": 308425, "prix_m2": 4225, "adresse": "Adresse fictive", "lat": 48.85949220290218, "lon": 2.5093338270302232, "distance_m": 463}, {"id": "demo-27", "date": "2021-09-11", "type": "Appartement", "surface": 45, "pieces": 2, "prix": 211320, "prix_m2": 4696, "adresse": "Adresse fictive", "lat": 48.86275047450531, "lon": 2.5078666502702758, "distance_m": 245}, {"id": "demo-21", "date": "2021-09-05", "type": "Appartement", "surface": 34, "pieces": 1, "prix": 136000, "prix_m2": 4000, "adresse": "Adresse fictive", "lat": 48.85883352504092, "lon": 2.503745599749248, "distance_m": 307}, {"id": "demo-6", "date": "2021-08-14", "type": "Appartement", "surface": 78, "pieces": 3, "prix": 424944, "prix_m2": 5448, "adresse": "Adresse fictive", "lat": 48.863151634581214, "lon": 2.510022943629324, "distance_m": 210}, {"id": "demo-46", "date": "2021-07-26", "type": "Appartement", "surface": 26, "pieces": 1, "prix": 104416, "prix_m2": 4016, "adresse": "Adresse fictive", "lat": 48.85962081998742, "lon": 2.5124506007037963, "distance_m": 60}, {"id": "demo-96", "date": "2021-07-08", "type": "Appartement", "surface": 74, "pieces": 3, "prix": 366448, "prix_m2": 4952, "adresse": "Adresse fictive", "lat": 48.86646250114472, "lon": 2.5069601020173167, "distance_m": 89}], "sources": [{"nom": "DVF géolocalisées", "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees"}], "avertissement": "Démonstration : ventes fictives."}, {"id": "conseils", "titre": "Conseils (démonstration)", "type": "pages", "statut": "ok", "mis_a_jour": "2026-12-20T06:00:00+00:00", "pages": [{"nom": "Page d'exemple", "url": "https://example.org", "titre": "Exemple", "modifiee_le": "2026-12-15"}], "items": [{"titre": "Ordre du jour fictif", "url": "https://example.org/a.pdf", "pdf": true, "source": "Page d'exemple", "vu_le": "2026-12-15", "nouveau": true}, {"titre": "Compte rendu fictif", "url": "https://example.org/b.pdf", "pdf": true, "source": "Page d'exemple", "vu_le": null, "nouveau": false}], "erreurs": []}]}
+{
+ "id": "neuilly-plaisance",
+ "nom": "Neuilly-Plaisance",
+ "genere_le": "2026-12-20T15:51:41+00:00",
+ "sujets": [
+  {
+   "id": "dvf",
+   "titre": "Prix au m² (DVF)",
+   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "type": "dvf",
+   "centre": [
+    48.872,
+    2.501
+   ],
+   "rayon_m": 600,
+   "derniere_vente": "2025-12-30",
+   "quartier": {
+    "Appartement": {
+     "nombre": 67,
+     "mediane_m2": 2891,
+     "par_semestre": [
+      {
+       "periode": "2021-S1",
+       "mediane_m2": 2928,
+       "nombre": 10
+      },
+      {
+       "periode": "2021-S2",
+       "mediane_m2": 2766,
+       "nombre": 9
+      },
+      {
+       "periode": "2022-S1",
+       "mediane_m2": 3100,
+       "nombre": 8
+      },
+      {
+       "periode": "2022-S2",
+       "mediane_m2": 2909,
+       "nombre": 9
+      },
+      {
+       "periode": "2023-S1",
+       "mediane_m2": 2812,
+       "nombre": 5
+      },
+      {
+       "periode": "2023-S2",
+       "mediane_m2": 2858,
+       "nombre": 4
+      },
+      {
+       "periode": "2024-S1",
+       "mediane_m2": 3055,
+       "nombre": 7
+      },
+      {
+       "periode": "2024-S2",
+       "mediane_m2": 3242,
+       "nombre": 6
+      },
+      {
+       "periode": "2025-S1",
+       "mediane_m2": 2770,
+       "nombre": 5
+      },
+      {
+       "periode": "2025-S2",
+       "mediane_m2": 2712,
+       "nombre": 4
+      }
+     ]
+    }
+   },
+   "commune": {
+    "Appartement": {
+     "nombre": 726,
+     "mediane_m2": 4068,
+     "par_semestre": [
+      {
+       "periode": "2021-S1",
+       "mediane_m2": 4058,
+       "nombre": 84
+      },
+      {
+       "periode": "2021-S2",
+       "mediane_m2": 4194,
+       "nombre": 77
+      },
+      {
+       "periode": "2022-S1",
+       "mediane_m2": 4655,
+       "nombre": 101
+      },
+      {
+       "periode": "2022-S2",
+       "mediane_m2": 4132,
+       "nombre": 90
+      },
+      {
+       "periode": "2023-S1",
+       "mediane_m2": 4257,
+       "nombre": 59
+      },
+      {
+       "periode": "2023-S2",
+       "mediane_m2": 4109,
+       "nombre": 56
+      },
+      {
+       "periode": "2024-S1",
+       "mediane_m2": 3714,
+       "nombre": 67
+      },
+      {
+       "periode": "2024-S2",
+       "mediane_m2": 4058,
+       "nombre": 55
+      },
+      {
+       "periode": "2025-S1",
+       "mediane_m2": 3750,
+       "nombre": 61
+      },
+      {
+       "periode": "2025-S2",
+       "mediane_m2": 3600,
+       "nombre": 76
+      }
+     ]
+    }
+   },
+   "ventes": [
+    {
+     "id": "2025-1223485",
+     "date": "2025-12-30",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 166000.0,
+     "prix_m2": 3018,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1219308",
+     "date": "2025-10-22",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 160000.0,
+     "prix_m2": 2500,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1216748",
+     "date": "2025-08-26",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 179000.0,
+     "prix_m2": 2797,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1216128",
+     "date": "2025-07-24",
+     "type": "Appartement",
+     "surface": 62.0,
+     "pieces": 4,
+     "prix": 162950.0,
+     "prix_m2": 2628,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1213650",
+     "date": "2025-06-25",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 182000.0,
+     "prix_m2": 2844,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1210784",
+     "date": "2025-04-30",
+     "type": "Appartement",
+     "surface": 23.0,
+     "pieces": 1,
+     "prix": 123000.0,
+     "prix_m2": 5348,
+     "adresse": "51 AV DU MARECHAL JOFFRE",
+     "lat": 48.867051,
+     "lon": 2.502725,
+     "distance_m": 521
+    },
+    {
+     "id": "2025-1211726",
+     "date": "2025-04-30",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 174000.0,
+     "prix_m2": 2719,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1210638",
+     "date": "2025-04-25",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 175000.0,
+     "prix_m2": 2734,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2025-1206107",
+     "date": "2025-01-10",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 177300.0,
+     "prix_m2": 2770,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1144294",
+     "date": "2024-11-19",
+     "type": "Appartement",
+     "surface": 30.0,
+     "pieces": 1,
+     "prix": 107000.0,
+     "prix_m2": 3567,
+     "adresse": "12 AV DANIEL PERDRIGE",
+     "lat": 48.873418,
+     "lon": 2.507759,
+     "distance_m": 506
+    },
+    {
+     "id": "2024-1142932",
+     "date": "2024-10-24",
+     "type": "Appartement",
+     "surface": 60.0,
+     "pieces": 2,
+     "prix": 145000.0,
+     "prix_m2": 2417,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2024-1142195",
+     "date": "2024-10-10",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 160500.0,
+     "prix_m2": 2918,
+     "adresse": "3 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1142051",
+     "date": "2024-10-01",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 135000.0,
+     "prix_m2": 2455,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1141770",
+     "date": "2024-09-17",
+     "type": "Appartement",
+     "surface": 30.0,
+     "pieces": 2,
+     "prix": 133000.0,
+     "prix_m2": 4433,
+     "adresse": "59 AV DU MARECHAL JOFFRE",
+     "lat": 48.867585,
+     "lon": 2.502876,
+     "distance_m": 465
+    },
+    {
+     "id": "2024-1139940",
+     "date": "2024-08-02",
+     "type": "Appartement",
+     "surface": 50.0,
+     "pieces": 2,
+     "prix": 185000.0,
+     "prix_m2": 3700,
+     "adresse": "23 RUE DE LA PELOUSE",
+     "lat": 48.86627,
+     "lon": 2.501006,
+     "distance_m": 599
+    },
+    {
+     "id": "2024-1135847",
+     "date": "2024-05-17",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 160454.0,
+     "prix_m2": 2507,
+     "adresse": "3 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1133942",
+     "date": "2024-03-29",
+     "type": "Appartement",
+     "surface": 48.0,
+     "pieces": 2,
+     "prix": 160000.0,
+     "prix_m2": 3333,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2024-1133665",
+     "date": "2024-03-28",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 168000.0,
+     "prix_m2": 3055,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1133651",
+     "date": "2024-03-25",
+     "type": "Appartement",
+     "surface": 52.0,
+     "pieces": 2,
+     "prix": 170000.0,
+     "prix_m2": 3269,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2024-1132789",
+     "date": "2024-03-04",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 229000.0,
+     "prix_m2": 3578,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1131409",
+     "date": "2024-01-26",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 187900.0,
+     "prix_m2": 2936,
+     "adresse": "3 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2024-1131720",
+     "date": "2024-01-24",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 187020.0,
+     "prix_m2": 2922,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1268689",
+     "date": "2023-12-27",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 170000.0,
+     "prix_m2": 2656,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1267119",
+     "date": "2023-12-01",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 176000.0,
+     "prix_m2": 3200,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1262256",
+     "date": "2023-08-29",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 168300.0,
+     "prix_m2": 3060,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1259913",
+     "date": "2023-07-12",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 170000.0,
+     "prix_m2": 2656,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1257963",
+     "date": "2023-06-08",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 170000.0,
+     "prix_m2": 2656,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1255127",
+     "date": "2023-04-11",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 180000.0,
+     "prix_m2": 2812,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1251896",
+     "date": "2023-02-08",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 185000.0,
+     "prix_m2": 2891,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1251559",
+     "date": "2023-01-27",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 182500.0,
+     "prix_m2": 2852,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2023-1251075",
+     "date": "2023-01-17",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 165000.0,
+     "prix_m2": 2578,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1571248",
+     "date": "2022-11-30",
+     "type": "Appartement",
+     "surface": 50.0,
+     "pieces": 3,
+     "prix": 195000.0,
+     "prix_m2": 3900,
+     "adresse": "23 RUE DE LA PELOUSE",
+     "lat": 48.86627,
+     "lon": 2.501006,
+     "distance_m": 599
+    },
+    {
+     "id": "2022-1568136",
+     "date": "2022-10-11",
+     "type": "Appartement",
+     "surface": 37.0,
+     "pieces": 2,
+     "prix": 145300.0,
+     "prix_m2": 3927,
+     "adresse": "12 AV DANIEL PERDRIGE",
+     "lat": 48.873418,
+     "lon": 2.507759,
+     "distance_m": 506
+    },
+    {
+     "id": "2022-1568875",
+     "date": "2022-10-07",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 2,
+     "prix": 155000.0,
+     "prix_m2": 2818,
+     "adresse": "12 AV DANIEL PERDRIGE",
+     "lat": 48.873418,
+     "lon": 2.507759,
+     "distance_m": 506
+    },
+    {
+     "id": "2022-1567486",
+     "date": "2022-10-03",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 160000.0,
+     "prix_m2": 2909,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1567907",
+     "date": "2022-10-03",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 152000.0,
+     "prix_m2": 2375,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1567146",
+     "date": "2022-09-28",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 165000.0,
+     "prix_m2": 3000,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1565446",
+     "date": "2022-08-29",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 184000.0,
+     "prix_m2": 2875,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1565112",
+     "date": "2022-08-25",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 135150.0,
+     "prix_m2": 2457,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1562312",
+     "date": "2022-07-13",
+     "type": "Appartement",
+     "surface": 80.0,
+     "pieces": 3,
+     "prix": 250000.0,
+     "prix_m2": 3125,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2022-1560969",
+     "date": "2022-06-24",
+     "type": "Appartement",
+     "surface": 53.0,
+     "pieces": 2,
+     "prix": 216000.0,
+     "prix_m2": 4075,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2022-1557873",
+     "date": "2022-05-04",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 3,
+     "prix": 177350.0,
+     "prix_m2": 2771,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1557434",
+     "date": "2022-04-22",
+     "type": "Appartement",
+     "surface": 53.0,
+     "pieces": 2,
+     "prix": 170600.0,
+     "prix_m2": 3219,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2022-1556220",
+     "date": "2022-04-20",
+     "type": "Appartement",
+     "surface": 16.0,
+     "pieces": 1,
+     "prix": 79000.0,
+     "prix_m2": 4938,
+     "adresse": "34 RUE DE LA PELOUSE",
+     "lat": 48.867244,
+     "lon": 2.501897,
+     "distance_m": 492
+    },
+    {
+     "id": "2022-1554383",
+     "date": "2022-03-18",
+     "type": "Appartement",
+     "surface": 78.0,
+     "pieces": 3,
+     "prix": 302000.0,
+     "prix_m2": 3872,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2022-1552147",
+     "date": "2022-02-10",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 170000.0,
+     "prix_m2": 2656,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1551252",
+     "date": "2022-01-14",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 164000.0,
+     "prix_m2": 2982,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2022-1550541",
+     "date": "2022-01-12",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 190000.0,
+     "prix_m2": 2969,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1607762",
+     "date": "2021-12-29",
+     "type": "Appartement",
+     "surface": 31.0,
+     "pieces": 1,
+     "prix": 149000.0,
+     "prix_m2": 4806,
+     "adresse": "44 RUE DES DEUX COMMUNES",
+     "lat": 48.866849,
+     "lon": 2.501095,
+     "distance_m": 534
+    },
+    {
+     "id": "2021-1604240",
+     "date": "2021-10-28",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 155000.0,
+     "prix_m2": 2422,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1602075",
+     "date": "2021-10-15",
+     "type": "Appartement",
+     "surface": 33.0,
+     "pieces": 2,
+     "prix": 60000.0,
+     "prix_m2": 1818,
+     "adresse": "78 AV CARNOT",
+     "lat": 48.867965,
+     "lon": 2.50541,
+     "distance_m": 505
+    },
+    {
+     "id": "2021-1599212",
+     "date": "2021-09-08",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 172000.0,
+     "prix_m2": 2688,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1598425",
+     "date": "2021-08-26",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 189740.0,
+     "prix_m2": 2965,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1597767",
+     "date": "2021-08-20",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 180000.0,
+     "prix_m2": 2812,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1597715",
+     "date": "2021-08-05",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 121500.0,
+     "prix_m2": 2209,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1596584",
+     "date": "2021-07-20",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 177000.0,
+     "prix_m2": 2766,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1596025",
+     "date": "2021-07-05",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 188000.0,
+     "prix_m2": 2938,
+     "adresse": "8 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1593588",
+     "date": "2021-06-25",
+     "type": "Appartement",
+     "surface": 86.0,
+     "pieces": 4,
+     "prix": 330000.0,
+     "prix_m2": 3837,
+     "adresse": "75 AV CARNOT",
+     "lat": 48.867336,
+     "lon": 2.504423,
+     "distance_m": 529
+    },
+    {
+     "id": "2021-1593015",
+     "date": "2021-06-21",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 150000.0,
+     "prix_m2": 2344,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613981",
+     "date": "2021-04-30",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 180000.0,
+     "prix_m2": 3273,
+     "adresse": "3 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613804",
+     "date": "2021-04-10",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 165000.0,
+     "prix_m2": 2578,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613698",
+     "date": "2021-03-31",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 163990.0,
+     "prix_m2": 2982,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613671",
+     "date": "2021-03-30",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 155000.0,
+     "prix_m2": 2422,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613533",
+     "date": "2021-03-24",
+     "type": "Appartement",
+     "surface": 64.0,
+     "pieces": 4,
+     "prix": 175000.0,
+     "prix_m2": 2734,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1613576",
+     "date": "2021-03-08",
+     "type": "Appartement",
+     "surface": 46.0,
+     "pieces": 2,
+     "prix": 160000.0,
+     "prix_m2": 3478,
+     "adresse": "59 AV DU MARECHAL JOFFRE",
+     "lat": 48.867585,
+     "lon": 2.502876,
+     "distance_m": 465
+    },
+    {
+     "id": "2021-1613150",
+     "date": "2021-02-01",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 167000.0,
+     "prix_m2": 3036,
+     "adresse": "3 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    },
+    {
+     "id": "2021-1612822",
+     "date": "2021-01-15",
+     "type": "Appartement",
+     "surface": 55.0,
+     "pieces": 3,
+     "prix": 158000.0,
+     "prix_m2": 2873,
+     "adresse": "1 RUE DU BEL AIR",
+     "lat": 48.871036,
+     "lon": 2.503418,
+     "distance_m": 164
+    }
+   ],
+   "sources": [
+    {
+     "nom": "DVF géolocalisées (Etalab / DGFiP)",
+     "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees"
+    }
+   ],
+   "fichiers": [
+    "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/93/93049.csv",
+    "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/93/93049.csv",
+    "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/93/93049.csv",
+    "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/93/93049.csv",
+    "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/93/93049.csv"
+   ],
+   "avertissement": "Données publiées deux fois par an avec environ six mois de décalage. Ventes d'un seul logement uniquement.",
+   "statut": "ok"
+  },
+  {
+   "id": "gare",
+   "titre": "Modernisation de la gare RER A",
+   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "type": "pages",
+   "pages": [],
+   "items": [],
+   "erreurs": [
+    "IDFM — réaménagement de la gare : HTTPStatusError",
+    "RATP — la gare de Neuilly-Plaisance se transforme : HTTPStatusError"
+   ],
+   "statut": "partiel"
+  },
+  {
+   "id": "bus-bords-de-marne",
+   "titre": "Bus Bords de Marne",
+   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "type": "pages",
+   "pages": [],
+   "items": [],
+   "erreurs": [
+    "IDFM — actualités du projet : HTTPStatusError",
+    "IDFM — calendrier et acteurs : HTTPStatusError",
+    "IDFM — avis publiés : HTTPStatusError"
+   ],
+   "statut": "partiel"
+  },
+  {
+   "id": "conseils",
+   "titre": "Conseils municipaux et de territoire",
+   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "type": "pages",
+   "pages": [
+    {
+     "nom": "Mairie — conseils municipaux (dossier de l'année)",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
+     "titre": "Conseils Municipaux 2026 | Ville de Neuilly-Plaisance",
+     "modifiee_le": null
+    },
+    {
+     "nom": "Mairie — conseils municipaux (dossier de l'année)",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025",
+     "titre": "Conseils Municipaux 2025 | Ville de Neuilly-Plaisance",
+     "modifiee_le": null
+    }
+   ],
+   "items": [
+    {
+     "titre": "Procès-Verbaux",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès-Verbaux",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 21/05/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2214-proces-verbal-cm-du-21-05-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 21/03/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2545-proces-verbal-cm-du-21-03-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 15/10/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2391-proces-verbal-cm-du-15-10-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 15/04/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2833-proces-verbal-cm-du-15-04-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 11/02/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2535-proces-verbal-cm-du-11-02-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 10/12/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2481-proces-verbal-cm-du-10-12-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 05/02/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/1945-proces-verbal-cm-du-05-02-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 04/11/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/3026-proces-verbal-cm-du-04-11-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 02/07/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2341-proces-verbal-cm-du-02-07-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 02/04/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2120-proces-verbal-cm-du-02-04-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 01/07/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2960-proces-verbal-cm-du-01-07-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès verbal CM du 01/04/2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3/2627-proces-verbal-cm-du-01-04-2026/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Procès Verbal CM du 19/03/2025 modifié après CM du 02/04/2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2008-proces-verbal-cm-du-19-03-2025-modifie-apres-cm-du-02-04-2025/file",
+     "pdf": false,
+     "groupe": "Procès-Verbaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordres du jour",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordres du jour",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du samedi 21 mars 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2526-ordre-du-jour-conseil-municipal-du-samedi-21-mars-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 24 juin 2026 reporté au mercredi 1er juillet 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2816-ordre-du-jour-conseil-municipal-du-mercredi-24-juin-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 21 mai 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2086-ordre-du-jour-conseil-municipal-du-mercredi-21-mai-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 1er avril 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2543-ordre-du-jour-conseil-municipal-du-mercredi-1er-avril-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 19 mars 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1932-ordre-du-jour-conseil-municipal-du-mercredi-19-mars-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 16 décembre 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/3020-ordre-du-jour-conseil-municipal-du-mercredi-16-decembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 octobre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2332-ordre-du-jour-conseil-municipal-du-mercredi-15-octobre-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 avril 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2578-ordre-du-jour-conseil-municipal-du-mercredi-15-avril-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 11 février 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2473-ordre-du-jour-conseil-municipal-du-mercredi-11-fevrier-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 10 décembre 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2388-ordre-du-jour-conseil-municipal-du-mercredi-10-decembre-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 05 février 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1877-ordre-du-jour-conseil-municipal-du-mercredi-05-fevrier-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 04 novembre 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/ordres-du-jour-3/2957-ordre-du-jour-conseil-municipal-du-mercredi-04-novembre-2026/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 juillet 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2206-ordre-du-jour-conseil-municipal-du-mercredi-02-juillet-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 avril 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1957-ordre-du-jour-conseil-municipal-du-mercredi-02-avril-2025/file",
+     "pdf": false,
+     "groupe": "Ordres du jour",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Listes des délibérations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Listes des délibérations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Les conseils municipaux",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations et annexes",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations et annexes",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2",
+     "pdf": false,
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 21.05.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-21-05-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 21.03.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-21-03-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 19.03.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-19-03-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 16.12.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du16-12-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 15.10.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-15-10-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 15.04.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-15-04-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 11.02.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-11-02-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 10.12.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-10-12-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 05.02.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-05-02-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 04.11.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-du-conseil-municipal-du-04-11-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 02.07.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-du-conseil-municipal-du-02-07-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 02.04.2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-02-04-2025",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 01.07.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-07-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Délibérations du Conseil Municipal du 01.04.2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3/deliberations-du-conseil-municipal-du-01-04-2026",
+     "pdf": false,
+     "groupe": "Délibérations et annexes",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2026",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2025",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2024",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2024",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2023",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2023",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2022",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2022",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2021",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2021",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2020",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2020",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2019",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2019",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2018",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseil-municipaux-de-2018",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2017",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2017",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2016",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2016",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2015",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2015",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2014",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2014",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2013",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2013",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "Conseils Municipaux 2012",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2012",
+     "pdf": false,
+     "groupe": "Les conseils municipaux",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 12 16 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/3025-2026-12-16-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 11 04 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2961-2026-11-04-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 07 01 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2834-2026-07-01-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 04 15 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2626-2026-04-15-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 04 01 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2544-2026-04-01-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 03 21 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2536-2026-03-21-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2026 02 11 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4/2479-2026-02-11-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 12 10 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2392-2025-12-10-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 10 15 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2334-2025-10-15-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 07 02 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2213-2025-07-02-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 05 21 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2119-2025-05-21-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 04 02 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1980-2025-04-02-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 03 19 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1946-2025-03-19-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "2025 02 05 Liste des deliberations",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1878-2025-02-05-liste-des-deliberations/file",
+     "pdf": false,
+     "groupe": "Listes des délibérations",
+     "source": "Mairie — conseils municipaux (dossier de l'année)",
+     "vu_le": null,
+     "nouveau": false
+    }
+   ],
+   "erreurs": [],
+   "statut": "ok"
+  },
+  {
+   "id": "plui",
+   "titre": "PLUi — OAP centralité Sud",
+   "mis_a_jour": "2026-12-20T15:51:41+00:00",
+   "type": "pages",
+   "pages": [],
+   "items": [],
+   "erreurs": [],
+   "statut": "ok"
+  }
+ ]
+}
