@@ -179,7 +179,7 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
             empreinte = hashlib.sha256(texte.encode()).hexdigest()[:16]
             ancienne = pages_etat.get(url, {})
             modifiee_le = ancienne.get("modifiee_le")
-            if ancienne.get("empreinte") != empreinte and ancienne.get("v") == 2:
+            if ancienne.get("empreinte") != empreinte and ancienne.get("v") == 2 and not est_flux(r.text):
                 modifiee_le = None if premier_passage else today.isoformat()
             pages_etat[url] = {"empreinte": empreinte, "modifiee_le": modifiee_le, "v": 2}
             pages_out.append({"nom": page["nom"], "url": url, "titre": titre, "modifiee_le": modifiee_le})
@@ -199,5 +199,5 @@ def collecter(http: httpx.Client, sujet: dict, etat: dict, today: date | None = 
     dedup: dict[str, dict] = {}
     for it in items:
         dedup.setdefault(it["url"], it)
-    tri = sorted(dedup.values(), key=lambda i: (i["vu_le"] or "", i.get("publie_le") or i.get("date_doc") or "", i["titre"]), reverse=True)
+    tri = sorted(dedup.values(), key=lambda i: (i.get("publie_le") or i.get("date_doc") or i["vu_le"] or "", i["titre"]), reverse=True)
     return {"type": "pages", "pages": pages_out, "items": tri[:200], "erreurs": erreurs}
