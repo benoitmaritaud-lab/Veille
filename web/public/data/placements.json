@@ -1,12 +1,12 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-20T21:17:36+00:00",
+ "genere_le": "2026-12-20T21:20:46+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-20T21:17:36+00:00",
+   "mis_a_jour": "2026-12-20T21:20:46+00:00",
    "type": "pages",
    "pages": [
     {
@@ -25,7 +25,7 @@
      "nom": "Google Actualités — Primopierre",
      "url": "https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr",
      "titre": "\"\"Primopierre\"\" - Google Actualités",
-     "modifiee_le": "2026-12-20"
+     "modifiee_le": null
     }
    ],
    "items": [
@@ -346,7 +346,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-20T21:17:36+00:00",
+   "mis_a_jour": "2026-12-20T21:20:46+00:00",
    "type": "pages",
    "pages": [
     {
@@ -370,42 +370,6 @@
    ],
    "items": [
     {
-     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
-     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
-     "pdf": false,
-     "publie_le": "2026-12-04",
-     "source": "Google Actualités — Collectif Arkéa Primonial",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Des clients d'Arkéa portent plainte après avoir perdu de l'argent dans des placements immobiliers - TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xOWt4WUo3ZjVick42c3d6TVZ4X2ZMeGl2SHp4ZksweUdiYzdNOF9RT01zRFMtNXF4ekRpV2hlOFQxbG5BOVNWVklTV3k5SjkybDBOaVNzYnlueVFfLWtXRzJhaw?oc=5",
-     "pdf": false,
-     "publie_le": "2026-12-03",
-     "source": "Google Actualités — Collectif Arkéa Primonial",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "\"Nous pensions avoir placé notre épargne auprès d'une société de gestion solide\": des clients d'Arkéa portent plainte après avoir perdu de l'argent dans des placements immobiliers - BFM",
-     "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxObjdGNVp2dDc4MlJ3Z3h4OWRuVzRTMXIxZURNdGhHZmpGX1NING5WdFNBOXdoeWJrYlZfcURwSUluUURsN0ExUnFXN0lIMHJFMFRSUHEzNlpPbExacDdRU0xvRlNVV0dBQ3ZRR2RidjlVM3JpLUdDcjMyUjBySS04YzBDUy1ycGREVUM2Y08tUXFqenVrelJIajUxMTgyTVByNlJpTk9XbHFXWGhSdHVBTHJseHg4WS04ZzNfaDFnRTZIX2lBY2xTSDBtdUN5SWtCaFFjOTdINGVidjlZWUkxOXMzYVJ1cUszWDVNMGdQZGtwWElDZ2RycmRBYXNwLWkyODREbFZlUjN4NmVUaWdmQmVkV1NjaHZLeFRHQV9Xd1hZOFdhZDdZb3RJMUh3OXp4aXVDeUxET2x3NUtnblk1NXVTQ1dkaTBmNmR0SmlNRUdtM01xZGdpUEVYbHdrRjY1S1ZuY2NNVEhOZVpWd2hpS28zSQ?oc=5",
-     "pdf": false,
-     "publie_le": "2026-12-03",
-     "source": "Google Actualités — Collectif Arkéa Primonial",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Alerte SCPI ⚠️ : baisses des prix de part et baisse des rendements attendus des SCPI Praemia REIM (ex Primonial) - FranceTransactions.com",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFdUM1JTWV9tblRwem82MklmYzBiWXgzNEVqSWtoNTdlMTFrOXVGMk41djFiNzBaNXJra0hkbFpQdkpyZ016WXpDSGtSNmVRMkV1dkNzYnVGclJGUmNlN2lmWkFNNmdDZ2haWmdaUW1vX0d5NnYzTmVRSkUwV29uWks4RXA2MVV3UVEwMGJEYzZYT3Aya2pKZUY5aVhpTWFIMUQ2Y3dPSnFJQy1mRnZtNzIzck5GMlk?oc=5",
-     "pdf": false,
-     "publie_le": "2025-01-25",
-     "source": "Google Actualités — Collectif Arkéa Primonial",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
      "titre": "SCPI à crédit : ce que révèle la plainte Arkéa-Primonial - https://www.leconseilpatrimoine.fr/",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVjJ6bGthUUlucHQ1Vm5ON0VoY19nWk1BdlRfc0JTRzdITG9BOFJKLXl1Qk9qdHJ1bEdiUUJCU2ViV19JaG9Icmc2ZnJxcmlzSlF4UE42MmFSeG1FTEd6NkVRMmtEYXQ0TTVBMm9WZW5rRkh3em5WRE9XT0Vqd1lGUXhrb2I4RmltYnV2Mzh4Z1dRd2pBRktrbVlhcXBORWdBNE00VFpvM08?oc=5",
      "pdf": false,
@@ -424,6 +388,24 @@
      "nouveau": false
     },
     {
+     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
+     "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-04",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": "2026-12-20",
+     "nouveau": true
+    },
+    {
+     "titre": "Des clients d'Arkéa portent plainte après avoir perdu de l'argent dans des placements immobiliers - TradingView",
+     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xOWt4WUo3ZjVick42c3d6TVZ4X2ZMeGl2SHp4ZksweUdiYzdNOF9RT01zRFMtNXF4ekRpV2hlOFQxbG5BOVNWVklTV3k5SjkybDBOaVNzYnlueVFfLWtXRzJhaw?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-03",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": "2026-12-20",
+     "nouveau": true
+    },
+    {
      "titre": "Crédit Mutuel Arkéa : une trentaine d'épargnants portent plainte pour escroquerie après des pertes sur des placements immobiliers - France 3 Régions",
      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxONHF0QVRidmpqVndsV3RVX2ZSX1NzbVFBWXZJVHg0VXI4a2Q3TGlMNGE2VmZZektqcnJoRXBzLUMwV2ZMN0RYUjlSelVDc1h6WlBFWnVqcHUwTHE1eER2X20zdVllS0NSNUlSV0NsODVkdWtnbWJ3VGs0OXJ6RWtHX0JfdjR6R2R0YmQ1N2Y5U2swR1dpM3NkeGowam9QT0lmemk5WVRuQ2wteWlVQmVQU1VsbmlzWS1zOHhwUHdJR0o5azM4SHVuTjNFWnppYkVFeXh4ZnRDdWJ0Q1hFZHNXbldWNWVERE51Sm9Xa0ItZ3R6Q1B6YXdYbVJ5V2EtVHZuUHhrMlp5VEtlci1Eek1OV3FCZmd4azFmM2xPTFBiZ3FWT0xTbkRkVnZyUQ?oc=5",
      "pdf": false,
@@ -431,6 +413,24 @@
      "source": "Google Actualités — Collectif Arkéa Primonial",
      "vu_le": null,
      "nouveau": false
+    },
+    {
+     "titre": "\"Nous pensions avoir placé notre épargne auprès d'une société de gestion solide\": des clients d'Arkéa portent plainte après avoir perdu de l'argent dans des placements immobiliers - BFM",
+     "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxObjdGNVp2dDc4MlJ3Z3h4OWRuVzRTMXIxZURNdGhHZmpGX1NING5WdFNBOXdoeWJrYlZfcURwSUluUURsN0ExUnFXN0lIMHJFMFRSUHEzNlpPbExacDdRU0xvRlNVV0dBQ3ZRR2RidjlVM3JpLUdDcjMyUjBySS04YzBDUy1ycGREVUM2Y08tUXFqenVrelJIajUxMTgyTVByNlJpTk9XbHFXWGhSdHVBTHJseHg4WS04ZzNfaDFnRTZIX2lBY2xTSDBtdUN5SWtCaFFjOTdINGVidjlZWUkxOXMzYVJ1cUszWDVNMGdQZGtwWElDZ2RycmRBYXNwLWkyODREbFZlUjN4NmVUaWdmQmVkV1NjaHZLeFRHQV9Xd1hZOFdhZDdZb3RJMUh3OXp4aXVDeUxET2x3NUtnblk1NXVTQ1dkaTBmNmR0SmlNRUdtM01xZGdpUEVYbHdrRjY1S1ZuY2NNVEhOZVpWd2hpS28zSQ?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-03",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": "2026-12-20",
+     "nouveau": true
+    },
+    {
+     "titre": "Alerte SCPI ⚠️ : baisses des prix de part et baisse des rendements attendus des SCPI Praemia REIM (ex Primonial) - FranceTransactions.com",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaFdUM1JTWV9tblRwem82MklmYzBiWXgzNEVqSWtoNTdlMTFrOXVGMk41djFiNzBaNXJra0hkbFpQdkpyZ016WXpDSGtSNmVRMkV1dkNzYnVGclJGUmNlN2lmWkFNNmdDZ2haWmdaUW1vX0d5NnYzTmVRSkUwV29uWks4RXA2MVV3UVEwMGJEYzZYT3Aya2pKZUY5aVhpTWFIMUQ2Y3dPSnFJQy1mRnZtNzIzck5GMlk?oc=5",
+     "pdf": false,
+     "publie_le": "2025-01-25",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": "2026-12-20",
+     "nouveau": true
     },
     {
      "titre": "SCPI notée 3/7 : l'illusion de sécurité",
