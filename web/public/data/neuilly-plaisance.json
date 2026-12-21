@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-21T20:26:02+00:00",
+ "genere_le": "2026-12-21T21:08:04+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-21T20:26:02+00:00",
+   "mis_a_jour": "2026-12-21T21:08:04+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-21T20:26:02+00:00",
+   "mis_a_jour": "2026-12-21T21:08:04+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-21T20:26:02+00:00",
+   "mis_a_jour": "2026-12-21T21:08:04+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-21T20:26:02+00:00",
+   "mis_a_jour": "2026-12-21T21:08:04+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2256,7 +2256,7 @@
      "titre": "Conseils Municipaux 2026",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
      "pdf": false,
-     "groupe": "Ordres du jour",
+     "groupe": "Les conseils municipaux",
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
      "nouveau": false
@@ -2394,7 +2394,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-21T20:26:02+00:00",
+   "mis_a_jour": "2026-12-21T21:08:04+00:00",
    "type": "pages",
    "pages": [
     {
