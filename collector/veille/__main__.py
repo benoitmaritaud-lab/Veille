@@ -9,7 +9,7 @@ from pathlib import Path
 
 import yaml
 
-from . import dvf, pages
+from . import dvf, energie, pages
 from .http import client
 
 ICI = Path(__file__).resolve().parent.parent
@@ -43,6 +43,8 @@ def main() -> None:
                 try:
                     if s["type"] == "dvf":
                         data = dvf.collecter(http, q)
+                    elif s["type"] == "eco2mix":
+                        data = energie.collecter(http)
                     else:
                         data = pages.collecter(http, s, etat.setdefault(cle, {}))
                     sujets_out.append({**base, **data, "statut": "ok" if not data.get("erreurs") else "partiel"})

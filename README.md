@@ -30,3 +30,7 @@ Pour suivre un nouveau placement, copier le bloc `scpi-primopierre` et changer `
 les `pages` (page de la société de gestion, flux Google Actualités
 `https://news.google.com/rss/search?q=%22NOM%22&hl=fr&gl=FR&ceid=FR:fr`) et `filtre_liens`.
 Pour un nouveau thème, ajouter un onglet avec ses propres sujets.
+
+L'onglet « Énergie » trace des courbes : `collector/veille/energie.py` lit les données éCO2mix de RTE et
+renvoie un sujet de type `courbes` (`unite`, `series`, `points`), affiché par `web/src/CourbesChart.tsx`.
+Un autre graphe peut réutiliser ce format.

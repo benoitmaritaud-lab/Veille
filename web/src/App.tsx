@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { Index, Quartier } from './types'
-import { CarteDvf, CartePages } from './Cartes'
+import { CarteCourbes, CarteDvf, CartePages } from './Cartes'
 import { fmtDate } from './format'
 
 async function charger<T>(chemin: string): Promise<T> {
@@ -22,7 +22,9 @@ export default function App() {
     if (!id) return
     localStorage.setItem('quartier', id)
     setQuartier(null)
-    charger<Quartier>(`${id}.json`).then(setQuartier).catch(e => setErreur(String(e)))
+    let perime = false  // onglet quitté avant la réponse : on l'ignore
+    charger<Quartier>(`${id}.json`).then(q => { if (!perime) setQuartier(q) }).catch(e => { if (!perime) setErreur(String(e)) })
+    return () => { perime = true }
   }, [id])
 
   return (
@@ -34,13 +36,15 @@ export default function App() {
       {index?.demo && <div className="demo">Données de démonstration : le collecteur n'a pas encore tourné.</div>}
       <nav className="tabs" role="tablist">
         {index?.quartiers.map(q => (
-          <button key={q.id} role="tab" aria-selected={q.id === id} onClick={() => setActif(q.id)}>{q.nom}</button>
+          <button key={q.id} role="tab" aria-selected={q.id === id} ref={b => { if (q.id === id) b?.scrollIntoView({ inline: 'nearest', block: 'nearest' }) }}
+            onClick={() => setActif(q.id)}>{q.nom}</button>
         ))}
       </nav>
       <main>
         {erreur && <p className="muted">Impossible de charger les données ({erreur}).</p>}
         {!quartier && !erreur && <p className="muted">Chargement…</p>}
-        {quartier?.sujets.map(s => s.type === 'dvf' ? <CarteDvf key={s.id} s={s} /> : <CartePages key={s.id} s={s} />)}
+        {quartier?.sujets.map(s => s.type === 'dvf' ? <CarteDvf key={s.id} s={s} />
+          : s.type === 'pages' ? <CartePages key={s.id} s={s} /> : <CarteCourbes key={s.id} s={s} />)}
       </main>
     </div>
   )

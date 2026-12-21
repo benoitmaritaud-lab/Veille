@@ -114,7 +114,8 @@ quartiers:
             url: https://metropole.toulouse.fr/plui-h-approuve-par-deliberation-du-18122025
         filtre_liens: "plui|oap|\\.pdf"
 
-# Autres onglets de veille (sans DVF). Chaque onglet liste des sujets de type "pages".
+# Autres onglets de veille (sans DVF). Chaque onglet liste des sujets de type "pages",
+# ou "eco2mix" pour le graphe nucléaire et exports nets (données RTE).
 onglets:
   - id: placements
     nom: Placements
@@ -146,3 +147,10 @@ onglets:
             url: https://news.google.com/rss/search?q=%22Ark%C3%A9a+Primonial%22+OR+%22plainte+Ark%C3%A9a%22+OR+%22collectif-cap.fr%22&hl=fr&gl=FR&ceid=FR:fr
         filtre_liens: "ark[ée]a|primonial|collectif-cap\\.fr"
         exclure_liens: "contact|mentions|confidentialit"
+
+  - id: energie
+    nom: Énergie
+    sujets:
+      - id: nucleaire-exports
+        titre: Nucléaire français et exports nets, cumul sur 12 mois
+        type: eco2mix

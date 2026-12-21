@@ -25,7 +25,15 @@ export interface SujetPages extends SujetBase {
   type: 'pages'; pages?: PageSuivie[]; items?: Item[]; erreurs?: string[]
 }
 
-export type Sujet = SujetDvf | SujetPages
+/** Une à trois séries de même unité, sur un seul axe. `valeurs` suit l'ordre de `series`. */
+export interface SujetCourbes extends SujetBase {
+  type: 'courbes'
+  unite?: string; derniere_date?: string; series?: string[]
+  points?: { date: string; valeurs: number[] }[]
+  sources?: Source[]; avertissement?: string
+}
+
+export type Sujet = SujetDvf | SujetPages | SujetCourbes
 
 export interface Quartier { id: string; nom: string; genere_le: string; demo?: boolean; sujets: Sujet[] }
 export interface Index { genere_le: string; demo?: boolean; quartiers: { id: string; nom: string }[] }

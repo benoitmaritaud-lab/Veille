@@ -1,0 +1,52 @@
+from datetime import date, timedelta
+
+import httpx
+import pytest
+
+from veille import energie
+
+AUJ = date(2026, 12, 21)
+
+
+def ligne(d, nuc=40000, ech=-10000, n=48):
+    return {"date": d.isoformat(), "nucleaire": nuc, "echanges": ech, "n": n, "m": n}
+
+
+def serie(debut, fin, **k):
+    return [ligne(debut + timedelta(days=i), **k) for i in range((fin - debut).days + 1)]
+
+
+def http_avec(consolide, reel):
+    def rep(req):
+        return httpx.Response(200, json={"results": consolide if energie.CONSOLIDE in req.url.path else reel})
+    return httpx.Client(transport=httpx.MockTransport(rep))
+
+
+def test_cumul_sur_12_mois_et_5_ans():
+    cons = serie(date(2020, 11, 1), date(2026, 9, 30))
+    # Le temps réel recouvre septembre (valeurs différentes, ignorées) et s'arrête à un jour incomplet.
+    reel = serie(date(2026, 9, 1), date(2026, 9, 30), nuc=1, n=96) + serie(date(2026, 10, 1), date(2026, 12, 19), n=96) \
+        + [ligne(date(2026, 12, 20), n=30), ligne(AUJ, n=96)]
+    r = energie.collecter(http_avec(cons, reel), today=AUJ)
+    assert r["derniere_date"] == "2026-12-19"
+    assert r["points"][0]["date"] == "2021-12-19" and r["points"][-1]["date"] == "2026-12-19"
+    # 40 GW et 10 GW exportés pendant 8 760 h ; imports positifs dans éCO2mix, donc signe inversé.
+    assert r["points"][-1]["valeurs"] == [350.4, 87.6]
+    assert {f"{a}-12-19" for a in range(2021, 2027)} <= {p["date"] for p in r["points"]}
+
+
+def test_changement_d_heure():
+    assert [energie.heures(d) for d in (date(2026, 3, 29), date(2026, 6, 1), date(2026, 10, 25))] == [23, 24, 25]
+
+
+def test_petit_trou_interpole_grand_trou_refuse():
+    j = {date(2026, 1, 1): (1.0, 0.0), date(2026, 1, 3): (3.0, 1.0)}
+    comble, n = energie.combler(j)
+    assert n == 1 and comble[date(2026, 1, 2)] == (2.0, 0.5)
+    with pytest.raises(ValueError):
+        energie.combler({date(2026, 1, 1): (1.0, 0.0), date(2026, 2, 1): (1.0, 0.0)})
+
+
+def test_historique_trop_court_refuse():
+    with pytest.raises(ValueError):
+        energie.collecter(http_avec(serie(date(2023, 1, 1), date(2026, 12, 19)), []), today=AUJ)

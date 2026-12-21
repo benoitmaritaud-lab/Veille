@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import type { SujetDvf, SujetPages, Sujet, TypeLogement } from './types'
-import { fmtDate, fmtDateDoc, fmtEuros, fmtM2 } from './format'
+import type { SujetCourbes, SujetDvf, SujetPages, Sujet, TypeLogement } from './types'
+import { fmtDate, fmtDateDoc, fmtEuros, fmtM2, fmtNombre } from './format'
+import { CourbesChart } from './CourbesChart'
 import { PrixChart } from './PrixChart'
 import { CarteVentes } from './CarteVentes'
 
@@ -47,6 +48,27 @@ export function CarteDvf({ s }: { s: SujetDvf }) {
         ))}
       </ul>
       {ventes.length > 8 && <button className="lien" onClick={() => setTout(!tout)}>{tout ? 'Voir moins' : `Voir les ${ventes.length} ventes`}</button>}
+      <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
+    </section>
+  )
+}
+
+export function CarteCourbes({ s }: { s: SujetCourbes }) {
+  const points = s.points ?? [], series = s.series ?? [], unite = s.unite ?? ''
+  if (s.statut === 'erreur' || points.length < 2) return <section className="card"><Entete s={s} /><p className="muted">{s.erreur ?? 'Pas encore de données.'}</p></section>
+  const dernier = points[points.length - 1]
+  const ilYaUnAn = points.find(p => p.date === `${Number(dernier.date.slice(0, 4)) - 1}${dernier.date.slice(4)}`)
+  return (
+    <section className="card">
+      <Entete s={s} extra={<>Au {fmtDate(s.derniere_date)}</>} />
+      <div className="tiles deux">
+        {series.map((nom, k) => {
+          const ecart = ilYaUnAn && Math.round(dernier.valeurs[k] - ilYaUnAn.valeurs[k])
+          return <Tuile key={nom} label={nom} valeur={`${fmtNombre(dernier.valeurs[k])} ${unite}`}
+            detail={ecart == null ? undefined : `${ecart > 0 ? '+' : ''}${fmtNombre(ecart)} ${unite} en un an`} />
+        })}
+      </div>
+      <CourbesChart titre={s.titre} series={series} points={points} unite={unite} />
       <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
     </section>
   )
