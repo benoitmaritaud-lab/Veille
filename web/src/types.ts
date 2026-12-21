@@ -33,7 +33,14 @@ export interface SujetCourbes extends SujetBase {
   sources?: Source[]; avertissement?: string
 }
 
-export type Sujet = SujetDvf | SujetPages | SujetCourbes
+/** Relevés à pas régulier depuis `debut` (UTC) ; null quand un relevé manque. */
+export interface SujetPuissance extends SujetBase {
+  type: 'puissance'
+  unite?: string; debut?: string; pas_minutes?: number; valeurs?: (number | null)[]
+  sources?: Source[]; avertissement?: string
+}
+
+export type Sujet = SujetDvf | SujetPages | SujetCourbes | SujetPuissance
 
 export interface Quartier { id: string; nom: string; genere_le: string; demo?: boolean; sujets: Sujet[] }
 export interface Index { genere_le: string; demo?: boolean; quartiers: { id: string; nom: string }[] }

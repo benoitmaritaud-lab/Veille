@@ -1,7 +1,8 @@
 import { useState } from 'react'
-import type { SujetCourbes, SujetDvf, SujetPages, Sujet, TypeLogement } from './types'
-import { fmtDate, fmtDateDoc, fmtEuros, fmtM2, fmtNombre } from './format'
+import type { SujetCourbes, SujetDvf, SujetPages, SujetPuissance, Sujet, TypeLogement } from './types'
+import { fmtDate, fmtDateDoc, fmtEuros, fmtInstant, fmtM2, fmtNombre } from './format'
 import { CourbesChart } from './CourbesChart'
+import { PuissanceChart } from './PuissanceChart'
 import { PrixChart } from './PrixChart'
 import { CarteVentes } from './CarteVentes'
 
@@ -69,6 +70,26 @@ export function CarteCourbes({ s }: { s: SujetCourbes }) {
         })}
       </div>
       <CourbesChart titre={s.titre} series={series} points={points} unite={unite} />
+      <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
+    </section>
+  )
+}
+
+export function CartePuissance({ s }: { s: SujetPuissance }) {
+  const debut = Date.parse(s.debut ?? ''), pas = (s.pas_minutes ?? 15) * 60000, unite = s.unite ?? ''
+  const releves = (s.valeurs ?? []).map((v, i) => ({ t: debut + i * pas, v }))
+  const connus = releves.flatMap(r => r.v == null ? [] : [r.v])
+  if (s.statut === 'erreur' || connus.length < 2) return <section className="card"><Entete s={s} /><p className="muted">{s.erreur ?? 'Pas encore de données.'}</p></section>
+  const moyenne = connus.reduce((a, b) => a + b, 0) / connus.length
+  const positifs = Math.round((100 * connus.filter(v => v > 0).length) / connus.length)
+  return (
+    <section className="card">
+      <Entete s={s} extra={<>Au {fmtInstant(releves[releves.length - 1].t)}</>} />
+      <div className="tiles deux">
+        <Tuile label="Moyenne du mois" valeur={`${fmtNombre(moyenne)} ${unite}`} />
+        <Tuile label="Temps au-dessus de zéro" valeur={`${positifs} %`} />
+      </div>
+      <PuissanceChart titre={s.titre} releves={releves} unite={unite} />
       <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
     </section>
   )

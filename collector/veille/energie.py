@@ -1,13 +1,14 @@
-"""Énergie : cumuls glissants sur 12 mois calculés à partir des données éCO2mix de RTE (ODRÉ)."""
+"""Énergie : graphes calculés à partir des données éCO2mix de RTE (ODRÉ)."""
 from __future__ import annotations
 
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from statistics import median
 from zoneinfo import ZoneInfo
 
 import httpx
 
 API = "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/{jeu}/records"
+EXPORT = "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/{jeu}/exports/json"
 FICHE = "https://odre.opendatasoft.com/explore/dataset/{jeu}/"
 CONSOLIDE, TEMPS_REEL = "eco2mix-national-cons-def", "eco2mix-national-tr"
 PARIS = ZoneInfo("Europe/Paris")
@@ -113,4 +114,56 @@ def collecter(http: httpx.Client, today: date | None = None) -> dict:
         "avertissement": note,
         "sources": [{"nom": "RTE, éCO2mix consolidé", "url": FICHE.format(jeu=CONSOLIDE)},
                     {"nom": "RTE, éCO2mix temps réel", "url": FICHE.format(jeu=TEMPS_REEL)}],
+    }
+
+
+QUART = timedelta(minutes=15)
+
+
+def lire_puissances(http: httpx.Client, jeu: str, depuis: datetime) -> dict[datetime, int]:
+    """Exports nets - (gaz + fioul), en MW, à chaque relevé complet."""
+    r = http.get(EXPORT.format(jeu=jeu), params={
+        "select": "date_heure, ech_physiques, gaz, fioul",
+        "where": f"date_heure >= date'{depuis:%Y-%m-%dT%H:%M:%SZ}'",
+        "order_by": "date_heure",
+        "timezone": "UTC",
+    })
+    r.raise_for_status()
+    return {datetime.fromisoformat(x["date_heure"]): round(-x["ech_physiques"] - x["gaz"] - x["fioul"])
+            for x in r.json() if None not in (x["ech_physiques"], x["gaz"], x["fioul"])}
+
+
+def un_mois_avant(t: datetime) -> datetime:
+    """Même jour et même heure de Paris le mois précédent (dernier jour du mois s'il est plus court)."""
+    local = t.astimezone(PARIS)
+    fin_precedent = local.date().replace(day=1) - timedelta(days=1)
+    jour = fin_precedent.replace(day=min(local.day, fin_precedent.day))
+    return datetime.combine(jour, local.time(), tzinfo=PARIS).astimezone(timezone.utc)
+
+
+def collecter_mois(http: httpx.Client, maintenant: datetime | None = None) -> dict:
+    maintenant = maintenant or datetime.now(timezone.utc)
+    depuis = un_mois_avant(maintenant) - timedelta(days=15)  # marge si les données ont du retard
+    reel = lire_puissances(http, TEMPS_REEL, depuis)
+    # Les mois consolidés quittent le temps réel et passent au pas de 30 min : chaque valeur est
+    # la puissance moyenne de la demi-heure, elle vaut donc pour ses deux quarts d'heure.
+    consolide = lire_puissances(http, CONSOLIDE, depuis)
+    mesures = {**reel, **{t + k * QUART: v for t, v in consolide.items() for k in (0, 1)}}
+    if not mesures:
+        raise ValueError("aucune donnée éCO2mix")
+    fin = max(mesures)
+    debut = un_mois_avant(fin)
+    n = int((fin - debut) / QUART) + 1
+    valeurs = [mesures.get(debut + k * QUART) for k in range(n)]
+    note = ("Exports nets moins production des centrales au gaz et au fioul. Au-dessus de zéro, la France exporte "
+            "plus que ce que ces centrales produisent. Flux physiques aux frontières, un relevé toutes les 15 minutes")
+    note += ", 30 minutes pour les jours déjà consolidés." if any(t >= debut for t in consolide) else "."
+    return {
+        "type": "puissance",
+        "unite": "MW",
+        "debut": debut.isoformat(),
+        "pas_minutes": 15,
+        "valeurs": valeurs,
+        "avertissement": note + " Données provisoires.",
+        "sources": [{"nom": "RTE, éCO2mix temps réel", "url": FICHE.format(jeu=TEMPS_REEL)}],
     }

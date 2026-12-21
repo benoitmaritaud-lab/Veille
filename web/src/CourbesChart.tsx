@@ -1,14 +1,8 @@
 import { useState } from 'react'
-import { fmtDate, fmtNombre } from './format'
+import { fmtDate, fmtNombre, pasRond } from './format'
 
 const W = 360, H = 230, M = { t: 10, r: 10, b: 24, l: 36 }
 const temps = (iso: string) => Date.parse(iso + 'T12:00:00Z')
-
-/** Pas « rond » (1, 2 ou 5 × 10ⁿ) qui donne environ cinq graduations. */
-function pasRond(etendue: number): number {
-  const brut = etendue / 5, p = 10 ** Math.floor(Math.log10(brut))
-  return [1, 2, 5, 10].map(m => m * p).find(v => v >= brut)!
-}
 
 /** Courbes de même unité sur un seul axe, zéro toujours visible. Toucher ou survoler pour lire les valeurs. */
 export function CourbesChart({ titre, series, points, unite }: {

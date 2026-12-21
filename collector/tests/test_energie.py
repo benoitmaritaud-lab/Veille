@@ -1,4 +1,4 @@
-from datetime import date, timedelta
+from datetime import date, datetime, timedelta, timezone
 
 import httpx
 import pytest
@@ -50,3 +50,35 @@ def test_petit_trou_interpole_grand_trou_refuse():
 def test_historique_trop_court_refuse():
     with pytest.raises(ValueError):
         energie.collecter(http_avec(serie(date(2023, 1, 1), date(2026, 12, 19)), []), today=AUJ)
+
+
+def http_puissances(consolide, reel):
+    def rep(req):
+        return httpx.Response(200, json=consolide if energie.CONSOLIDE in req.url.path else reel)
+    return httpx.Client(transport=httpx.MockTransport(rep))
+
+
+def releves(debut, fin, pas, ech):
+    out, t = [], debut
+    while t <= fin:
+        out.append({"date_heure": t.isoformat(), "ech_physiques": ech, "gaz": 3000, "fioul": 100})
+        t += timedelta(minutes=pas)
+    return out
+
+
+def test_mois_au_quart_d_heure():
+    fin = datetime(2026, 12, 21, 20, 30, tzinfo=timezone.utc)
+    cons = releves(datetime(2026, 11, 1, tzinfo=timezone.utc), datetime(2026, 11, 30, 22, 30, tzinfo=timezone.utc), 30, 2000)
+    reel = releves(datetime(2026, 11, 30, 23, tzinfo=timezone.utc), fin, 15, -10000)
+    del reel[-3]  # un relevé absent reste un trou
+    reel.append({"date_heure": "2026-12-21T20:45:00+00:00", "ech_physiques": None, "gaz": None, "fioul": None})
+    r = energie.collecter_mois(http_puissances(cons, reel), fin)
+    assert r["debut"] == "2026-11-21T20:30:00+00:00"
+    v = r["valeurs"]
+    assert len(v) == 30 * 96 + 1
+    assert v[0] == v[1] == -5100 and v[-1] == 6900  # importateur puis exportateur
+    assert [i for i, x in enumerate(v) if x is None] == [len(v) - 3]
+
+
+def test_un_mois_avant_mois_court_et_heure_d_ete():
+    assert energie.un_mois_avant(datetime(2026, 3, 31, 10, tzinfo=timezone.utc)) == datetime(2026, 2, 28, 11, tzinfo=timezone.utc)

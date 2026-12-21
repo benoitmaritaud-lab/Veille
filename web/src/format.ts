@@ -21,3 +21,13 @@ export function fmtPeriode(p: string): string {
   const [annee, s] = p.split('-')
   return `${s === 'S1' ? '1er' : '2e'} sem. ${annee}`
 }
+
+/** Instant affiché à l'heure de Paris, par ex. « 21 déc., 20:15 ». */
+export const fmtInstant = (t: number) =>
+  new Date(t).toLocaleString('fr-FR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' })
+
+/** Pas « rond » (1, 2 ou 5 × 10ⁿ) qui donne environ cinq graduations. */
+export function pasRond(etendue: number): number {
+  const brut = etendue / 5, p = 10 ** Math.floor(Math.log10(brut))
+  return [1, 2, 5, 10].map(m => m * p).find(v => v >= brut)!
+}
