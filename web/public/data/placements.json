@@ -1,12 +1,12 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-21T06:10:20+00:00",
+ "genere_le": "2026-12-21T20:26:02+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
@@ -102,6 +102,15 @@
      "nouveau": false
     },
     {
+     "titre": "Un échange d’actifs et des cessions avec des moins-values pour Primopierre au T4 - cfnews immo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlJoVWtuUkNla1BNUWlPemJNeXg5STJtaDUzVE9GVnZKN2tIbEtqN2ZLM1pXTmROZzNMM2ZmbVV0UFkwVzIycE13TzZMSEltUlVwdV9PeTZKMGpYOS1ZZ1RjQ3RPYk9XWFRUUDE2VnVFeWk0ZkU3X0pCU0lJamNNUkFpZFZFSlJCN0kxWmdQM3VLNlZUV2E3clVvTVY1WUVsTXRPMHNmRmJHa1RpNVdMWmdtN2hONDNnSVhYb2pSRDRHdFRMcFQ5c0lHdHRxNWg2SWdfUVF3?oc=5",
+     "pdf": false,
+     "publie_le": "2026-03-04",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
      "titre": "SCPI PRIMOPIERRE : analyse complète et avis investisseur 2026 - Idéal Investisseur",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DdGJDcnB3QXo0ZnRwOHM3M2NCdzBXS0hNMWduc0duRWpYN0hlRUx4dkNuejRRYmc1MC02dDVINHJBR0QzTTFQV2VRTWR1YU9XeGdaTjJTTFBIQ1ZUcktIeG1NMkx5LUhjVmpsQzJfMU10Yjg?oc=5",
      "pdf": false,
@@ -183,6 +192,15 @@
      "nouveau": false
     },
     {
+     "titre": "En juin, Primopierre s’est allégé d’immeubles vacants - cfnews immo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0dPa0QtS2lpNjRJWVlCNFJGYXQyVlNUZko0NHZocmtRajl2dWJqSWl5V2hMa2xrU21uQ3U0YkQ4R241WmFqZmtwNXEwM1ZWQWxBN1BXWEtwcDFIVXMtM1piR3JqSTVSVDdVWXhXbmZlTU5tYjVsaVdRLThwVWFfdzVBek5Sb1JrQWlEY29CT1NLM1FIeXlFZXJTSjB3bnF0WmdRNTRMTjdBd3FOSVJ0Qw?oc=5",
+     "pdf": false,
+     "publie_le": "2024-08-06",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
      "titre": "Alerte SCPI ⚠️ : baisse de prix des parts de la SCPI PRIMOVIE et une nouvelle fois de la SCPI PRIMOPIERRE - FranceTransactions.com",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHozZ1cxQWQzcXJhNGI1NXh5UGVVeW9ONXE4QUFzdmVSWlQ5Q1lEMFBEbGVpNnM5Mmp2MUJMTHg3QUJiYm03elNYTXNndmpaeWRwTFRTUGNxSmg2ZlBpeVRQNTFaWE5WdTBtVjVoVG5ycUVnY1ROb01MYWRFOGpzaGhaX2gyci1fYkVFcFpHeEw4WHFCVnFvQkZFV09hamh2N1hNcUdiaDM?oc=5",
      "pdf": false,
@@ -208,6 +226,15 @@
      "source": "Praemia REIM — actualités",
      "vu_le": null,
      "nouveau": false
+    },
+    {
+     "titre": "SCPI Primopierre : comment investir ? [Avis, Frais & Rendement] - Selexium",
+     "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBlWFpoTlhtajd6bFZqTlFfZXNJVFpac1RycENYVnRFU0l6ZTZSbUhWaWdXNF9QUjQwRnh2aDJObDRwVHJ6M1psZldMWTBYbWhldDdOVURldzBnaGFFeU1NZEt4NVQ1YzhQYXp5MlQwQWNRZWhlbmc1cw?oc=5",
+     "pdf": false,
+     "publie_le": "2020-08-27",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2026-12-21",
+     "nouveau": true
     },
     {
      "titre": "Un nouvel actif de près de 80 M€ pour la SCPI Primopierre - Pierrepapier.fr",
@@ -346,7 +373,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
@@ -388,7 +415,7 @@
      "nouveau": false
     },
     {
-     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - Franceinfo",
+     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
      "pdf": false,
      "publie_le": "2026-12-04",

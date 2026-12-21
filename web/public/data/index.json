@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21T06:10:20+00:00",
+ "genere_le": "2026-12-21T20:26:02+00:00",
  "quartiers": [
   {
    "id": "neuilly-plaisance",
@@ -12,6 +12,10 @@
   {
    "id": "placements",
    "nom": "Placements"
+  },
+  {
+   "id": "energie",
+   "nom": "Énergie"
   }
  ]
 }

@@ -1,12 +1,12 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-21T06:10:20+00:00",
+ "genere_le": "2026-12-21T20:26:02+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "dvf",
    "centre": [
     43.631,
@@ -4051,72 +4051,1489 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse Métropole — Trois-Cocus, cultivons la ville",
      "url": "https://metropole.toulouse.fr/trois-cocus-cultivons-la-ville",
-     "titre": "Toulouse Métropole — Trois-Cocus, cultivons la ville",
-     "modifiee_le": null,
-     "acces_refuse": true
+     "titre": "Trois-Cocus : cultivons la ville ⋅ Toulouse Mairie Métropole, site officiel.",
+     "modifiee_le": null
     }
    ],
-   "items": [],
+   "items": [
+    {
+     "titre": "Lieu d'Accueil Enfants-Parents",
+     "url": "https://metropole.toulouse.fr/annuaire/laep-borderouge-trois-cocus",
+     "pdf": false,
+     "source": "Toulouse Métropole — Trois-Cocus, cultivons la ville",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    }
+   ],
    "erreurs": [],
    "statut": "ok"
   },
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse Métropole — chantier de la ligne C",
      "url": "https://metropole.toulouse.fr/actualites/chantier-ligne-c-toute-linformation-sur-les-travaux",
-     "titre": "Toulouse Métropole — chantier de la ligne C",
-     "modifiee_le": null,
-     "acces_refuse": true
+     "titre": "Chantier Ligne C : toute l'information sur les travaux ⋅ Toulouse Mairie Métropole, site officiel.",
+     "modifiee_le": null
     }
    ],
-   "items": [],
+   "items": [
+    {
+     "titre": "Travaux à Toulouse",
+     "url": "https://metropole.toulouse.fr/mon-quotidien/travaux",
+     "pdf": false,
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Les travaux de la Ligne C à Toulouse",
+     "url": "https://metropole.toulouse.fr/actualites/les-travaux-de-la-ligne-c-toulouse",
+     "pdf": false,
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "La Ligne C embarque ses voyageurs en 2030",
+     "url": "https://metropole.toulouse.fr/mon-environnement/amenagement/3e-ligne-metro-ligne-C",
+     "pdf": false,
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Note d'information (PDF - 0,44 Mo)",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-12/2026-12-18_ptc_info-tvx-treve-travaux.pdf",
+     "pdf": true,
+     "date_doc": "2026-12-18",
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Note d'information (PDF - 0,37 Mo)",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-12/2026-12-01_plp_info-tvx-sortie-tbm.pdf",
+     "pdf": true,
+     "date_doc": "2026-12-01",
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Plan et note d'information (PDF - 0,35 Mo)",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2024-05/2024-05-20_pvi_installation_emprise_travaux.pdf",
+     "pdf": true,
+     "date_doc": "2024-05-20",
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Plan et note d'information (PDF - 0,42 Mo)",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2023-11/2023-11-27-installation_emprises_av_de_l_europe.pdf",
+     "pdf": true,
+     "date_doc": "2023-11-27",
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Plan et note d'information (PDF - 0,38 Mo)",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2023-04/2023-05-02_cog_installation_emprise_tvx_gc-v2.pdf",
+     "pdf": true,
+     "date_doc": "2023-05-02",
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    }
+   ],
    "erreurs": [],
    "statut": "ok"
   },
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse — actualités des conseils",
      "url": "https://metropole.toulouse.fr/actualites",
-     "titre": "Toulouse — actualités des conseils",
-     "modifiee_le": null,
-     "acces_refuse": true
+     "titre": "Actualités ⋅ Toulouse Mairie Métropole, site officiel.",
+     "modifiee_le": null
     }
    ],
-   "items": [],
+   "items": [
+    {
+     "titre": "Conseil municipal",
+     "url": "https://metropole.toulouse.fr/institutions-et-territoires/toulouse/le-conseil-municipal-de-toulouse",
+     "pdf": false,
+     "source": "Toulouse — actualités des conseils",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    }
+   ],
    "erreurs": [],
    "statut": "ok"
   },
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-21T06:10:20+00:00",
+   "mis_a_jour": "2026-12-21T20:26:02+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "PLUi-H approuvé le 18 décembre 2025",
      "url": "https://metropole.toulouse.fr/plui-h-approuve-par-deliberation-du-18122025",
-     "titre": "PLUi-H approuvé le 18 décembre 2025",
-     "modifiee_le": null,
-     "acces_refuse": true
+     "titre": "PLUi-H approuvé par délibération du 18/12/2025 ⋅ Toulouse Mairie Métropole, site officiel.",
+     "modifiee_le": null
     }
    ],
-   "items": [],
+   "items": [
+    {
+     "titre": "2026-0226_pluih2_regle_stationnement.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-02/pluih2_regle_stationnement_signets_0.pdf",
+     "pdf": true,
+     "date_doc": "2026-02-26",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "2026_0223_pluih2_mode_d_emploi.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2026-02/2026_0223_pluih2_mode_d_emploi.pdf",
+     "pdf": true,
+     "date_doc": "2026-02-23",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_6c_poa_habitat_prog_actions.pdf PDF - 11,75 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_6c_poa_habitat_prog_actions.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_6b_poa_habitat_volet_territorial.pdf PDF - 171,09 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_6b_poa_habitat_volet_territorial.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_6a_poa_habitat_orientations.pdf PDF - 1,8 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_6a_poa_habitat_orientations.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d8_livret_oap_brax.pdf PDF - 7,72 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d8_livret_oap_brax.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d7_livret_oap_blagnac.pdf PDF - 4,03 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d7_livret_oap_blagnac.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d4_livret_oap_balma.pdf PDF - 3,4 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d4_livret_oap_balma.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d3_livret_oap_aussonne.pdf PDF - 6,6 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d3_livret_oap_aussonne.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d37_livret_oap_villeneuve_tolosane.pdf PDF - 12,06 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d37_livret_oap_villeneuve_tolosane.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d36_livret_oap_tournefeuille.pdf PDF - 9,63 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d36_livret_oap_tournefeuille.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d35_livret_oap_toulouse.pdf PDF - 81,67 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d35_livret_oap_toulouse.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d34_livret_oap_seilh.pdf PDF - 7,57 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d34_livret_oap_seilh.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d33_livret_oap_saint-orens.pdf PDF - 6,59 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d33_livret_oap_saint-orens.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d32_livret_oap_saint-jory.pdf PDF - 2,83 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d32_livret_oap_saint-jory.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d31_livret_oap_saint-jean.pdf PDF - 17,62 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d31_livret_oap_saint-jean.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d30_livret_oap_saint_alban.pdf PDF - 2,29 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d30_livret_oap_saint_alban.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d2_livret_oap_aucamville.pdf PDF - 3,98 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d2_livret_oap_aucamville.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d29_livret_oap_quint-fonsegrives.pdf PDF - 2,66 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d29_livret_oap_quint-fonsegrives.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d28_livret_oap_pin-balma.pdf PDF - 3,73 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d28_livret_oap_pin-balma.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d27_livret_oap_pibrac.pdf PDF - 7,43 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d27_livret_oap_pibrac.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d26_livret_oap_montrabe.pdf PDF - 9,2 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d26_livret_oap_montrabe.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d23_livret_oap_mondonville.pdf PDF - 20,29 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d23_livret_oap_mondonville.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d22_livret_oap_l_union.pdf PDF - 5,77 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d22_livret_oap_l_union.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d21_livret_oap_lespinasse.pdf PDF - 4,77 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d21_livret_oap_lespinasse.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d18_livret_oap_gagnac_sur_garonne.pdf PDF - 9,83 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d18_livret_oap_gagnac_sur_garonne.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d15_livret_oap_fenouillet.pdf PDF - 11,27 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d15_livret_oap_fenouillet.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d14_livret_oap_dremil-lafage.pdf PDF - 1,35 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d14_livret_oap_dremil-lafage.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d13_livret_oap_cugnaux.pdf PDF - 33,95 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d13_livret_oap_cugnaux.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d12_livret_oap_cornebarrieu.pdf PDF - 8,6 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d12_livret_oap_cornebarrieu.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d11_livret_oap_colomiers.pdf PDF - 5,86 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d11_livret_oap_colomiers.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5d10_livret_oap_castelginest.pdf PDF - 6,42 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5d10_livret_oap_castelginest.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5c4_livret_oap_toulouse_launaguet.pdf PDF - 1,82 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5c4_livret_oap_toulouse_launaguet.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5c3_livret_oap_cugnaux-villeneuve-tolosane.pdf PDF - 11,56 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5c3_livret_oap_cugnaux-villeneuve-tolosane.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5c2_livret_oap_colomiers_toulouse.pdf PDF - 3,43 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5c2_livret_oap_colomiers_toulouse.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5c1_livret_oap_aussonne_beauzelle_cornebarrieu.pdf PDF - 8,14 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5c1_livret_oap_aussonne_beauzelle_cornebarrieu.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5b_oap_echeancier_zones_au.pdf PDF - 0,9 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5b_oap_echeancier_zones_au.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_5a_oap_thematique_qualite_environnementale.pdf PDF - 13,67 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_5a_oap_thematique_qualite_environnementale.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c9_annexes_rlpi.pdf PDF - 0,45 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c9_annexes_rlpi.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c8_annexes_reseaux_chaleur.pdf PDF - 8,66 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c8_annexes_reseaux_chaleur.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c7_annexes_information_sols.pdf PDF - 2,05 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c7_annexes_information_sols.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c6_annexes_debroussaillement.pdf PDF - 2,27 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c6_annexes_debroussaillement.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c5_annexes_zones_plomb.pdf PDF - 2,21 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c5_annexes_zones_plomb.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c4_annexes_bruit_infrastructures.pdf PDF - 0,95 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c4_annexes_bruit_infrastructures.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c3_annexes_peb.pdf PDF - 13,93 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c3_annexes_peb.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c2_annexes_environnement.pdf PDF - 141,09 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c2_annexes_environnement.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c1_annexes_amenagement.pdf PDF - 111,9 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c1_annexes_amenagement.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c11_annexes_derogation_secteur_atlanta.pdf PDF - 0,71 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c11_annexes_derogation_secteur_atlanta.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4c10_annexes_zone_tampon_unesco.pdf PDF - 2,38 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4c10_annexes_zone_tampon_unesco.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4b4_annexes_notice_dechets.pdf PDF - 0,69 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4b4_annexes_notice_dechets.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4b3_annexes_notice_eau_potable.pdf PDF - 0,77 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4b3_annexes_notice_eau_potable.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4b2_annexes_notice_eaux_pluviales.pdf PDF - 0,74 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4b2_annexes_notice_eaux_pluviales.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4b1_annexes_notice_assainissement.pdf PDF - 2,69 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4b1_annexes_notice_assainissement.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4a3_annexes_bois_foret.pdf PDF - 0,44 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4a3_annexes_bois_foret.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4a2_annexes_ppr.pdf PDF - 0,51 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4a2_annexes_ppr.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_4a1_annexes_liste_sup.pdf PDF - 0,59 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_4a1_annexes_liste_sup.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_8_prescriptions_architecturales.pdf PDF - 1,95 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_8_prescriptions_architecturales.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_7_liste_evp.pdf PDF - 1,39 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_7_liste_evp.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_6_liste_vim_et_fiches.pdf PDF - 36,62 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_6_liste_vim_et_fiches.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_5_liste_sip_et_fiches.pdf PDF - 18,89 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_5_liste_sip_et_fiches.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_4_liste_ebp.pdf PDF - 0,98 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_4_liste_ebp.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_3_pvc.pdf PDF - 1,34 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_3_pvc.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_2_sep.pdf PDF - 1,07 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_2_sep.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3d_annexe_1_er_erl.pdf PDF - 0,8 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3d_annexe_1_er_erl.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c6_amenagement_commercial_et_mixite_fonctionnelle.pdf PDF - 76,95 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c6_amenagement_commercial_et_mixite_fonctionnelle.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c5_risques_et_nuisances.pdf PDF - 117,86 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c5_risques_et_nuisances.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c4_mixite_sociale.pdf PDF - 94,66 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c4_mixite_sociale.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c3_coherence_urbanisme_transport.pdf PDF - 104,21 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c3_coherence_urbanisme_transport.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c2_biodiversite_et_paysages.pdf PDF - 101,68 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c2_biodiversite_et_paysages.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c1_dgr_liste_voies.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c1_dgr_liste_voies.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c1_dgr_2500_p422_p845.pdf PDF - 448,23 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c1_dgr_2500_p422_p845.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3c1_dgr_2500_p001_p421.pdf PDF - 375,84 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3c1_dgr_2500_p001_p421.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3b_anx3_retraits_specifiques.pdf PDF - 0,77 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3b_anx3_retraits_specifiques.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3b_anx2_palette_vegetale.pdf PDF - 13,55 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3b_anx2_palette_vegetale.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3b_anx1_lexique_reglement_ecrit.pdf PDF - 2,55 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3b_anx1_lexique_reglement_ecrit.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_3a_reglement_ecrit.pdf PDF - 2,05 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_3a_reglement_ecrit.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_2_padd.pdf PDF - 38,01 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_2_padd.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1g2_evaluation_criteres_indicateurs.pdf PDF - 0,77 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1g2_evaluation_criteres_indicateurs.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1g1_analyse_incidences_mesures_erc.pdf PDF - 39,43 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1g1_analyse_incidences_mesures_erc.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1f_articulations_autres_docs_urbanisme.pdf PDF - 2,87 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1f_articulations_autres_docs_urbanisme.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1e_etudes_article_l111-8_code_urbanisme.pdf PDF - 19,26 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1e_etudes_article_l111-8_code_urbanisme.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1d_justifications_reglement_oap.pdf PDF - 8,57 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1d_justifications_reglement_oap.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1c2_anx_2_matrice_ocsge.pdf PDF - 1,04 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1c2_anx_2_matrice_ocsge.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1c2_anx_1_c_consommation_planifiee_et_autorisee_enaf.pdf PDF - 373,75 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1c2_anx_1_c_consommation_planifiee_et_autorisee_enaf.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1c2_anx_1_b_carte_potentiel_densif_emploi.pdf PDF - 344,34 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1c2_anx_1_b_carte_potentiel_densif_emploi.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1c2_anx_1_a_carte_potentiel_densif_logements.pdf PDF - 109,82 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1c2_anx_1_a_carte_potentiel_densif_logements.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1c1_expl_choix_padd_poa.pdf PDF - 16,2 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1c1_expl_choix_padd_poa.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1b2_etat_initial_environnement.pdf PDF - 35,47 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1b2_etat_initial_environnement.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1b1_diagnostic.pdf PDF - 41,81 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1b1_diagnostic.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_1a_intro_resume_non_technique.pdf PDF - 8,49 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_1a_intro_resume_non_technique.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_0_docs_procedure.pdf PDF - 61,54 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_0_docs_procedure_1.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "pluih_2025_0_bordereau_des_pieces.pdf PDF - 0,48 Mo",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/pluih_2025_0_bordereau_des_pieces.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "e_pluih_003_3c1_dgr_",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_003_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_9.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_9.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_8.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_8.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_7.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_7.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_6.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_6.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_5.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_5.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_4.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_4.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_3.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_3.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_20.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_20.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_2.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_2.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_19.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_19.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_18.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_18.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_17.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_17.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_16.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_16.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_15.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_15.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_14.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_14.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_13.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_13.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_12.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_12.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_11.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_11.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_10.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_10.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "ao_quartiers_toulouse_1.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/ao_quartiers_toulouse_1.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Villeneuve_Tolosane_pluih_588_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_588_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Tournefeuille_pluih_557_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_557_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "St_Orens_pluih_506_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_506_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "St_Jory_pluih_490_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_490_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "St_Jean_pluih_488_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_488_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "St_Alban_pluih_467_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_467_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Seilh_pluih_541_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_541_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Quint_Fons_pluih_445_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_445_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Pin_Balma_pluih_418_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_418_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Pibrac_pluih_417_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_417_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Montrabe_pluih_389_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_389_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Mons_pluih_355_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_355_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Mondouzil_pluih_352_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_352_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Mondonville_pluih_351_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_351_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Lespinasse_pluih_293_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_293_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Launaguet_pluih_282_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_282_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "L_Union_pluih_561_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_561_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Gratentour_pluih_230_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_230_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Gagnac_pluih_205_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_205_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Fonbeauzard_pluih_186_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_186_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Flourens_pluih_184_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_184_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Fenouillet_pluih_182_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_182_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Dremil_pluih_163_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_163_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Cugnaux_pluih_157_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_157_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Cornebarrieu_pluih_150_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_150_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Colomiers_pluih_149_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_149_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Castelginest_pluih_116_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_116_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Bruguieres_pluih_091_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_091_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Brax_pluih_088_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_088_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Blagnac_pluih_069_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_069_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Beauzelle_pluih_056_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_056_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Beaupuy_pluih_053_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_053_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Balma_pluih_044_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_044_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Aussonne_pluih_032_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_032_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Aucamville_pluih_022_3c1_dgr_A0_plan.pdf",
+     "url": "https://metropole.toulouse.fr/sites/toulouse-fr/files/2025-12/_pluih_022_3c1_dgr_plan.pdf",
+     "pdf": true,
+     "date_doc": "2025-12",
+     "source": "PLUi-H approuvé le 18 décembre 2025",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    }
+   ],
    "erreurs": [],
    "statut": "ok"
   }
