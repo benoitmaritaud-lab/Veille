@@ -133,17 +133,10 @@ def lire_puissances(http: httpx.Client, jeu: str, depuis: datetime) -> dict[date
             for x in r.json() if None not in (x["ech_physiques"], x["gaz"], x["fioul"])}
 
 
-def un_mois_avant(t: datetime) -> datetime:
-    """Même jour et même heure de Paris le mois précédent (dernier jour du mois s'il est plus court)."""
-    local = t.astimezone(PARIS)
-    fin_precedent = local.date().replace(day=1) - timedelta(days=1)
-    jour = fin_precedent.replace(day=min(local.day, fin_precedent.day))
-    return datetime.combine(jour, local.time(), tzinfo=PARIS).astimezone(timezone.utc)
-
-
-def collecter_mois(http: httpx.Client, maintenant: datetime | None = None) -> dict:
+def collecter_puissance(http: httpx.Client, maintenant: datetime | None = None) -> dict:
+    """Un an d'historique au pas de 15 minutes ; la page choisit la période affichée."""
     maintenant = maintenant or datetime.now(timezone.utc)
-    depuis = un_mois_avant(maintenant) - timedelta(days=15)  # marge si les données ont du retard
+    depuis = maintenant - timedelta(days=365 + 15)  # marge si les données ont du retard
     reel = lire_puissances(http, TEMPS_REEL, depuis)
     # Les mois consolidés quittent le temps réel et passent au pas de 30 min : chaque valeur est
     # la puissance moyenne de la demi-heure, elle vaut donc pour ses deux quarts d'heure.
@@ -152,18 +145,19 @@ def collecter_mois(http: httpx.Client, maintenant: datetime | None = None) -> di
     if not mesures:
         raise ValueError("aucune donnée éCO2mix")
     fin = max(mesures)
-    debut = un_mois_avant(fin)
+    debut = max(min(mesures), fin - timedelta(days=365))
     n = int((fin - debut) / QUART) + 1
-    valeurs = [mesures.get(debut + k * QUART) for k in range(n)]
     note = ("Exports nets moins production des centrales au gaz et au fioul. Au-dessus de zéro, la France exporte "
             "plus que ce que ces centrales produisent. Flux physiques aux frontières, un relevé toutes les 15 minutes")
-    note += ", 30 minutes pour les jours déjà consolidés." if any(t >= debut for t in consolide) else "."
+    if consolide:
+        note += f" (30 minutes jusqu'au {max(consolide).astimezone(PARIS):%d/%m/%Y})"
     return {
         "type": "puissance",
         "unite": "MW",
         "debut": debut.isoformat(),
         "pas_minutes": 15,
-        "valeurs": valeurs,
-        "avertissement": note + " Données provisoires.",
-        "sources": [{"nom": "RTE, éCO2mix temps réel", "url": FICHE.format(jeu=TEMPS_REEL)}],
+        "valeurs": [mesures.get(debut + k * QUART) for k in range(n)],
+        "avertissement": note + ". Les derniers mois sont provisoires.",
+        "sources": [{"nom": "RTE, éCO2mix temps réel", "url": FICHE.format(jeu=TEMPS_REEL)},
+                    {"nom": "RTE, éCO2mix consolidé", "url": FICHE.format(jeu=CONSOLIDE)}],
     }

@@ -66,19 +66,16 @@ def releves(debut, fin, pas, ech):
     return out
 
 
-def test_mois_au_quart_d_heure():
+def test_puissance_au_quart_d_heure_sur_un_an():
     fin = datetime(2026, 12, 21, 20, 30, tzinfo=timezone.utc)
-    cons = releves(datetime(2026, 11, 1, tzinfo=timezone.utc), datetime(2026, 11, 30, 22, 30, tzinfo=timezone.utc), 30, 2000)
+    cons = releves(fin - timedelta(days=380), datetime(2026, 11, 30, 22, 30, tzinfo=timezone.utc), 30, 2000)
     reel = releves(datetime(2026, 11, 30, 23, tzinfo=timezone.utc), fin, 15, -10000)
     del reel[-3]  # un relevé absent reste un trou
     reel.append({"date_heure": "2026-12-21T20:45:00+00:00", "ech_physiques": None, "gaz": None, "fioul": None})
-    r = energie.collecter_mois(http_puissances(cons, reel), fin)
-    assert r["debut"] == "2026-11-21T20:30:00+00:00"
+    r = energie.collecter_puissance(http_puissances(cons, reel), fin)
+    assert r["debut"] == "2025-12-21T20:30:00+00:00"
     v = r["valeurs"]
-    assert len(v) == 30 * 96 + 1
+    assert len(v) == 365 * 96 + 1
     assert v[0] == v[1] == -5100 and v[-1] == 6900  # importateur puis exportateur
     assert [i for i, x in enumerate(v) if x is None] == [len(v) - 3]
-
-
-def test_un_mois_avant_mois_court_et_heure_d_ete():
-    assert energie.un_mois_avant(datetime(2026, 3, 31, 10, tzinfo=timezone.utc)) == datetime(2026, 2, 28, 11, tzinfo=timezone.utc)
+    assert "30/11/2026" in r["avertissement"]

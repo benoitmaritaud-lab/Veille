@@ -90,6 +90,12 @@ a { color: var(--accent); }
 .periodes button { border: 1px solid var(--border); background: none; color: var(--text-primary); border-radius: 999px;
   padding: 6px 12px; font: inherit; font-size: 0.8rem; cursor: pointer; }
 .periodes button[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.trace { position: relative; }
+.card-head + .chart { margin-top: 8px; }
+.navigation { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px; font-size: 0.8rem; color: var(--text-secondary); }
+.navigation button { width: 44px; height: 36px; border: 1px solid var(--border); border-radius: 10px; background: none; color: var(--text-primary); font: inherit; font-size: 1.1rem; cursor: pointer; }
+.navigation button:disabled { opacity: 0.35; cursor: default; }
+.navigation input { font: inherit; color: var(--text-primary); background: none; border: 1px solid var(--border); border-radius: 8px; padding: 6px; margin-left: 6px; }
 .zero { stroke: var(--baseline); stroke-width: 1; }
 .tooltip { position: absolute; top: 28px; transform: translateX(-50%); background: var(--surface-1); color: var(--text-primary);
   border: 1px solid var(--border); border-radius: 8px; padding: 6px 8px; font-size: 0.75rem; pointer-events: none;

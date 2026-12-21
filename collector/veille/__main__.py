@@ -45,8 +45,8 @@ def main() -> None:
                         data = dvf.collecter(http, q)
                     elif s["type"] == "eco2mix":
                         data = energie.collecter(http)
-                    elif s["type"] == "eco2mix-mois":
-                        data = energie.collecter_mois(http)
+                    elif s["type"] == "eco2mix-puissance":
+                        data = energie.collecter_puissance(http)
                     else:
                         data = pages.collecter(http, s, etat.setdefault(cle, {}))
                     sujets_out.append({**base, **data, "statut": "ok" if not data.get("erreurs") else "partiel"})

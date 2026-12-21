@@ -115,7 +115,7 @@ quartiers:
         filtre_liens: "plui|oap|\\.pdf"
 
 # Autres onglets de veille (sans DVF). Chaque onglet liste des sujets de type "pages",
-# ou "eco2mix" (nucléaire et exports nets) et "eco2mix-mois" (exports nets moins gaz et fioul), données RTE.
+# ou "eco2mix" (nucléaire et exports nets) et "eco2mix-puissance" (exports nets moins gaz et fioul), données RTE.
 onglets:
   - id: placements
     nom: Placements
@@ -155,5 +155,5 @@ onglets:
         titre: Nucléaire français et exports nets, cumul sur 12 mois
         type: eco2mix
       - id: exports-moins-gaz-fioul
-        titre: Exports nets moins gaz et fioul, sur un mois
-        type: eco2mix-mois
+        titre: Exports nets moins gaz et fioul
+        type: eco2mix-puissance
