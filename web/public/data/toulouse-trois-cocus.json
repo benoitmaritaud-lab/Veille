@@ -1,12 +1,12 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-20T21:20:46+00:00",
+ "genere_le": "2026-12-21T06:10:20+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-20T21:20:46+00:00",
+   "mis_a_jour": "2026-12-21T06:10:20+00:00",
    "type": "dvf",
    "centre": [
     43.631,
@@ -4051,7 +4051,7 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-20T21:20:46+00:00",
+   "mis_a_jour": "2026-12-21T06:10:20+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4069,7 +4069,7 @@
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-20T21:20:46+00:00",
+   "mis_a_jour": "2026-12-21T06:10:20+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4087,7 +4087,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-20T21:20:46+00:00",
+   "mis_a_jour": "2026-12-21T06:10:20+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4105,7 +4105,7 @@
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-20T21:20:46+00:00",
+   "mis_a_jour": "2026-12-21T06:10:20+00:00",
    "type": "pages",
    "pages": [
     {

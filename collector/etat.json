@@ -197,7 +197,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Ark%C3%A9a+Primonial%22+OR+%22plainte+Ark%C3%A9a%22+OR+%22collectif-cap.fr%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "c7af8ee8cc2d5808",
+    "empreinte": "cf3e57d592142bd3",
     "modifiee_le": null,
     "v": 2
    },
@@ -267,7 +267,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "65f2bd6da52f6bf7",
+    "empreinte": "65e5c0b90f9e92a7",
     "modifiee_le": null,
     "v": 2
    },
@@ -277,8 +277,8 @@
     "v": 2
    },
    "https://www.praemiareim.fr/scpi-primopierre": {
-    "empreinte": "e33e4e774b877d17",
-    "modifiee_le": null,
+    "empreinte": "9ed225b89806cc9b",
+    "modifiee_le": "2026-12-21",
     "v": 2
    }
   }
