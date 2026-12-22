@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-21T21:08:04+00:00",
+ "genere_le": "2026-12-22T05:59:00+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-21T21:08:04+00:00",
+   "mis_a_jour": "2026-12-22T05:59:00+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-21"
+     "modifiee_le": "2026-12-22"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -192,15 +192,6 @@
      "nouveau": false
     },
     {
-     "titre": "En juin, Primopierre s’est allégé d’immeubles vacants - cfnews immo",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0dPa0QtS2lpNjRJWVlCNFJGYXQyVlNUZko0NHZocmtRajl2dWJqSWl5V2hMa2xrU21uQ3U0YkQ4R241WmFqZmtwNXEwM1ZWQWxBN1BXWEtwcDFIVXMtM1piR3JqSTVSVDdVWXhXbmZlTU5tYjVsaVdRLThwVWFfdzVBek5Sb1JrQWlEY29CT1NLM1FIeXlFZXJTSjB3bnF0WmdRNTRMTjdBd3FOSVJ0Qw?oc=5",
-     "pdf": false,
-     "publie_le": "2024-08-06",
-     "source": "Google Actualités — Primopierre",
-     "vu_le": "2026-12-21",
-     "nouveau": true
-    },
-    {
      "titre": "Alerte SCPI ⚠️ : baisse de prix des parts de la SCPI PRIMOVIE et une nouvelle fois de la SCPI PRIMOPIERRE - FranceTransactions.com",
      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHozZ1cxQWQzcXJhNGI1NXh5UGVVeW9ONXE4QUFzdmVSWlQ5Q1lEMFBEbGVpNnM5Mmp2MUJMTHg3QUJiYm03elNYTXNndmpaeWRwTFRTUGNxSmg2ZlBpeVRQNTFaWE5WdTBtVjVoVG5ycUVnY1ROb01MYWRFOGpzaGhaX2gyci1fYkVFcFpHeEw4WHFCVnFvQkZFV09hamh2N1hNcUdiaDM?oc=5",
      "pdf": false,
@@ -373,7 +364,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-21T21:08:04+00:00",
+   "mis_a_jour": "2026-12-22T05:59:00+00:00",
    "type": "pages",
    "pages": [
     {
