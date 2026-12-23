@@ -1,12 +1,12 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-22T05:59:00+00:00",
+ "genere_le": "2026-12-23T05:58:13+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-22T05:59:00+00:00",
+   "mis_a_jour": "2026-12-23T05:58:13+00:00",
    "type": "dvf",
    "centre": [
     43.631,
@@ -4051,7 +4051,7 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-22T05:59:00+00:00",
+   "mis_a_jour": "2026-12-23T05:58:13+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4077,17 +4077,25 @@
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-22T05:59:00+00:00",
+   "mis_a_jour": "2026-12-23T05:58:13+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse Métropole — chantier de la ligne C",
      "url": "https://metropole.toulouse.fr/actualites/chantier-ligne-c-toute-linformation-sur-les-travaux",
      "titre": "Chantier Ligne C : toute l'information sur les travaux ⋅ Toulouse Mairie Métropole, site officiel.",
-     "modifiee_le": null
+     "modifiee_le": "2026-12-23"
     }
    ],
    "items": [
+    {
+     "titre": "Aménagement des abords des stations",
+     "url": "https://metropole.toulouse.fr/actualites/lamenagement-des-abords-des-stations-de-la-ligne-c",
+     "pdf": false,
+     "source": "Toulouse Métropole — chantier de la ligne C",
+     "vu_le": "2026-12-23",
+     "nouveau": true
+    },
     {
      "titre": "Travaux à Toulouse",
      "url": "https://metropole.toulouse.fr/mon-quotidien/travaux",
@@ -4164,14 +4172,14 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-22T05:59:00+00:00",
+   "mis_a_jour": "2026-12-23T05:58:13+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse — actualités des conseils",
      "url": "https://metropole.toulouse.fr/actualites",
      "titre": "Actualités ⋅ Toulouse Mairie Métropole, site officiel.",
-     "modifiee_le": "2026-12-22"
+     "modifiee_le": "2026-12-23"
     }
    ],
    "items": [
@@ -4190,7 +4198,7 @@
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-22T05:59:00+00:00",
+   "mis_a_jour": "2026-12-23T05:58:13+00:00",
    "type": "pages",
    "pages": [
     {

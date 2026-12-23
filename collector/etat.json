@@ -197,7 +197,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Ark%C3%A9a+Primonial%22+OR+%22plainte+Ark%C3%A9a%22+OR+%22collectif-cap.fr%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "68f5124c7d53a320",
+    "empreinte": "7aa47648d86c3c87",
     "modifiee_le": null,
     "v": 2
    },
@@ -270,7 +270,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "729b1f91544345b6",
+    "empreinte": "2cef7d4a5f5612d1",
     "modifiee_le": null,
     "v": 2
    },
@@ -280,8 +280,8 @@
     "v": 2
    },
    "https://www.praemiareim.fr/scpi-primopierre": {
-    "empreinte": "c5afbae4c9de1b62",
-    "modifiee_le": "2026-12-22",
+    "empreinte": "74f2dbddd8bc7481",
+    "modifiee_le": "2026-12-23",
     "v": 2
    }
   }
@@ -292,8 +292,8 @@
   },
   "pages": {
    "https://metropole.toulouse.fr/actualites": {
-    "empreinte": "948740c66fd4f4a1",
-    "modifiee_le": "2026-12-22",
+    "empreinte": "32b28fc30debf798",
+    "modifiee_le": "2026-12-23",
     "v": 2
    }
   }
@@ -471,6 +471,7 @@
  },
  "toulouse-trois-cocus/transports": {
   "liens": {
+   "https://metropole.toulouse.fr/actualites/lamenagement-des-abords-des-stations-de-la-ligne-c": "2026-12-23",
    "https://metropole.toulouse.fr/actualites/les-travaux-de-la-ligne-c-toulouse": "2026-12-21",
    "https://metropole.toulouse.fr/mon-environnement/amenagement/3e-ligne-metro-ligne-C": "2026-12-21",
    "https://metropole.toulouse.fr/mon-quotidien/travaux": "2026-12-21",
@@ -482,8 +483,8 @@
   },
   "pages": {
    "https://metropole.toulouse.fr/actualites/chantier-ligne-c-toute-linformation-sur-les-travaux": {
-    "empreinte": "cfb13c76a2988a11",
-    "modifiee_le": null,
+    "empreinte": "c335dec5e6084172",
+    "modifiee_le": "2026-12-23",
     "v": 2
    }
   }
