@@ -1,6 +1,7 @@
 """Énergie : graphes calculés à partir des données éCO2mix de RTE (ODRÉ)."""
 from __future__ import annotations
 
+import time
 from datetime import date, datetime, timedelta, timezone
 from statistics import median
 from zoneinfo import ZoneInfo
@@ -161,3 +162,50 @@ def collecter_puissance(http: httpx.Client, maintenant: datetime | None = None) 
         "sources": [{"nom": "RTE, éCO2mix temps réel", "url": FICHE.format(jeu=TEMPS_REEL)},
                     {"nom": "RTE, éCO2mix consolidé", "url": FICHE.format(jeu=CONSOLIDE)}],
     }
+
+
+ESSAIS, PAUSE_S = 6, 60
+
+
+def fin_des_donnees(sujet: dict) -> datetime:
+    """Instant jusqu'auquel vont les données d'un graphe."""
+    if sujet["type"] == "courbes":
+        d = date.fromisoformat(sujet["derniere_date"]) + timedelta(days=1)
+        return datetime(d.year, d.month, d.day, tzinfo=PARIS)
+    pas = timedelta(minutes=sujet["pas_minutes"])
+    return datetime.fromisoformat(sujet["debut"]) + pas * len(sujet["valeurs"])
+
+
+def a_jour(sujet: dict, maintenant: datetime) -> bool:
+    """Le cumul doit aller jusqu'à hier soir, les relevés à pas fin jusqu'à il y a moins de 3 h."""
+    if sujet["type"] == "courbes":
+        j = maintenant.astimezone(PARIS).date()
+        return fin_des_donnees(sujet) >= datetime(j.year, j.month, j.day, tzinfo=PARIS)
+    return maintenant - fin_des_donnees(sujet) < timedelta(hours=3)
+
+
+def collecter_fiable(collecte, http: httpx.Client, precedent: dict | None = None, pause=time.sleep) -> dict:
+    """RTE recharge chaque matin sa table temps réel : lue à ce moment-là, elle est tronquée.
+
+    On réessaie donc tant que les données sont en retard, sans jamais remplacer
+    le graphe déjà publié par un graphe plus ancien.
+    """
+    meilleur, erreur = None, None
+    for essai in range(ESSAIS):
+        if essai:
+            pause(PAUSE_S)
+        try:
+            r = collecte(http)
+        except (httpx.HTTPError, ValueError) as e:
+            erreur = e
+            continue
+        if meilleur is None or fin_des_donnees(r) > fin_des_donnees(meilleur):
+            meilleur = r
+        if a_jour(r, datetime.now(timezone.utc)):
+            return r
+    if precedent and precedent.get("type") in ("courbes", "puissance") and precedent.get("statut") != "erreur" \
+            and (meilleur is None or fin_des_donnees(precedent) > fin_des_donnees(meilleur)):
+        meilleur = {k: v for k, v in precedent.items() if k not in ("id", "titre", "mis_a_jour", "statut", "erreurs")}
+    if meilleur is None:
+        raise erreur
+    return {**meilleur, "erreurs": ["données RTE en retard au moment de la collecte"]}

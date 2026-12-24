@@ -79,3 +79,36 @@ def test_puissance_au_quart_d_heure_sur_un_an():
     assert v[0] == v[1] == -5100 and v[-1] == 6900  # importateur puis exportateur
     assert [i for i, x in enumerate(v) if x is None] == [len(v) - 3]
     assert "30/11/2026" in r["avertissement"]
+
+
+def graphe(fin):
+    """Graphe à pas fin dont les données s'arrêtent à `fin`."""
+    return {"type": "puissance", "debut": (fin - timedelta(minutes=30)).isoformat(), "pas_minutes": 15, "valeurs": [1, 2]}
+
+
+def test_table_en_rechargement_on_reessaie():
+    maintenant = datetime.now(timezone.utc)
+    reponses = [graphe(maintenant - timedelta(days=12)), graphe(maintenant)]
+    pauses = []
+    r = energie.collecter_fiable(lambda http: reponses.pop(0), None, pause=pauses.append)
+    assert r == graphe(maintenant) and len(pauses) == 1
+
+
+def test_jamais_remplace_par_plus_ancien():
+    maintenant = datetime.now(timezone.utc)
+    hier, vieux = graphe(maintenant - timedelta(days=1)), graphe(maintenant - timedelta(days=12))
+    publie = {**hier, "id": "x", "titre": "t", "mis_a_jour": "m", "statut": "ok"}
+    r = energie.collecter_fiable(lambda http: vieux, None, publie, pause=lambda s: None)
+    assert r["debut"] == hier["debut"] and r["erreurs"] and "statut" not in r
+
+    def panne(http):
+        raise httpx.ConnectError("panne")
+    assert energie.collecter_fiable(panne, None, publie, pause=lambda s: None)["debut"] == hier["debut"]
+    with pytest.raises(httpx.ConnectError):
+        energie.collecter_fiable(panne, None, pause=lambda s: None)
+
+
+def test_cumul_a_jour_jusqu_a_hier():
+    matin = datetime(2026, 12, 24, 6, tzinfo=timezone.utc)
+    assert energie.a_jour({"type": "courbes", "derniere_date": "2026-12-23"}, matin)
+    assert not energie.a_jour({"type": "courbes", "derniere_date": "2026-12-06"}, matin)

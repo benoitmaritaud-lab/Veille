@@ -15,17 +15,25 @@ export default function App() {
   const [quartier, setQuartier] = useState<Quartier | null>(null)
   const [erreur, setErreur] = useState<string | null>(null)
 
-  useEffect(() => { charger<Index>('index.json').then(setIndex).catch(e => setErreur(String(e))) }, [])
+  // Sur Android, l'appli reste en mémoire : on relit les données à chaque retour au premier plan.
+  useEffect(() => {
+    const lire = () => charger<Index>('index.json').then(i => { setIndex(i); setErreur(null) })
+    lire().catch(e => setErreur(String(e)))
+    const retour = () => { if (document.visibilityState === 'visible') lire().catch(() => { /* hors ligne : on garde l'affichage */ }) }
+    document.addEventListener('visibilitychange', retour)
+    return () => document.removeEventListener('visibilitychange', retour)
+  }, [])
 
   const id = actif && index?.quartiers.some(q => q.id === actif) ? actif : index?.quartiers[0]?.id
+  const version = index?.genere_le
   useEffect(() => {
     if (!id) return
     localStorage.setItem('quartier', id)
-    setQuartier(null)
+    setQuartier(q => q?.id === id ? q : null)
     let perime = false  // onglet quitté avant la réponse : on l'ignore
     charger<Quartier>(`${id}.json`).then(q => { if (!perime) setQuartier(q) }).catch(e => { if (!perime) setErreur(String(e)) })
     return () => { perime = true }
-  }, [id])
+  }, [id, version])
 
   return (
     <div className="app">

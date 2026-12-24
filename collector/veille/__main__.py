@@ -37,6 +37,8 @@ def main() -> None:
             if args.seulement and q["id"] != args.seulement:
                 continue
             sujets_out = []
+            fichier = sortie / f"{q['id']}.json"
+            publies = {x["id"]: x for x in json.loads(fichier.read_text(encoding="utf-8"))["sujets"]} if fichier.exists() else {}
             for s in q["sujets"]:
                 cle = f"{q['id']}/{s['id']}"
                 base = {"id": s["id"], "titre": s["titre"], "mis_a_jour": maintenant}
@@ -44,9 +46,9 @@ def main() -> None:
                     if s["type"] == "dvf":
                         data = dvf.collecter(http, q)
                     elif s["type"] == "eco2mix":
-                        data = energie.collecter(http)
+                        data = energie.collecter_fiable(energie.collecter, http, publies.get(s["id"]))
                     elif s["type"] == "eco2mix-puissance":
-                        data = energie.collecter_puissance(http)
+                        data = energie.collecter_fiable(energie.collecter_puissance, http, publies.get(s["id"]))
                     else:
                         data = pages.collecter(http, s, etat.setdefault(cle, {}))
                     sujets_out.append({**base, **data, "statut": "ok" if not data.get("erreurs") else "partiel"})
@@ -54,7 +56,7 @@ def main() -> None:
                     traceback.print_exc()
                     sujets_out.append({**base, "type": s["type"], "statut": "erreur", "erreur": f"{e.__class__.__name__}: {e}"[:300]})
                 print(f"{cle}: {sujets_out[-1]['statut']}")
-            (sortie / f"{q['id']}.json").write_text(
+            fichier.write_text(
                 json.dumps({"id": q["id"], "nom": q["nom"], "genere_le": maintenant, "sujets": sujets_out}, ensure_ascii=False, indent=1),
                 encoding="utf-8",
             )

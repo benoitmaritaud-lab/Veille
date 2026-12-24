@@ -26,7 +26,7 @@ export default defineConfig({
           {
             urlPattern: ({ url }) => url.pathname.includes('/data/'),
             handler: 'NetworkFirst',
-            options: { cacheName: 'donnees', networkTimeoutSeconds: 5 },
+            options: { cacheName: 'donnees', networkTimeoutSeconds: 15 },
           },
           {
             urlPattern: ({ url }) => url.hostname.endsWith('tile.openstreetmap.org'),
