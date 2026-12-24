@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-23T05:58:13+00:00",
+ "genere_le": "2026-12-24T05:59:35+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-23T05:58:13+00:00",
+   "mis_a_jour": "2026-12-24T05:59:35+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-23"
+     "modifiee_le": "2026-12-24"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -373,7 +373,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-23T05:58:13+00:00",
+   "mis_a_jour": "2026-12-24T05:59:35+00:00",
    "type": "pages",
    "pages": [
     {
@@ -415,7 +415,7 @@
      "nouveau": false
     },
     {
-     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
+     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - Franceinfo",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
      "pdf": false,
      "publie_le": "2026-12-04",
