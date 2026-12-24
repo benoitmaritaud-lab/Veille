@@ -1,12 +1,12 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-24T05:59:35+00:00",
+ "genere_le": "2026-12-24T09:01:26+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-24T05:59:35+00:00",
+   "mis_a_jour": "2026-12-24T09:01:26+00:00",
    "type": "pages",
    "pages": [
     {
@@ -373,7 +373,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-24T05:59:35+00:00",
+   "mis_a_jour": "2026-12-24T09:01:26+00:00",
    "type": "pages",
    "pages": [
     {
