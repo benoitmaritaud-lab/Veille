@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-24T09:01:26+00:00",
+ "genere_le": "2026-12-25T06:02:23+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2394,7 +2394,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {

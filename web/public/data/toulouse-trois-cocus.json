@@ -1,12 +1,12 @@
 {
  "id": "toulouse-trois-cocus",
  "nom": "Toulouse · Trois-Cocus",
- "genere_le": "2026-12-24T09:01:26+00:00",
+ "genere_le": "2026-12-25T06:02:23+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "dvf",
    "centre": [
     43.631,
@@ -4051,7 +4051,7 @@
   {
    "id": "projet-quartier",
    "titre": "Renouvellement urbain des Trois-Cocus",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4077,7 +4077,7 @@
   {
    "id": "transports",
    "titre": "Transports et travaux (Tisséo, ligne C)",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
@@ -4172,14 +4172,14 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et métropolitains",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Toulouse — actualités des conseils",
      "url": "https://metropole.toulouse.fr/actualites",
      "titre": "Actualités ⋅ Toulouse Mairie Métropole, site officiel.",
-     "modifiee_le": "2026-12-24"
+     "modifiee_le": "2026-12-25"
     }
    ],
    "items": [
@@ -4198,7 +4198,7 @@
   {
    "id": "plui",
    "titre": "PLUi-H de Toulouse Métropole",
-   "mis_a_jour": "2026-12-24T09:01:26+00:00",
+   "mis_a_jour": "2026-12-25T06:02:23+00:00",
    "type": "pages",
    "pages": [
     {
