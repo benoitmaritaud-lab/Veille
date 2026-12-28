@@ -12,6 +12,7 @@ API = "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/{jeu}/rec
 EXPORT = "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/{jeu}/exports/json"
 FICHE = "https://odre.opendatasoft.com/explore/dataset/{jeu}/"
 CONSOLIDE, TEMPS_REEL = "eco2mix-national-cons-def", "eco2mix-national-tr"
+NUCLEAIRE_HORAIRE = "production-nette-nucleaire"  # depuis 2001, alors qu'éCO2mix commence en 2012
 PARIS = ZoneInfo("Europe/Paris")
 ANNEES = 5
 TROU_MAX = 5  # jours consécutifs sans donnée que l'on accepte d'interpoler
@@ -164,12 +165,57 @@ def collecter_puissance(http: httpx.Client, maintenant: datetime | None = None) 
     }
 
 
+PREMIERE_ANNEE, DEBUT_ECO2MIX = 2010, date(2012, 1, 1)
+
+
+def lire_nucleaire_avant_eco2mix(http: httpx.Client) -> dict[date, float]:
+    """Puissance nucléaire moyenne de chaque jour (MW), de PREMIERE_ANNEE à fin 2011."""
+    r = http.get(EXPORT.format(jeu=NUCLEAIRE_HORAIRE), params={
+        "select": "horodate, production_nette",
+        "where": f"horodate >= date'{PREMIERE_ANNEE - 1}-12-31' and horodate < date'{DEBUT_ECO2MIX}'",
+        "order_by": "horodate",
+        "timezone": "UTC",
+    })
+    r.raise_for_status()
+    par_jour: dict[date, list[float]] = {}
+    for x in r.json():
+        d = datetime.fromisoformat(x["horodate"]).astimezone(PARIS).date()
+        if x["production_nette"] is not None and PREMIERE_ANNEE <= d.year < DEBUT_ECO2MIX.year:
+            par_jour.setdefault(d, []).append(x["production_nette"] * 1000)  # GWh sur une heure
+    return {d: sum(v) / len(v) for d, v in par_jour.items() if len(v) >= 22}
+
+
+def collecter_nucleaire_annees(http: httpx.Client, today: date | None = None) -> dict:
+    """Puissance nucléaire moyenne journalière, une série de janvier à décembre par année."""
+    today = today or datetime.now(PARIS).date()
+    energie = {**lire_jours(http, TEMPS_REEL, DEBUT_ECO2MIX, today), **lire_jours(http, CONSOLIDE, DEBUT_ECO2MIX, today)}
+    jours = {**lire_nucleaire_avant_eco2mix(http), **{d: e[0] * 1e6 / heures(d) for d, e in energie.items()}}
+    if not jours or min(jours) != date(PREMIERE_ANNEE, 1, 1):
+        raise ValueError(f"historique nucléaire incomplet : commence le {min(jours, default=None)}")
+    combler({d: (v, 0.0) for d, v in jours.items()})  # refuse un historique troué
+    fin = max(jours)
+    annees = {}
+    for a in range(PREMIERE_ANNEE, fin.year + 1):
+        debut, dernier = date(a, 1, 1), min(fin, date(a, 12, 31))
+        valeurs = [jours.get(debut + timedelta(days=k)) for k in range((dernier - debut).days + 1)]
+        annees[str(a)] = [None if v is None else round(v) for v in valeurs]
+    return {
+        "type": "annees",
+        "unite": "MW",
+        "derniere_date": fin.isoformat(),
+        "annees": annees,
+        "avertissement": "Puissance moyenne de chaque jour. Les derniers mois sont provisoires.",
+        "sources": [{"nom": "RTE, éCO2mix (depuis 2012)", "url": FICHE.format(jeu=CONSOLIDE)},
+                    {"nom": "RTE, production nette nucléaire (2010 et 2011)", "url": FICHE.format(jeu=NUCLEAIRE_HORAIRE)}],
+    }
+
+
 ESSAIS, PAUSE_S = 6, 60
 
 
 def fin_des_donnees(sujet: dict) -> datetime:
     """Instant jusqu'auquel vont les données d'un graphe."""
-    if sujet["type"] == "courbes":
+    if "derniere_date" in sujet:
         d = date.fromisoformat(sujet["derniere_date"]) + timedelta(days=1)
         return datetime(d.year, d.month, d.day, tzinfo=PARIS)
     pas = timedelta(minutes=sujet["pas_minutes"])
@@ -177,8 +223,8 @@ def fin_des_donnees(sujet: dict) -> datetime:
 
 
 def a_jour(sujet: dict, maintenant: datetime) -> bool:
-    """Le cumul doit aller jusqu'à hier soir, les relevés à pas fin jusqu'à il y a moins de 3 h."""
-    if sujet["type"] == "courbes":
+    """Les données journalières doivent aller jusqu'à hier soir, les relevés à pas fin jusqu'à il y a moins de 3 h."""
+    if "derniere_date" in sujet:
         j = maintenant.astimezone(PARIS).date()
         return fin_des_donnees(sujet) >= datetime(j.year, j.month, j.day, tzinfo=PARIS)
     return maintenant - fin_des_donnees(sujet) < timedelta(hours=3)
@@ -203,7 +249,7 @@ def collecter_fiable(collecte, http: httpx.Client, precedent: dict | None = None
             meilleur = r
         if a_jour(r, datetime.now(timezone.utc)):
             return r
-    if precedent and precedent.get("type") in ("courbes", "puissance") and precedent.get("statut") != "erreur" \
+    if precedent and precedent.get("type") in ("courbes", "puissance", "annees") and precedent.get("statut") != "erreur" \
             and (meilleur is None or fin_des_donnees(precedent) > fin_des_donnees(meilleur)):
         meilleur = {k: v for k, v in precedent.items() if k not in ("id", "titre", "mis_a_jour", "statut", "erreurs")}
     if meilleur is None:

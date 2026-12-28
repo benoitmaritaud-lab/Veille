@@ -47,6 +47,8 @@ def main() -> None:
                         data = dvf.collecter(http, q)
                     elif s["type"] == "eco2mix":
                         data = energie.collecter_fiable(energie.collecter, http, publies.get(s["id"]))
+                    elif s["type"] == "nucleaire-annees":
+                        data = energie.collecter_fiable(energie.collecter_nucleaire_annees, http, publies.get(s["id"]))
                     elif s["type"] == "eco2mix-puissance":
                         data = energie.collecter_fiable(energie.collecter_puissance, http, publies.get(s["id"]))
                     else:

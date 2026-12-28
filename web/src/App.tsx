@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { Index, Quartier } from './types'
-import { CarteCourbes, CarteDvf, CartePages, CartePuissance } from './Cartes'
+import { CarteAnnees, CarteCourbes, CarteDvf, CartePages, CartePuissance } from './Cartes'
 import { fmtDate } from './format'
 
 async function charger<T>(chemin: string): Promise<T> {
@@ -53,7 +53,8 @@ export default function App() {
         {!quartier && !erreur && <p className="muted">Chargement…</p>}
         {quartier?.sujets.map(s => s.type === 'dvf' ? <CarteDvf key={s.id} s={s} />
           : s.type === 'pages' ? <CartePages key={s.id} s={s} /> 
-          : s.type === 'courbes' ? <CarteCourbes key={s.id} s={s} /> : <CartePuissance key={s.id} s={s} />)}
+          : s.type === 'courbes' ? <CarteCourbes key={s.id} s={s} /> : s.type === 'annees' ? <CarteAnnees key={s.id} s={s} />
+          : <CartePuissance key={s.id} s={s} />)}
       </main>
     </div>
   )

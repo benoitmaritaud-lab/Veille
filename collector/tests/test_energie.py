@@ -112,3 +112,27 @@ def test_cumul_a_jour_jusqu_a_hier():
     matin = datetime(2026, 12, 24, 6, tzinfo=timezone.utc)
     assert energie.a_jour({"type": "courbes", "derniere_date": "2026-12-23"}, matin)
     assert not energie.a_jour({"type": "courbes", "derniere_date": "2026-12-06"}, matin)
+
+
+def http_nucleaire(horaire, consolide, reel):
+    def rep(req):
+        if energie.NUCLEAIRE_HORAIRE in req.url.path:
+            return httpx.Response(200, json=horaire)
+        return httpx.Response(200, json={"results": consolide if energie.CONSOLIDE in req.url.path else reel})
+    return httpx.Client(transport=httpx.MockTransport(rep))
+
+
+def test_nucleaire_par_annee():
+    debut = datetime(2009, 12, 31, tzinfo=timezone.utc)
+    horaire = [{"horodate": (debut + timedelta(hours=h)).isoformat(), "production_nette": 50.0} for h in range(731 * 24)]
+    cons = serie(date(2012, 1, 1), date(2026, 10, 31))
+    reel = serie(date(2026, 11, 1), date(2026, 12, 20), nuc=45000, n=96) + [ligne(AUJ, n=30)]
+    r = energie.collecter_nucleaire_annees(http_nucleaire(horaire, cons, reel), today=AUJ)
+    a = r["annees"]
+    assert list(a) == [str(y) for y in range(2010, 2027)]
+    assert [len(a[y]) for y in ("2010", "2011", "2012", "2025", "2026")] == [365, 365, 366, 365, 354]
+    assert a["2010"][0] == a["2011"][-1] == 50000 and a["2012"][0] == 40000 and a["2026"][-1] == 45000
+    assert None not in a["2010"] + a["2026"] and r["derniere_date"] == "2026-12-20"
+
+    with pytest.raises(ValueError):  # 2010 et 2011 absents
+        energie.collecter_nucleaire_annees(http_nucleaire([], cons, reel), today=AUJ)

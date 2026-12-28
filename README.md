@@ -34,4 +34,5 @@ Pour un nouveau thème, ajouter un onglet avec ses propres sujets.
 L'onglet « Énergie » trace des courbes : `collector/veille/energie.py` lit les données éCO2mix de RTE et
 renvoie un sujet de type `courbes` (`unite`, `series`, `points`), affiché par `web/src/CourbesChart.tsx`.
 Un autre graphe peut réutiliser ce format. Le type `puissance` (`debut`, `pas_minutes`, `valeurs`) sert
-aux relevés à pas fin, affichés par `web/src/PuissanceChart.tsx`.
+aux relevés à pas fin, affichés par `web/src/PuissanceChart.tsx`. Le type `annees` superpose des années
+jour par jour (`web/src/AnneesChart.tsx`).

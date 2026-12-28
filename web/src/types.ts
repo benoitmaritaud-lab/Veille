@@ -40,7 +40,14 @@ export interface SujetPuissance extends SujetBase {
   sources?: Source[]; avertissement?: string
 }
 
-export type Sujet = SujetDvf | SujetPages | SujetCourbes | SujetPuissance
+/** Une valeur par jour depuis le 1er janvier de chaque année ; null quand un jour manque. */
+export interface SujetAnnees extends SujetBase {
+  type: 'annees'
+  unite?: string; derniere_date?: string; annees?: Record<string, (number | null)[]>
+  sources?: Source[]; avertissement?: string
+}
+
+export type Sujet = SujetDvf | SujetPages | SujetCourbes | SujetPuissance | SujetAnnees
 
 export interface Quartier { id: string; nom: string; genere_le: string; demo?: boolean; sujets: Sujet[] }
 export interface Index { genere_le: string; demo?: boolean; quartiers: { id: string; nom: string }[] }

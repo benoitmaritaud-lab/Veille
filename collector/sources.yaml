@@ -115,7 +115,8 @@ quartiers:
         filtre_liens: "plui|oap|\\.pdf"
 
 # Autres onglets de veille (sans DVF). Chaque onglet liste des sujets de type "pages",
-# ou "eco2mix" (nucléaire et exports nets) et "eco2mix-puissance" (exports nets moins gaz et fioul), données RTE.
+# ou "eco2mix" (nucléaire et exports nets) et "eco2mix-puissance" (exports nets moins
+# gaz et fioul) et "nucleaire-annees" (nucléaire jour par jour, années superposées), données RTE.
 onglets:
   - id: placements
     nom: Placements
@@ -157,3 +158,6 @@ onglets:
       - id: exports-moins-gaz-fioul
         titre: Exports nets moins gaz et fioul
         type: eco2mix-puissance
+      - id: nucleaire-annees
+        titre: Production nucléaire jour par jour, par année
+        type: nucleaire-annees

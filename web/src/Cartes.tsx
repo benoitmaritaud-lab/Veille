@@ -1,6 +1,7 @@
 import { useState } from 'react'
-import type { SujetCourbes, SujetDvf, SujetPages, SujetPuissance, Sujet, TypeLogement } from './types'
+import type { SujetAnnees, SujetCourbes, SujetDvf, SujetPages, SujetPuissance, Sujet, TypeLogement } from './types'
 import { fmtDate, fmtDateDoc, fmtEuros, fmtInstant, fmtM2, fmtNombre } from './format'
+import { AnneesChart } from './AnneesChart'
 import { CourbesChart } from './CourbesChart'
 import { PuissanceChart } from './PuissanceChart'
 import { Tuile } from './Tuile'
@@ -80,6 +81,18 @@ export function CartePuissance({ s }: { s: SujetPuissance }) {
     <section className="card">
       <Entete s={s} extra={<>Au {fmtInstant(releves[releves.length - 1].t)}</>} />
       <PuissanceChart titre={s.titre} releves={releves} unite={unite} />
+      <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
+    </section>
+  )
+}
+
+export function CarteAnnees({ s }: { s: SujetAnnees }) {
+  const annees = s.annees ?? {}, unite = s.unite ?? '', noms = Object.keys(annees).sort()
+  if (s.statut === 'erreur' || noms.length === 0) return <section className="card"><Entete s={s} /><p className="muted">{s.erreur ?? 'Pas encore de données.'}</p></section>
+  return (
+    <section className="card">
+      <Entete s={s} extra={<>Au {fmtDate(s.derniere_date)}</>} />
+      <AnneesChart titre={s.titre} annees={annees} unite={unite} />
       <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
     </section>
   )
