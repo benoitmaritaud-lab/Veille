@@ -198,7 +198,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Ark%C3%A9a+Primonial%22+OR+%22plainte+Ark%C3%A9a%22+OR+%22collectif-cap.fr%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "44347738814a3ea6",
+    "empreinte": "3396e6ded084308e",
     "modifiee_le": null,
     "v": 2
    },
@@ -271,7 +271,7 @@
   },
   "pages": {
    "https://news.google.com/rss/search?q=%22Primopierre%22&hl=fr&gl=FR&ceid=FR:fr": {
-    "empreinte": "ed6e2fd1f39637eb",
+    "empreinte": "9b707886c1efa900",
     "modifiee_le": null,
     "v": 2
    },
@@ -281,8 +281,8 @@
     "v": 2
    },
    "https://www.praemiareim.fr/scpi-primopierre": {
-    "empreinte": "712ec9a7677a508f",
-    "modifiee_le": "2026-12-28",
+    "empreinte": "7cf53cb5151f98e6",
+    "modifiee_le": "2026-12-29",
     "v": 2
    }
   }
@@ -293,8 +293,8 @@
   },
   "pages": {
    "https://metropole.toulouse.fr/actualites": {
-    "empreinte": "6dc969ec62c4e5f1",
-    "modifiee_le": "2026-12-28",
+    "empreinte": "ee658873ed8a710b",
+    "modifiee_le": "2026-12-29",
     "v": 2
    }
   }

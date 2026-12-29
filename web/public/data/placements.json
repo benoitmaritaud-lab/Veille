@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-28T06:15:28+00:00",
+ "genere_le": "2026-12-29T06:37:39+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-28T06:15:28+00:00",
+   "mis_a_jour": "2026-12-29T06:37:39+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-28"
+     "modifiee_le": "2026-12-29"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -181,15 +181,6 @@
      "source": "Google Actualités — Primopierre",
      "vu_le": null,
      "nouveau": false
-    },
-    {
-     "titre": "En juin, Primopierre s’est allégé d’immeubles vacants - cfnews immo",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0dPa0QtS2lpNjRJWVlCNFJGYXQyVlNUZko0NHZocmtRajl2dWJqSWl5V2hMa2xrU21uQ3U0YkQ4R241WmFqZmtwNXEwM1ZWQWxBN1BXWEtwcDFIVXMtM1piR3JqSTVSVDdVWXhXbmZlTU5tYjVsaVdRLThwVWFfdzVBek5Sb1JrQWlEY29CT1NLM1FIeXlFZXJTSjB3bnF0WmdRNTRMTjdBd3FOSVJ0Qw?oc=5",
-     "pdf": false,
-     "publie_le": "2024-08-06",
-     "source": "Google Actualités — Primopierre",
-     "vu_le": "2026-12-21",
-     "nouveau": true
     },
     {
      "titre": "Alerte SCPI ⚠️ : baisse de prix des parts de la SCPI PRIMOVIE et une nouvelle fois de la SCPI PRIMOPIERRE - FranceTransactions.com",
@@ -364,7 +355,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-28T06:15:28+00:00",
+   "mis_a_jour": "2026-12-29T06:37:39+00:00",
    "type": "pages",
    "pages": [
     {
@@ -406,19 +397,19 @@
      "nouveau": false
     },
     {
+     "titre": "Placements immobiliers : plainte collective contre Arkéa - Juriguide",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85VmJhallxbzBlTl9BWEVyQmdBbXhIbXp1SFNZVG56dTRYcG9VLXpQSmdxTVFENjIwOGxFRWlJWXdLYmNmTkZJTE1SM29oWVl3Qmp1V3FNaXU0QjlRQzlIM2Q5WEstd2dhdmgtaWNEd25lUmZIUVBqeTJ5eVlFOTg?oc=5",
+     "pdf": false,
+     "publie_le": "2026-12-04",
+     "source": "Google Actualités — Collectif Arkéa Primonial",
+     "vu_le": "2026-12-28",
+     "nouveau": true
+    },
+    {
      "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
      "pdf": false,
      "publie_le": "2026-12-04",
-     "source": "Google Actualités — Collectif Arkéa Primonial",
-     "vu_le": "2026-12-20",
-     "nouveau": true
-    },
-    {
-     "titre": "Des clients d'Arkéa portent plainte après avoir perdu de l'argent dans des placements immobiliers - TradingView",
-     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5xOWt4WUo3ZjVick42c3d6TVZ4X2ZMeGl2SHp4ZksweUdiYzdNOF9RT01zRFMtNXF4ekRpV2hlOFQxbG5BOVNWVklTV3k5SjkybDBOaVNzYnlueVFfLWtXRzJhaw?oc=5",
-     "pdf": false,
-     "publie_le": "2026-12-03",
      "source": "Google Actualités — Collectif Arkéa Primonial",
      "vu_le": "2026-12-20",
      "nouveau": true
