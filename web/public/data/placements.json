@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-29T06:37:39+00:00",
+ "genere_le": "2026-12-30T06:01:50+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-29"
+     "modifiee_le": "2026-12-30"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -93,7 +93,7 @@
      "nouveau": false
     },
     {
-     "titre": "SCPI Primopierre : en baisse de plus de 60% sur le marché secondaire par rapport au dernier prix de souscription - Les Echos",
+     "titre": "SCPI Primopierre : en baisse de plus de 60% sur le marché secondaire par rapport au dernier prix de souscription - Investir Les Echos",
      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRzB4ZEpsRUNfREFDMFAwTkl0dE1xYWlDZUR3a3ZtTl9Cdy10ZzhDMFFfSW00ODNYVXdNYVozSTJMT19fQV9zdExKS3BHc2RjMGkxazJDTFI5aElPTXNqcVBDaVlLYTFwZWJtNEdRNHl5UktuLUZ2NTZhbXhXSHRWYVE0MDF6d005NFVqZGFiM21QWkI0WC1KSk5iZWhaenQ3MlR4NzN2V1VPcWNPVkZSbW9iTVFfbmpuZVFWdlZQbUZZMTlpelRNUTRTaU5fT29KeVdBUXNDZEk2RThtSlNWU0FDeThSeldXVEFrN19Jb2F1VHJmNTRubHVoX3lCQQ?oc=5",
      "pdf": false,
      "publie_le": "2026-03-27",
@@ -178,15 +178,6 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTllXRUdZSTBkMXFSVWo5allTUUZtSnNNYlpKQnZ5Q2ltREp4RGVCYTFzbTc5UHJyMVpVVWZxR1NXODVFSl9hcUZWal9Hdzk2MXFLZ2NDV3UzZU9xNGxxTzFuMWdER2lUX3Npd08wOWI2YzN1MzFiSjZiaTRKVzN4QnllTWE3WFg5Z1JaMUdJWGM5eS0wczhUUzRUTEJENmpIdHNSWjBxZEx2cUtVUlFOSTBvZ0J4ckEwVVZmaXRidFJLSkUzN0F0TdIBzgFBVV95cUxNQjFGN0dlSld4andPZGdQYmFKRC1BVkZCY2J1R3dTclM5Y1ZoTXRsLUwtdG9fa2hxWndqSEk0T1Z2RnFRRENZcF9DN0VZNWlzZUJ4Sk5yOEFlTW1HSkpta2RjZUxSWE5weFlUWHpsMkFWZVRHcXlSeWxpV3k4aV96anlqejdsdWVmYXJtYmpBMGJzNlVab1I3UTUzMVFBQkpyb0hXUVFlWG9uNWV2LWF2UVZ1Q1o2YWlJSXIxRmljSkI0WkpOaWZrMzBPSkJEZw?oc=5",
      "pdf": false,
      "publie_le": "2024-10-04",
-     "source": "Google Actualités — Primopierre",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Alerte SCPI ⚠️ : baisse de prix des parts de la SCPI PRIMOVIE et une nouvelle fois de la SCPI PRIMOPIERRE - FranceTransactions.com",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHozZ1cxQWQzcXJhNGI1NXh5UGVVeW9ONXE4QUFzdmVSWlQ5Q1lEMFBEbGVpNnM5Mmp2MUJMTHg3QUJiYm03elNYTXNndmpaeWRwTFRTUGNxSmg2ZlBpeVRQNTFaWE5WdTBtVjVoVG5ycUVnY1ROb01MYWRFOGpzaGhaX2gyci1fYkVFcFpHeEw4WHFCVnFvQkZFV09hamh2N1hNcUdiaDM?oc=5",
-     "pdf": false,
-     "publie_le": "2024-02-16",
      "source": "Google Actualités — Primopierre",
      "vu_le": null,
      "nouveau": false
@@ -355,7 +346,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
@@ -406,7 +397,7 @@
      "nouveau": true
     },
     {
-     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
+     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - Franceinfo",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
      "pdf": false,
      "publie_le": "2026-12-04",

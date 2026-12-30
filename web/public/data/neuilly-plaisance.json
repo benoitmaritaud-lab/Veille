@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-29T06:37:39+00:00",
+ "genere_le": "2026-12-30T06:01:50+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -1542,7 +1542,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1567,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,7 +1599,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2394,7 +2394,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-29T06:37:39+00:00",
+   "mis_a_jour": "2026-12-30T06:01:50+00:00",
    "type": "pages",
    "pages": [
     {
@@ -2405,17 +2405,30 @@
      "acces_refuse": true
     },
     {
+     "nom": "Mairie — urbanisme",
+     "url": "https://www.mairie-neuillyplaisance.com/services/urbanisme/",
+     "titre": "PLU de Neuilly Urbanisme & Démarches | Ville de Neuilly-Plaisance",
+     "modifiee_le": null
+    },
+    {
      "nom": "Mairie — page PLUi",
      "url": "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui",
      "titre": "Urbanisme - Plan Local d’Urbanisme Intercommunal (PLUi) | Ville de Neuilly-Plaisance",
      "modifiee_le": null
     }
    ],
-   "items": [],
-   "erreurs": [
-    "Mairie — urbanisme : RemoteProtocolError"
+   "items": [
+    {
+     "titre": "Neuilly-Plaisance Plan Local d’Urbanisme Intercommunal (PLUi)",
+     "url": "https://www.mairie-neuillyplaisance.com/urbanisme/plan-local-d-urbanisme-intercommunal-plui",
+     "pdf": false,
+     "source": "Mairie — urbanisme",
+     "vu_le": "2026-12-20",
+     "nouveau": true
+    }
    ],
-   "statut": "partiel"
+   "erreurs": [],
+   "statut": "ok"
   }
  ]
 }
