@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-30T06:01:50+00:00",
+ "genere_le": "2026-12-31T06:02:13+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-30T06:01:50+00:00",
+   "mis_a_jour": "2026-12-31T06:02:13+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-30"
+     "modifiee_le": "2026-12-31"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -102,6 +102,15 @@
      "nouveau": false
     },
     {
+     "titre": "Un échange d’actifs et des cessions avec des moins-values pour Primopierre au T4 - cfnews immo",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRlJoVWtuUkNla1BNUWlPemJNeXg5STJtaDUzVE9GVnZKN2tIbEtqN2ZLM1pXTmROZzNMM2ZmbVV0UFkwVzIycE13TzZMSEltUlVwdV9PeTZKMGpYOS1ZZ1RjQ3RPYk9XWFRUUDE2VnVFeWk0ZkU3X0pCU0lJamNNUkFpZFZFSlJCN0kxWmdQM3VLNlZUV2E3clVvTVY1WUVsTXRPMHNmRmJHa1RpNVdMWmdtN2hONDNnSVhYb2pSRDRHdFRMcFQ5c0lHdHRxNWg2SWdfUVF3?oc=5",
+     "pdf": false,
+     "publie_le": "2026-03-04",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
      "titre": "SCPI PRIMOPIERRE : analyse complète et avis investisseur 2026 - Idéal Investisseur",
      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5DdGJDcnB3QXo0ZnRwOHM3M2NCdzBXS0hNMWduc0duRWpYN0hlRUx4dkNuejRRYmc1MC02dDVINHJBR0QzTTFQV2VRTWR1YU9XeGdaTjJTTFBIQ1ZUcktIeG1NMkx5LUhjVmpsQzJfMU10Yjg?oc=5",
      "pdf": false,
@@ -156,15 +165,6 @@
      "nouveau": false
     },
     {
-     "titre": "Alerte SCPI ⚠️ : la SCPI PRIMOPIERRE s'effondre, nouvelle chute de 25% du prix du part, soit près de -40% en 12 mois - FranceTransactions.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONTdRZHY0Y2VFbkI5aEVQYjRKSWJaWnpENVdWSDUyYkVLS2U2U0thYzdXRVNiNGpPVjhwR2ZEUjdReWNoc3FTLVZwSmlvYXIwUmtucEVrblpmcXhNRVBKdGZMMXpoeXdOQlNmTDBFOHptVExtSFl0U1g3SUVjNmxwSEZVSW1iaFZ2OXZFaWNHenpsSHVqZkRja2E5ZUwtNDR4aGs4c3ZFN1VwOE5YUHF0V2EwY1dFZw?oc=5",
-     "pdf": false,
-     "publie_le": "2024-10-08",
-     "source": "Google Actualités — Primopierre",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "En grandes difficultés, la SCPI de bureaux Primopierre a perdu près de 40% de sa valeur - Boursier.com",
      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPa2dQbV8zQnEwT0xKNGo1YjZsR3M4NEJmWVhuSXlHR1RKRVVxLUZTaHozY0YzSzZld094M2VZbUZjYUh3OFl6T2xfdkF6WHRmbkhSaU1WTk82b2tTWC1KZXRWMWhSOU1ULTltX3l0d2dGU3M5cjFFNTVPRzlXcFRUT0Q3bmwzcHQzdmotX0VLTC1CUldMVERFb3FicXAwUVJYVVRvd0lMQkY1MzkxZUw0Y3lKLVR3eDRYaktGUFdJRk1ZcS1iZ3RmLWZXeTN5UHExYnhnN0FlVERiQXl4alR0ZXB3?oc=5",
      "pdf": false,
@@ -178,6 +178,24 @@
      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTllXRUdZSTBkMXFSVWo5allTUUZtSnNNYlpKQnZ5Q2ltREp4RGVCYTFzbTc5UHJyMVpVVWZxR1NXODVFSl9hcUZWal9Hdzk2MXFLZ2NDV3UzZU9xNGxxTzFuMWdER2lUX3Npd08wOWI2YzN1MzFiSjZiaTRKVzN4QnllTWE3WFg5Z1JaMUdJWGM5eS0wczhUUzRUTEJENmpIdHNSWjBxZEx2cUtVUlFOSTBvZ0J4ckEwVVZmaXRidFJLSkUzN0F0TdIBzgFBVV95cUxNQjFGN0dlSld4andPZGdQYmFKRC1BVkZCY2J1R3dTclM5Y1ZoTXRsLUwtdG9fa2hxWndqSEk0T1Z2RnFRRENZcF9DN0VZNWlzZUJ4Sk5yOEFlTW1HSkpta2RjZUxSWE5weFlUWHpsMkFWZVRHcXlSeWxpV3k4aV96anlqejdsdWVmYXJtYmpBMGJzNlVab1I3UTUzMVFBQkpyb0hXUVFlWG9uNWV2LWF2UVZ1Q1o2YWlJSXIxRmljSkI0WkpOaWZrMzBPSkJEZw?oc=5",
      "pdf": false,
      "publie_le": "2024-10-04",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": null,
+     "nouveau": false
+    },
+    {
+     "titre": "En juin, Primopierre s’est allégé d’immeubles vacants - cfnews immo",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQS0dPa0QtS2lpNjRJWVlCNFJGYXQyVlNUZko0NHZocmtRajl2dWJqSWl5V2hMa2xrU21uQ3U0YkQ4R241WmFqZmtwNXEwM1ZWQWxBN1BXWEtwcDFIVXMtM1piR3JqSTVSVDdVWXhXbmZlTU5tYjVsaVdRLThwVWFfdzVBek5Sb1JrQWlEY29CT1NLM1FIeXlFZXJTSjB3bnF0WmdRNTRMTjdBd3FOSVJ0Qw?oc=5",
+     "pdf": false,
+     "publie_le": "2024-08-06",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2026-12-21",
+     "nouveau": true
+    },
+    {
+     "titre": "Alerte SCPI ⚠️ : baisse de prix des parts de la SCPI PRIMOVIE et une nouvelle fois de la SCPI PRIMOPIERRE - FranceTransactions.com",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORHozZ1cxQWQzcXJhNGI1NXh5UGVVeW9ONXE4QUFzdmVSWlQ5Q1lEMFBEbGVpNnM5Mmp2MUJMTHg3QUJiYm03elNYTXNndmpaeWRwTFRTUGNxSmg2ZlBpeVRQNTFaWE5WdTBtVjVoVG5ycUVnY1ROb01MYWRFOGpzaGhaX2gyci1fYkVFcFpHeEw4WHFCVnFvQkZFV09hamh2N1hNcUdiaDM?oc=5",
+     "pdf": false,
+     "publie_le": "2024-02-16",
      "source": "Google Actualités — Primopierre",
      "vu_le": null,
      "nouveau": false
@@ -346,7 +364,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-30T06:01:50+00:00",
+   "mis_a_jour": "2026-12-31T06:02:13+00:00",
    "type": "pages",
    "pages": [
     {
