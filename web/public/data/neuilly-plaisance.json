@@ -1,12 +1,12 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2026-12-31T06:02:13+00:00",
+ "genere_le": "2027-01-01T06:07:11+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "dvf",
    "centre": [
     48.853,
@@ -16,19 +16,9 @@
    "derniere_vente": "2025-12-29",
    "quartier": {
     "Appartement": {
-     "nombre": 107,
-     "mediane_m2": 4809,
+     "nombre": 75,
+     "mediane_m2": 4800,
      "par_semestre": [
-      {
-       "periode": "2021-S1",
-       "mediane_m2": 4500,
-       "nombre": 15
-      },
-      {
-       "periode": "2021-S2",
-       "mediane_m2": 5805,
-       "nombre": 17
-      },
       {
        "periode": "2022-S1",
        "mediane_m2": 4920,
@@ -74,19 +64,9 @@
    },
    "commune": {
     "Appartement": {
-     "nombre": 726,
-     "mediane_m2": 4068,
+     "nombre": 565,
+     "mediane_m2": 4052,
      "par_semestre": [
-      {
-       "periode": "2021-S1",
-       "mediane_m2": 4058,
-       "nombre": 84
-      },
-      {
-       "periode": "2021-S2",
-       "mediane_m2": 4194,
-       "nombre": 77
-      },
       {
        "periode": "2022-S1",
        "mediane_m2": 4655,
@@ -1105,422 +1085,6 @@
      "lat": 48.853309,
      "lon": 2.513148,
      "distance_m": 70
-    },
-    {
-     "id": "2021-1606719",
-     "date": "2021-12-22",
-     "type": "Appartement",
-     "surface": 27.0,
-     "pieces": 1,
-     "prix": 172000.0,
-     "prix_m2": 6370,
-     "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1607733",
-     "date": "2021-12-20",
-     "type": "Appartement",
-     "surface": 27.0,
-     "pieces": 1,
-     "prix": 163000.0,
-     "prix_m2": 6037,
-     "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1607949",
-     "date": "2021-12-20",
-     "type": "Appartement",
-     "surface": 49.0,
-     "pieces": 2,
-     "prix": 285020.0,
-     "prix_m2": 5817,
-     "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1606576",
-     "date": "2021-12-06",
-     "type": "Appartement",
-     "surface": 47.0,
-     "pieces": 2,
-     "prix": 178000.0,
-     "prix_m2": 3787,
-     "adresse": "50 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855163,
-     "lon": 2.507011,
-     "distance_m": 544
-    },
-    {
-     "id": "2021-1604773",
-     "date": "2021-11-12",
-     "type": "Appartement",
-     "surface": 40.0,
-     "pieces": 2,
-     "prix": 70000.0,
-     "prix_m2": 1750,
-     "adresse": "49 RUE RASPAIL",
-     "lat": 48.857065,
-     "lon": 2.511465,
-     "distance_m": 506
-    },
-    {
-     "id": "2021-1603933",
-     "date": "2021-11-09",
-     "type": "Appartement",
-     "surface": 41.0,
-     "pieces": 2,
-     "prix": 238000.0,
-     "prix_m2": 5805,
-     "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
-     "distance_m": 552
-    },
-    {
-     "id": "2021-1602729",
-     "date": "2021-10-19",
-     "type": "Appartement",
-     "surface": 60.0,
-     "pieces": 3,
-     "prix": 294140.0,
-     "prix_m2": 4902,
-     "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1602483",
-     "date": "2021-10-14",
-     "type": "Appartement",
-     "surface": 34.0,
-     "pieces": 2,
-     "prix": 155000.0,
-     "prix_m2": 4559,
-     "adresse": "33 RUE RASPAIL",
-     "lat": 48.856092,
-     "lon": 2.512184,
-     "distance_m": 387
-    },
-    {
-     "id": "2021-1601396",
-     "date": "2021-09-22",
-     "type": "Appartement",
-     "surface": 13.0,
-     "pieces": 1,
-     "prix": 78000.0,
-     "prix_m2": 6000,
-     "adresse": "1 RUE REMONDET LACROIX",
-     "lat": 48.853452,
-     "lon": 2.515518,
-     "distance_m": 173
-    },
-    {
-     "id": "2021-1599847",
-     "date": "2021-09-21",
-     "type": "Appartement",
-     "surface": 16.0,
-     "pieces": 1,
-     "prix": 128000.0,
-     "prix_m2": 8000,
-     "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
-    },
-    {
-     "id": "2021-1601201",
-     "date": "2021-09-17",
-     "type": "Appartement",
-     "surface": 66.0,
-     "pieces": 3,
-     "prix": 272000.0,
-     "prix_m2": 4121,
-     "adresse": "6 RUE ALAIN PEYREFITTE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
-    },
-    {
-     "id": "2021-1599210",
-     "date": "2021-09-15",
-     "type": "Appartement",
-     "surface": 26.0,
-     "pieces": 1,
-     "prix": 195000.0,
-     "prix_m2": 7500,
-     "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1599206",
-     "date": "2021-09-09",
-     "type": "Appartement",
-     "surface": 26.0,
-     "pieces": 1,
-     "prix": 145000.0,
-     "prix_m2": 5577,
-     "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
-    },
-    {
-     "id": "2021-1599430",
-     "date": "2021-09-06",
-     "type": "Appartement",
-     "surface": 49.0,
-     "pieces": 3,
-     "prix": 231000.0,
-     "prix_m2": 4714,
-     "adresse": "1 AV VICTOR HUGO",
-     "lat": 48.85304,
-     "lon": 2.511747,
-     "distance_m": 130
-    },
-    {
-     "id": "2021-1597100",
-     "date": "2021-07-21",
-     "type": "Appartement",
-     "surface": 15.0,
-     "pieces": 1,
-     "prix": 114500.0,
-     "prix_m2": 7633,
-     "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
-    },
-    {
-     "id": "2021-1597550",
-     "date": "2021-07-20",
-     "type": "Appartement",
-     "surface": 61.0,
-     "pieces": 3,
-     "prix": 370600.0,
-     "prix_m2": 6075,
-     "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1596297",
-     "date": "2021-07-15",
-     "type": "Appartement",
-     "surface": 32.0,
-     "pieces": 1,
-     "prix": 130000.0,
-     "prix_m2": 4062,
-     "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1595094",
-     "date": "2021-06-28",
-     "type": "Appartement",
-     "surface": 30.0,
-     "pieces": 2,
-     "prix": 100000.0,
-     "prix_m2": 3333,
-     "adresse": "30 RUE MARGUERITE",
-     "lat": 48.855871,
-     "lon": 2.515953,
-     "distance_m": 397
-    },
-    {
-     "id": "2021-1593658",
-     "date": "2021-06-25",
-     "type": "Appartement",
-     "surface": 95.0,
-     "pieces": 4,
-     "prix": 360000.0,
-     "prix_m2": 3789,
-     "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
-    },
-    {
-     "id": "2021-1594254",
-     "date": "2021-06-24",
-     "type": "Appartement",
-     "surface": 75.0,
-     "pieces": 4,
-     "prix": 300784.0,
-     "prix_m2": 4010,
-     "adresse": "1 AV VICTOR HUGO",
-     "lat": 48.85304,
-     "lon": 2.511747,
-     "distance_m": 130
-    },
-    {
-     "id": "2021-1593155",
-     "date": "2021-06-04",
-     "type": "Appartement",
-     "surface": 35.0,
-     "pieces": 2,
-     "prix": 192000.0,
-     "prix_m2": 5486,
-     "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
-     "distance_m": 552
-    },
-    {
-     "id": "2021-1593177",
-     "date": "2021-06-02",
-     "type": "Appartement",
-     "surface": 19.0,
-     "pieces": 1,
-     "prix": 85000.0,
-     "prix_m2": 4474,
-     "adresse": "14 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.853114,
-     "lon": 2.510127,
-     "distance_m": 247
-    },
-    {
-     "id": "2021-1614242",
-     "date": "2021-05-31",
-     "type": "Appartement",
-     "surface": 24.0,
-     "pieces": 2,
-     "prix": 139000.0,
-     "prix_m2": 5792,
-     "adresse": "1 RUE REMONDET LACROIX",
-     "lat": 48.853452,
-     "lon": 2.515518,
-     "distance_m": 173
-    },
-    {
-     "id": "2021-1614175",
-     "date": "2021-05-17",
-     "type": "Appartement",
-     "surface": 30.0,
-     "pieces": 1,
-     "prix": 150000.0,
-     "prix_m2": 5000,
-     "adresse": "2 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1614236",
-     "date": "2021-05-07",
-     "type": "Appartement",
-     "surface": 27.0,
-     "pieces": 1,
-     "prix": 138000.0,
-     "prix_m2": 5111,
-     "adresse": "29 RUE RASPAIL",
-     "lat": 48.855442,
-     "lon": 2.512599,
-     "distance_m": 310
-    },
-    {
-     "id": "2021-1613530",
-     "date": "2021-03-09",
-     "type": "Appartement",
-     "surface": 90.0,
-     "pieces": 4,
-     "prix": 475000.0,
-     "prix_m2": 5278,
-     "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
-    },
-    {
-     "id": "2021-1613404",
-     "date": "2021-03-03",
-     "type": "Appartement",
-     "surface": 49.0,
-     "pieces": 4,
-     "prix": 214000.0,
-     "prix_m2": 4367,
-     "adresse": "1 AV VICTOR HUGO",
-     "lat": 48.85304,
-     "lon": 2.511747,
-     "distance_m": 130
-    },
-    {
-     "id": "2021-1613377",
-     "date": "2021-02-26",
-     "type": "Appartement",
-     "surface": 26.0,
-     "pieces": 1,
-     "prix": 129000.0,
-     "prix_m2": 4962,
-     "adresse": "29 RUE RASPAIL",
-     "lat": 48.855442,
-     "lon": 2.512599,
-     "distance_m": 310
-    },
-    {
-     "id": "2021-1613151",
-     "date": "2021-02-12",
-     "type": "Appartement",
-     "surface": 24.0,
-     "pieces": 1,
-     "prix": 89900.0,
-     "prix_m2": 3746,
-     "adresse": "44 BD GALLIENI",
-     "lat": 48.853547,
-     "lon": 2.517978,
-     "distance_m": 344
-    },
-    {
-     "id": "2021-1613034",
-     "date": "2021-01-29",
-     "type": "Appartement",
-     "surface": 50.0,
-     "pieces": 2,
-     "prix": 225000.0,
-     "prix_m2": 4500,
-     "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
-    },
-    {
-     "id": "2021-1612889",
-     "date": "2021-01-26",
-     "type": "Appartement",
-     "surface": 14.0,
-     "pieces": 1,
-     "prix": 86000.0,
-     "prix_m2": 6143,
-     "adresse": "1 RUE REMONDET LACROIX",
-     "lat": 48.853452,
-     "lon": 2.515518,
-     "distance_m": 173
-    },
-    {
-     "id": "2021-1612763",
-     "date": "2021-01-08",
-     "type": "Appartement",
-     "surface": 89.0,
-     "pieces": 3,
-     "prix": 362200.0,
-     "prix_m2": 4070,
-     "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
     }
    ],
    "sources": [
@@ -1530,7 +1094,6 @@
     }
    ],
    "fichiers": [
-    "https://files.data.gouv.fr/geo-dvf/latest/csv/2021/communes/93/93049.csv",
     "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/93/93049.csv",
     "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/93/93049.csv",
     "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/93/93049.csv",
@@ -1542,7 +1105,7 @@
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1567,7 +1130,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1599,9 +1162,15 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
+    {
+     "nom": "Mairie — conseils municipaux (dossier de l'année)",
+     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2027",
+     "titre": "Ville Neuilly-Plaisance | Ville de Neuilly-Plaisance",
+     "modifiee_le": null
+    },
     {
      "nom": "Mairie — conseils municipaux (dossier de l'année)",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026",
@@ -1609,14 +1178,8 @@
      "modifiee_le": null
     },
     {
-     "nom": "Mairie — conseils municipaux (dossier de l'année)",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025",
-     "titre": "Conseils Municipaux 2025 | Ville de Neuilly-Plaisance",
-     "modifiee_le": null
-    },
-    {
      "nom": "Grand Paris Grand Est — conseils de territoire (année)",
-     "url": "https://www.grandparisgrandest.fr/fr/publications/conseils-de-territoire-2026",
+     "url": "https://www.grandparisgrandest.fr/fr/publications/conseils-de-territoire-2027",
      "titre": "Grand Paris Grand Est — conseils de territoire (année)",
      "modifiee_le": null,
      "acces_refuse": true
@@ -1901,296 +1464,8 @@
      "nouveau": false
     },
     {
-     "titre": "Procès verbal CM du 10/12/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2481-proces-verbal-cm-du-10-12-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-12-10",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 10 décembre 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2388-ordre-du-jour-conseil-municipal-du-mercredi-10-decembre-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-12-10",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 10.12.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-10-12-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-12-10",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 12 10 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2392-2025-12-10-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-12-10",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 15/10/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2391-proces-verbal-cm-du-15-10-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-10-15",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 15 octobre 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2332-ordre-du-jour-conseil-municipal-du-mercredi-15-octobre-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-10-15",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 15.10.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-15-10-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-10-15",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 10 15 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2334-2025-10-15-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-10-15",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 02/07/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2341-proces-verbal-cm-du-02-07-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-07-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 juillet 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2206-ordre-du-jour-conseil-municipal-du-mercredi-02-juillet-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-07-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 02.07.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-du-conseil-municipal-du-02-07-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-07-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 07 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2213-2025-07-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-07-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 21/05/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2214-proces-verbal-cm-du-21-05-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-05-21",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 21 mai 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/2086-ordre-du-jour-conseil-municipal-du-mercredi-21-mai-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-05-21",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 21.05.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-21-05-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-05-21",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 05 21 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/2119-2025-05-21-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-05-21",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 02/04/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2120-proces-verbal-cm-du-02-04-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-04-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 02 avril 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1957-ordre-du-jour-conseil-municipal-du-mercredi-02-avril-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-04-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 02.04.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-02-04-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-04-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 04 02 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1980-2025-04-02-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-04-02",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès Verbal CM du 19/03/2025 modifié après CM du 02/04/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/2008-proces-verbal-cm-du-19-03-2025-modifie-apres-cm-du-02-04-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-03-19",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 19 mars 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1932-ordre-du-jour-conseil-municipal-du-mercredi-19-mars-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-03-19",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 19.03.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-19-03-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-03-19",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 03 19 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1946-2025-03-19-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-03-19",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès verbal CM du 05/02/2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2/1945-proces-verbal-cm-du-05-02-2025/file",
-     "pdf": false,
-     "groupe": "Procès-Verbaux",
-     "date_doc": "2025-02-05",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Ordre du Jour - Conseil municipal du mercredi 05 février 2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2/1877-ordre-du-jour-conseil-municipal-du-mercredi-05-fevrier-2025/file",
-     "pdf": false,
-     "groupe": "Ordres du jour",
-     "date_doc": "2025-02-05",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations du Conseil Municipal du 05.02.2025",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2/deliberations-du-conseil-municipal-du-05-02-2025",
-     "pdf": false,
-     "groupe": "Délibérations et annexes",
-     "date_doc": "2025-02-05",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "2025 02 05 Liste des deliberations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3/1878-2025-02-05-liste-des-deliberations/file",
-     "pdf": false,
-     "groupe": "Listes des délibérations",
-     "date_doc": "2025-02-05",
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Procès-Verbaux",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/proces-verbaux-3",
-     "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Procès-Verbaux",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/proces-verbaux-2",
      "pdf": false,
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
@@ -2205,24 +1480,8 @@
      "nouveau": false
     },
     {
-     "titre": "Ordres du jour",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/ordres-du-jour-2",
-     "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "Listes des délibérations",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/listes-des-deliberations-4",
-     "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Listes des délibérations",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/listes-des-deliberations-3",
      "pdf": false,
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
@@ -2239,14 +1498,6 @@
     {
      "titre": "Délibérations et annexes",
      "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2026/deliberations-et-annexes-3",
-     "pdf": false,
-     "source": "Mairie — conseils municipaux (dossier de l'année)",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
-     "titre": "Délibérations et annexes",
-     "url": "https://www.mairie-neuillyplaisance.com/les-actes-administratifs/commune/annexes-et-comptes-rendus-des-conseils-municipaux/conseils-municipaux-2025/deliberations-et-annexes-2",
      "pdf": false,
      "source": "Mairie — conseils municipaux (dossier de l'année)",
      "vu_le": null,
@@ -2394,7 +1645,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
     {

@@ -1,19 +1,19 @@
 {
  "id": "placements",
  "nom": "Placements",
- "genere_le": "2026-12-31T06:02:13+00:00",
+ "genere_le": "2027-01-01T06:07:11+00:00",
  "sujets": [
   {
    "id": "scpi-primopierre",
    "titre": "SCPI Primopierre (Praemia REIM)",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
     {
      "nom": "Praemia REIM — page Primopierre (bulletins, rapports annuels)",
      "url": "https://www.praemiareim.fr/scpi-primopierre",
      "titre": "SCPI Primopierre | Praemia REIM France",
-     "modifiee_le": "2026-12-31"
+     "modifiee_le": "2027-01-01"
     },
     {
      "nom": "Praemia REIM — actualités",
@@ -120,15 +120,6 @@
      "nouveau": false
     },
     {
-     "titre": "SCPI Primopierre : les premiers échanges sont attendus fin mars sur le marché secondaire - Les Echos",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPM1JPTkZzZzVORWNKbzFpdVpPV3B1V24yOTd3MlpVT0dEdTM4RXRCV0QwV1RrOVhVZlYtVlUxTGJERzdtWmg5UXlaZ3h4TVozQTBwamxyVVV0ODdlZTBBM19NdlpJT3BENUVYd0hXRllJTFlmbjl3eDJpOVh4SElBc0NtOXhJa0FmdFZmeVFpcnNBRG5zS0RST3YtT0VUUkJsRVhiREw3c213MkFGdnBaU3AzcXJtYmprS2JEcEdXTGRyeUtxdVpTbmplTUVLeVRDWGRZUlBXZDlsbmUxWmpR?oc=5",
-     "pdf": false,
-     "publie_le": "2026-02-10",
-     "source": "Google Actualités — Primopierre",
-     "vu_le": null,
-     "nouveau": false
-    },
-    {
      "titre": "La SCPI Primopierre opte à son tour pour la suspension de la variabilité de son capital - Pierrepapier.fr",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOMF8wcmg5RzNjellKdjRMd1lHMjlwMmJ4d1pMc19wM3RObWotZXdwTF9aam9WOUVYc3RHSUxtR2xNOTIxeUJfRnZoU1RXWVVSMzdBb3hsNFVZbWhoWlpqV1h4RjVTOVk0aTRoTGF1WWU0VlR4UGp4LVdKbkRHQWZnTDdOWWxoRkFzLXZuX1ZxYmdTY3BjU2lxWTNiSkh5WDNsQlRia1JsVjBMX3dGRk1aTlJqVlY5Rl8z?oc=5",
      "pdf": false,
@@ -163,6 +154,15 @@
      "source": "Google Actualités — Primopierre",
      "vu_le": null,
      "nouveau": false
+    },
+    {
+     "titre": "SCPI Primopierre : près de -40% sur un an glissant… - Pierrepapier.fr",
+     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWNDODNaM1JNNDNLSVoxSnlUamw5T2U3LVBaTENENHUwMUlSa2RaYlVjRzNLZW52RzNmV1ZoaGxieHk5ZGgwYWdPMTkxZFprRFlfOEktOHZiLU1PSmV3b3lWWmQwUVltak5tYVU2ZVNwazJoaENEY1dzVWlNSk5nX2pPVWxMTVBrSVE?oc=5",
+     "pdf": false,
+     "publie_le": "2024-10-07",
+     "source": "Google Actualités — Primopierre",
+     "vu_le": "2027-01-01",
+     "nouveau": true
     },
     {
      "titre": "En grandes difficultés, la SCPI de bureaux Primopierre a perdu près de 40% de sa valeur - Boursier.com",
@@ -364,7 +364,7 @@
   {
    "id": "collectif-cap",
    "titre": "Procédure du Collectif Arkéa Primonial (CAP)",
-   "mis_a_jour": "2026-12-31T06:02:13+00:00",
+   "mis_a_jour": "2027-01-01T06:07:11+00:00",
    "type": "pages",
    "pages": [
     {
@@ -415,7 +415,7 @@
      "nouveau": true
     },
     {
-     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - Franceinfo",
+     "titre": "\"On nous a enfermés dans un investissement qui ne vaut rien\" : une trentaine de clients portent plainte contre le Crédit Mutuel Arkéa - franceinfo",
      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNci0yWU1NSHVrWFFqLXpNdHQ5ak03RTRLUkpXLVdtZzVCdEs1QzFTSWZIUFFsX280SkFaREExWGlyUUdsNzloQ2gyMVRtZFRCSnBYX0JqejdfSHNkaU82aEd6NF80dnpuMWJkVTl4b1lrY0xldF9LSWQ5UkxLaEEyN1JYVXFDNnlsT21OT2Z6azhoX2dyWktLRGx6YXJCMVJUSnZpYWFNZzN4dVBoTVJlcDN1YmZlRjR0ejh0S0RrZzU3OWlLcEpwa2NkQVFFQ3Bua082by1wbkNhQ2NZWUlzekdCOVgybVhYaE5GVnlvLWpIb1dUZVVYdFVfclF3anhzVXRueDhPMFhPNmNqcTJqS3FDckF6cHN1UDhrR2Z3STlGU1RlSkY1T1hjd1k?oc=5",
      "pdf": false,
      "publie_le": "2026-12-04",
