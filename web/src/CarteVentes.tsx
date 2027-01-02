@@ -1,4 +1,5 @@
 import { MapContainer, TileLayer, CircleMarker, Circle, Popup } from 'react-leaflet'
+import { latLng } from 'leaflet'
 import 'leaflet/dist/leaflet.css'
 import type { Vente } from './types'
 import { fmtDate, fmtEuros, fmtM2 } from './format'
@@ -12,7 +13,7 @@ function couleurs() {
 export function CarteVentes({ centre, rayon, ventes }: { centre: [number, number]; rayon: number; ventes: Vente[] }) {
   const c = couleurs()
   return (
-    <MapContainer center={centre} zoom={15} scrollWheelZoom={false} className="carte">
+    <MapContainer bounds={latLng(centre).toBounds(2 * rayon)} scrollWheelZoom={false} className="carte">
       <TileLayer attribution='&copy; contributeurs OpenStreetMap' url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" />
       <Circle center={centre} radius={rayon} pathOptions={{ color: c.accent, weight: 1.5, dashArray: '4 4', fillOpacity: 0.04 }} />
       {ventes.filter(v => v.lat != null && v.lon != null).map(v => (

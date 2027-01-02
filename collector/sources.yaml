@@ -70,13 +70,11 @@ quartiers:
 
   - id: toulouse-trois-cocus
     nom: Toulouse · Trois-Cocus
-    # Adresse exacte dans le secret GitHub ADRESSE_TOULOUSE_TROIS_COCUS ;
-    # à défaut, centre_defaut.
-    adresse_secret: ADRESSE_TOULOUSE_TROIS_COCUS
-    centre_defaut: [43.6383, 1.4446]   # place des Trois Cocus
+    # Centre et rayon choisis pour couvrir tout le quartier (02/01/2027).
+    centre_defaut: [43.6346, 1.4443]
     code_insee: "31555"
     departement: "31"
-    rayon_m: 600
+    rayon_m: 1000
     sujets:
       - id: dvf
         titre: Prix au m² (DVF)
