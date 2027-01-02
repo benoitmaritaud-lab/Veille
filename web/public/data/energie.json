@@ -1,12 +1,12 @@
 {
  "id": "energie",
  "nom": "Énergie",
- "genere_le": "2027-01-02T14:16:52+00:00",
+ "genere_le": "2027-01-02T15:35:39+00:00",
  "sujets": [
   {
    "id": "nucleaire-exports",
    "titre": "Nucléaire français et exports nets, cumul sur 12 mois",
-   "mis_a_jour": "2027-01-02T14:16:52+00:00",
+   "mis_a_jour": "2027-01-02T15:35:39+00:00",
    "type": "courbes",
    "unite": "TWh",
    "derniere_date": "2027-01-01",
@@ -1894,17 +1894,12 @@
   {
    "id": "exports-moins-gaz-fioul",
    "titre": "Exports nets moins gaz et fioul",
-   "mis_a_jour": "2027-01-02T14:16:52+00:00",
+   "mis_a_jour": "2027-01-02T15:35:39+00:00",
    "type": "puissance",
    "unite": "MW",
-   "debut": "2026-01-02T14:00:00+00:00",
+   "debut": "2026-01-02T15:15:00+00:00",
    "pas_minutes": 15,
    "valeurs": [
-    3655,
-    3655,
-    3410,
-    3410,
-    3074,
     3074,
     2419,
     2419,
@@ -36940,7 +36935,12 @@
     6653,
     7285,
     7359,
-    7569
+    7569,
+    7161,
+    7207,
+    7240,
+    7261,
+    6899
    ],
    "avertissement": "Exports nets moins production des centrales au gaz et au fioul. Au-dessus de zéro, la France exporte plus que ce que ces centrales produisent. Flux physiques aux frontières, un relevé toutes les 15 minutes (30 minutes jusqu'au 31/10/2026). Les derniers mois sont provisoires.",
    "sources": [
@@ -36958,7 +36958,7 @@
   {
    "id": "nucleaire-annees",
    "titre": "Production nucléaire jour par jour, par année",
-   "mis_a_jour": "2027-01-02T14:16:52+00:00",
+   "mis_a_jour": "2027-01-02T15:35:39+00:00",
    "type": "annees",
    "unite": "MW",
    "derniere_date": "2027-01-01",
