@@ -1,24 +1,64 @@
 {
  "id": "neuilly-plaisance",
  "nom": "Neuilly-Plaisance",
- "genere_le": "2027-01-02T05:52:34+00:00",
+ "genere_le": "2027-01-02T14:16:52+00:00",
  "sujets": [
   {
    "id": "dvf",
    "titre": "Prix au m² (DVF)",
-   "mis_a_jour": "2027-01-02T05:52:34+00:00",
+   "mis_a_jour": "2027-01-02T14:16:52+00:00",
    "type": "dvf",
    "centre": [
     48.853,
     2.513
    ],
    "rayon_m": 600,
-   "derniere_vente": "2025-12-29",
+   "derniere_vente": "2026-02-27",
+   "livraison": "2026-10-20",
+   "version": {
+    "methode": 1,
+    "centre": [
+     48.853,
+     2.513
+    ],
+    "rayon_m": 600,
+    "fichiers": [
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-113024/full-2021-s2.csv.gz",
+      "modifie_le": "2026-10-20T11:30:29"
+     },
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-114218/full-2022.csv.gz",
+      "modifie_le": "2026-10-20T11:42:30"
+     },
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-114336/full-2023.csv.gz",
+      "modifie_le": "2026-10-20T11:43:46"
+     },
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-114532/full-2024.csv.gz",
+      "modifie_le": "2026-10-20T11:45:42"
+     },
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-114721/full-2025.csv.gz",
+      "modifie_le": "2026-10-20T11:47:28"
+     },
+     {
+      "url": "https://static.data.gouv.fr/resources/demandes-de-valeurs-foncieres-geolocalisees/20261020-114825/full-2026-s1.csv.gz",
+      "modifie_le": "2026-10-20T11:48:28"
+     }
+    ]
+   },
    "quartier": {
     "Appartement": {
-     "nombre": 75,
-     "mediane_m2": 4800,
+     "nombre": 96,
+     "mediane_m2": 4812,
      "par_semestre": [
+      {
+       "periode": "2021-S2",
+       "mediane_m2": 5691,
+       "nombre": 18
+      },
       {
        "periode": "2022-S1",
        "mediane_m2": 4920,
@@ -58,15 +98,25 @@
        "periode": "2025-S2",
        "mediane_m2": 4330,
        "nombre": 14
+      },
+      {
+       "periode": "2026-S1",
+       "mediane_m2": 4898,
+       "nombre": 3
       }
      ]
     }
    },
    "commune": {
     "Appartement": {
-     "nombre": 565,
-     "mediane_m2": 4052,
+     "nombre": 706,
+     "mediane_m2": 4072,
      "par_semestre": [
+      {
+       "periode": "2021-S2",
+       "mediane_m2": 4194,
+       "nombre": 77
+      },
       {
        "periode": "2022-S1",
        "mediane_m2": 4655,
@@ -104,15 +154,59 @@
       },
       {
        "periode": "2025-S2",
-       "mediane_m2": 3600,
-       "nombre": 76
+       "mediane_m2": 3617,
+       "nombre": 77
+      },
+      {
+       "periode": "2026-S1",
+       "mediane_m2": 3984,
+       "nombre": 63
       }
      ]
     }
    },
    "ventes": [
     {
-     "id": "2025-1223111",
+     "id": "2026-570107",
+     "date": "2026-02-27",
+     "type": "Appartement",
+     "surface": 63.0,
+     "pieces": 3,
+     "prix": 283000.0,
+     "prix_m2": 4492,
+     "adresse": "4 AV MICHEL DEBRE",
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
+    },
+    {
+     "id": "2026-569861",
+     "date": "2026-02-16",
+     "type": "Appartement",
+     "surface": 49.0,
+     "pieces": 3,
+     "prix": 240000.0,
+     "prix_m2": 4898,
+     "adresse": "17 RUE EDGAR QUINET",
+     "lat": 48.85426715313848,
+     "lon": 2.5117946499999997,
+     "distance_m": 211
+    },
+    {
+     "id": "2026-569452",
+     "date": "2026-02-11",
+     "type": "Appartement",
+     "surface": 61.0,
+     "pieces": 3,
+     "prix": 308000.0,
+     "prix_m2": 5049,
+     "adresse": "2 RUE ALAIN PEYREFITTE",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2025-1289077",
      "date": "2025-12-29",
      "type": "Appartement",
      "surface": 63.0,
@@ -120,12 +214,12 @@
      "prix": 290000.0,
      "prix_m2": 4603,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2025-1222807",
+     "id": "2025-1288770",
      "date": "2025-12-16",
      "type": "Appartement",
      "surface": 39.0,
@@ -133,12 +227,12 @@
      "prix": 280492.0,
      "prix_m2": 7192,
      "adresse": "1 BD GALLIENI",
-     "lat": 48.852676,
-     "lon": 2.511293,
-     "distance_m": 158
+     "lat": 48.85263938649102,
+     "lon": 2.5113016999999997,
+     "distance_m": 157
     },
     {
-     "id": "2025-1222619",
+     "id": "2025-1288580",
      "date": "2025-12-08",
      "type": "Appartement",
      "surface": 15.0,
@@ -146,12 +240,12 @@
      "prix": 113000.0,
      "prix_m2": 7533,
      "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2025-1220637",
+     "id": "2025-1286513",
      "date": "2025-10-30",
      "type": "Appartement",
      "surface": 49.0,
@@ -159,12 +253,12 @@
      "prix": 235000.0,
      "prix_m2": 4796,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2025-1220193",
+     "id": "2025-1286064",
      "date": "2025-10-09",
      "type": "Appartement",
      "surface": 88.0,
@@ -172,12 +266,12 @@
      "prix": 235000.0,
      "prix_m2": 2670,
      "adresse": "32 RUE RASPAIL",
-     "lat": 48.856146,
-     "lon": 2.512767,
-     "distance_m": 386
+     "lat": 48.85613630950576,
+     "lon": 2.512766350000001,
+     "distance_m": 384
     },
     {
-     "id": "2025-1219463",
+     "id": "2025-1285328",
      "date": "2025-10-02",
      "type": "Appartement",
      "surface": 60.0,
@@ -185,12 +279,12 @@
      "prix": 250300.0,
      "prix_m2": 4172,
      "adresse": "16 RUE RASPAIL",
-     "lat": 48.854588,
-     "lon": 2.514251,
-     "distance_m": 217
+     "lat": 48.854565269398634,
+     "lon": 2.5141992999999996,
+     "distance_m": 214
     },
     {
-     "id": "2025-1217458",
+     "id": "2025-1283297",
      "date": "2025-09-12",
      "type": "Appartement",
      "surface": 46.0,
@@ -198,12 +292,12 @@
      "prix": 110000.0,
      "prix_m2": 2391,
      "adresse": "50 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855163,
-     "lon": 2.507011,
+     "lat": 48.855163839704446,
+     "lon": 2.5070121500000004,
      "distance_m": 544
     },
     {
-     "id": "2025-1217699",
+     "id": "2025-1283538",
      "date": "2025-09-09",
      "type": "Appartement",
      "surface": 86.0,
@@ -211,12 +305,12 @@
      "prix": 366000.0,
      "prix_m2": 4256,
      "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
+     "lat": 48.8533112908725,
+     "lon": 2.51310415,
+     "distance_m": 72
     },
     {
-     "id": "2025-1217762",
+     "id": "2025-1283601",
      "date": "2025-09-08",
      "type": "Appartement",
      "surface": 18.0,
@@ -224,12 +318,12 @@
      "prix": 197500.0,
      "prix_m2": 10972,
      "adresse": "19 BD GALLIENI",
-     "lat": 48.85337,
-     "lon": 2.514397,
-     "distance_m": 101
+     "lat": 48.85333447963689,
+     "lon": 2.5144135500000004,
+     "distance_m": 99
     },
     {
-     "id": "2025-1217099",
+     "id": "2025-1282932",
      "date": "2025-09-05",
      "type": "Appartement",
      "surface": 46.0,
@@ -237,12 +331,12 @@
      "prix": 117000.0,
      "prix_m2": 2543,
      "adresse": "50 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855163,
-     "lon": 2.507011,
+     "lat": 48.855163839704446,
+     "lon": 2.5070121500000004,
      "distance_m": 544
     },
     {
-     "id": "2025-1217256",
+     "id": "2025-1283089",
      "date": "2025-09-04",
      "type": "Appartement",
      "surface": 18.0,
@@ -250,12 +344,12 @@
      "prix": 86000.0,
      "prix_m2": 4778,
      "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2025-1215837",
+     "id": "2025-1281648",
      "date": "2025-08-05",
      "type": "Appartement",
      "surface": 65.0,
@@ -263,12 +357,12 @@
      "prix": 87702.0,
      "prix_m2": 1349,
      "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
     },
     {
-     "id": "2025-1214543",
+     "id": "2025-1280348",
      "date": "2025-07-17",
      "type": "Appartement",
      "surface": 84.0,
@@ -276,12 +370,12 @@
      "prix": 370000.0,
      "prix_m2": 4405,
      "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
     },
     {
-     "id": "2025-1215504",
+     "id": "2025-1281314",
      "date": "2025-07-03",
      "type": "Appartement",
      "surface": 58.0,
@@ -289,12 +383,12 @@
      "prix": 187000.0,
      "prix_m2": 3224,
      "adresse": "32 RUE RASPAIL",
-     "lat": 48.856146,
-     "lon": 2.512767,
-     "distance_m": 386
+     "lat": 48.85613630950576,
+     "lon": 2.512766350000001,
+     "distance_m": 384
     },
     {
-     "id": "2025-1214602",
+     "id": "2025-1280407",
      "date": "2025-06-23",
      "type": "Appartement",
      "surface": 28.0,
@@ -302,12 +396,12 @@
      "prix": 153250.0,
      "prix_m2": 5473,
      "adresse": "32 RUE RASPAIL",
-     "lat": 48.856146,
-     "lon": 2.512767,
-     "distance_m": 386
+     "lat": 48.85613630950576,
+     "lon": 2.512766350000001,
+     "distance_m": 384
     },
     {
-     "id": "2025-1212217",
+     "id": "2025-1278006",
      "date": "2025-06-06",
      "type": "Appartement",
      "surface": 30.0,
@@ -315,12 +409,12 @@
      "prix": 80000.0,
      "prix_m2": 2667,
      "adresse": "30 RUE MARGUERITE",
-     "lat": 48.855871,
-     "lon": 2.515953,
-     "distance_m": 397
+     "lat": 48.85589464392464,
+     "lon": 2.51599195,
+     "distance_m": 400
     },
     {
-     "id": "2025-1212639",
+     "id": "2025-1278430",
      "date": "2025-06-04",
      "type": "Appartement",
      "surface": 15.0,
@@ -328,12 +422,12 @@
      "prix": 83500.0,
      "prix_m2": 5567,
      "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2025-1211139",
+     "id": "2025-1276874",
      "date": "2025-05-12",
      "type": "Appartement",
      "surface": 40.0,
@@ -341,12 +435,12 @@
      "prix": 222000.0,
      "prix_m2": 5550,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2025-1210316",
+     "id": "2025-1276046",
      "date": "2025-04-23",
      "type": "Appartement",
      "surface": 18.0,
@@ -354,12 +448,12 @@
      "prix": 90000.0,
      "prix_m2": 5000,
      "adresse": "14 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.853114,
-     "lon": 2.510127,
-     "distance_m": 247
+     "lat": 48.85311295507725,
+     "lon": 2.510109400000001,
+     "distance_m": 248
     },
     {
-     "id": "2025-1210816",
+     "id": "2025-1276550",
      "date": "2025-04-11",
      "type": "Appartement",
      "surface": 58.0,
@@ -367,12 +461,12 @@
      "prix": 105000.0,
      "prix_m2": 1810,
      "adresse": "32 RUE RASPAIL",
-     "lat": 48.856146,
-     "lon": 2.512767,
-     "distance_m": 386
+     "lat": 48.85613630950576,
+     "lon": 2.512766350000001,
+     "distance_m": 384
     },
     {
-     "id": "2025-1210863",
+     "id": "2025-1276598",
      "date": "2025-04-11",
      "type": "Appartement",
      "surface": 58.0,
@@ -380,12 +474,12 @@
      "prix": 220000.0,
      "prix_m2": 3793,
      "adresse": "32 RUE RASPAIL",
-     "lat": 48.856146,
-     "lon": 2.512767,
-     "distance_m": 386
+     "lat": 48.85613630950576,
+     "lon": 2.512766350000001,
+     "distance_m": 384
     },
     {
-     "id": "2025-1209475",
+     "id": "2025-1275201",
      "date": "2025-03-27",
      "type": "Appartement",
      "surface": 39.0,
@@ -393,12 +487,12 @@
      "prix": 169300.0,
      "prix_m2": 4341,
      "adresse": "56 AV VICTOR HUGO",
-     "lat": 48.856426,
-     "lon": 2.508914,
+     "lat": 48.856428972267196,
+     "lon": 2.5089273,
      "distance_m": 530
     },
     {
-     "id": "2025-1208885",
+     "id": "2025-1274603",
      "date": "2025-03-03",
      "type": "Appartement",
      "surface": 62.0,
@@ -406,12 +500,12 @@
      "prix": 156500.0,
      "prix_m2": 2524,
      "adresse": "33 RUE RASPAIL",
-     "lat": 48.856092,
-     "lon": 2.512184,
-     "distance_m": 387
+     "lat": 48.85604041242755,
+     "lon": 2.5120796500000004,
+     "distance_m": 384
     },
     {
-     "id": "2024-1144702",
+     "id": "2024-1178687",
      "date": "2024-11-27",
      "type": "Appartement",
      "surface": 47.0,
@@ -419,12 +513,12 @@
      "prix": 226000.0,
      "prix_m2": 4809,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2024-1143426",
+     "id": "2024-1177319",
      "date": "2024-10-30",
      "type": "Appartement",
      "surface": 47.0,
@@ -432,12 +526,12 @@
      "prix": 228200.0,
      "prix_m2": 4855,
      "adresse": "2 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2024-1142858",
+     "id": "2024-1176749",
      "date": "2024-10-18",
      "type": "Appartement",
      "surface": 55.0,
@@ -445,12 +539,12 @@
      "prix": 215000.0,
      "prix_m2": 3909,
      "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
+     "lat": 48.8533112908725,
+     "lon": 2.51310415,
+     "distance_m": 72
     },
     {
-     "id": "2024-1141571",
+     "id": "2024-1175448",
      "date": "2024-10-03",
      "type": "Appartement",
      "surface": 49.0,
@@ -458,12 +552,12 @@
      "prix": 235000.0,
      "prix_m2": 4796,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2024-1141198",
+     "id": "2024-1175074",
      "date": "2024-09-11",
      "type": "Appartement",
      "surface": 50.0,
@@ -471,12 +565,12 @@
      "prix": 140000.0,
      "prix_m2": 2800,
      "adresse": "18 BD GALLIENI",
-     "lat": 48.852608,
-     "lon": 2.51378,
-     "distance_m": 27
+     "lat": 48.85265176410277,
+     "lon": 2.5136675,
+     "distance_m": 17
     },
     {
-     "id": "2024-1138085",
+     "id": "2024-1171947",
      "date": "2024-07-01",
      "type": "Appartement",
      "surface": 19.0,
@@ -484,12 +578,12 @@
      "prix": 104000.0,
      "prix_m2": 5474,
      "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2024-1137859",
+     "id": "2024-1171721",
      "date": "2024-06-18",
      "type": "Appartement",
      "surface": 50.0,
@@ -497,12 +591,12 @@
      "prix": 260000.0,
      "prix_m2": 5200,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2024-1136883",
+     "id": "2024-1170737",
      "date": "2024-06-05",
      "type": "Appartement",
      "surface": 40.0,
@@ -510,12 +604,12 @@
      "prix": 175000.0,
      "prix_m2": 4375,
      "adresse": "56 AV VICTOR HUGO",
-     "lat": 48.856426,
-     "lon": 2.508914,
+     "lat": 48.856428972267196,
+     "lon": 2.5089273,
      "distance_m": 530
     },
     {
-     "id": "2024-1134942",
+     "id": "2024-1168726",
      "date": "2024-04-19",
      "type": "Appartement",
      "surface": 57.0,
@@ -523,12 +617,12 @@
      "prix": 260000.0,
      "prix_m2": 4561,
      "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
     },
     {
-     "id": "2024-1134561",
+     "id": "2024-1168314",
      "date": "2024-04-12",
      "type": "Appartement",
      "surface": 65.0,
@@ -536,12 +630,12 @@
      "prix": 278000.0,
      "prix_m2": 4277,
      "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
     },
     {
-     "id": "2024-1133120",
+     "id": "2024-1166840",
      "date": "2024-03-01",
      "type": "Appartement",
      "surface": 66.0,
@@ -549,12 +643,12 @@
      "prix": 340000.0,
      "prix_m2": 5152,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2024-1132473",
+     "id": "2024-1166173",
      "date": "2024-02-27",
      "type": "Appartement",
      "surface": 29.0,
@@ -562,12 +656,12 @@
      "prix": 150000.0,
      "prix_m2": 5172,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2024-1131898",
+     "id": "2024-1165597",
      "date": "2024-02-06",
      "type": "Appartement",
      "surface": 39.0,
@@ -575,12 +669,12 @@
      "prix": 185000.0,
      "prix_m2": 4744,
      "adresse": "35 AV VICTOR HUGO",
-     "lat": 48.855579,
-     "lon": 2.509222,
-     "distance_m": 444
+     "lat": 48.85559545820881,
+     "lon": 2.50920465,
+     "distance_m": 447
     },
     {
-     "id": "2024-1131256",
+     "id": "2024-1164954",
      "date": "2024-01-18",
      "type": "Appartement",
      "surface": 14.0,
@@ -588,12 +682,12 @@
      "prix": 94500.0,
      "prix_m2": 6750,
      "adresse": "2 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2023-1268064",
+     "id": "2023-1297255",
      "date": "2023-12-27",
      "type": "Appartement",
      "surface": 47.0,
@@ -601,12 +695,12 @@
      "prix": 227900.0,
      "prix_m2": 4849,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2023-1266271",
+     "id": "2023-1290847",
      "date": "2023-11-10",
      "type": "Appartement",
      "surface": 35.0,
@@ -614,12 +708,12 @@
      "prix": 156200.0,
      "prix_m2": 4463,
      "adresse": "4 RUE EDGAR QUINET",
-     "lat": 48.85307,
-     "lon": 2.513297,
-     "distance_m": 42
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
     },
     {
-     "id": "2023-1265691",
+     "id": "2023-1290188",
      "date": "2023-11-08",
      "type": "Appartement",
      "surface": 22.0,
@@ -627,12 +721,12 @@
      "prix": 89000.0,
      "prix_m2": 4045,
      "adresse": "1 AV VICTOR HUGO",
-     "lat": 48.85304,
-     "lon": 2.511747,
-     "distance_m": 130
+     "lat": 48.853028123422575,
+     "lon": 2.5117711,
+     "distance_m": 128
     },
     {
-     "id": "2023-1263450",
+     "id": "2023-1287934",
      "date": "2023-09-15",
      "type": "Appartement",
      "surface": 51.0,
@@ -640,12 +734,12 @@
      "prix": 245000.0,
      "prix_m2": 4804,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2023-1262628",
+     "id": "2023-1287112",
      "date": "2023-08-31",
      "type": "Appartement",
      "surface": 66.0,
@@ -653,12 +747,12 @@
      "prix": 358000.0,
      "prix_m2": 5424,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2023-1261187",
+     "id": "2023-1285669",
      "date": "2023-07-26",
      "type": "Appartement",
      "surface": 62.0,
@@ -666,12 +760,12 @@
      "prix": 305000.0,
      "prix_m2": 4919,
      "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2023-1259424",
+     "id": "2023-1283899",
      "date": "2023-07-04",
      "type": "Appartement",
      "surface": 51.0,
@@ -679,12 +773,12 @@
      "prix": 199800.0,
      "prix_m2": 3918,
      "adresse": "18 BD GALLIENI",
-     "lat": 48.852608,
-     "lon": 2.51378,
-     "distance_m": 27
+     "lat": 48.85265176410277,
+     "lon": 2.5136675,
+     "distance_m": 17
     },
     {
-     "id": "2023-1256447",
+     "id": "2023-1280915",
      "date": "2023-05-12",
      "type": "Appartement",
      "surface": 50.0,
@@ -692,12 +786,12 @@
      "prix": 212350.0,
      "prix_m2": 4247,
      "adresse": "1 AV VICTOR HUGO",
-     "lat": 48.85304,
-     "lon": 2.511747,
-     "distance_m": 130
+     "lat": 48.853028123422575,
+     "lon": 2.5117711,
+     "distance_m": 128
     },
     {
-     "id": "2023-1253753",
+     "id": "2023-1278221",
      "date": "2023-03-14",
      "type": "Appartement",
      "surface": 35.0,
@@ -705,12 +799,12 @@
      "prix": 149000.0,
      "prix_m2": 4257,
      "adresse": "16 AV VICTOR HUGO",
-     "lat": 48.853628,
-     "lon": 2.511853,
-     "distance_m": 155
+     "lat": 48.853619440760205,
+     "lon": 2.51177135,
+     "distance_m": 159
     },
     {
-     "id": "2023-1254836",
+     "id": "2023-1279304",
      "date": "2023-03-09",
      "type": "Appartement",
      "surface": 29.0,
@@ -718,12 +812,12 @@
      "prix": 179000.0,
      "prix_m2": 6172,
      "adresse": "19 BD GALLIENI",
-     "lat": 48.85337,
-     "lon": 2.514397,
-     "distance_m": 101
+     "lat": 48.85333447963689,
+     "lon": 2.5144135500000004,
+     "distance_m": 99
     },
     {
-     "id": "2023-1253237",
+     "id": "2023-1277705",
      "date": "2023-03-08",
      "type": "Appartement",
      "surface": 66.0,
@@ -731,12 +825,12 @@
      "prix": 270000.0,
      "prix_m2": 4091,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2023-1253365",
+     "id": "2023-1277833",
      "date": "2023-02-20",
      "type": "Appartement",
      "surface": 29.0,
@@ -744,12 +838,12 @@
      "prix": 151000.0,
      "prix_m2": 5207,
      "adresse": "6 RUE ALAIN PEYREFITTE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2023-1253511",
+     "id": "2023-1277979",
      "date": "2023-02-20",
      "type": "Appartement",
      "surface": 39.0,
@@ -757,12 +851,12 @@
      "prix": 275000.0,
      "prix_m2": 7051,
      "adresse": "1 BD GALLIENI",
-     "lat": 48.852676,
-     "lon": 2.511293,
-     "distance_m": 158
+     "lat": 48.85263938649102,
+     "lon": 2.5113016999999997,
+     "distance_m": 157
     },
     {
-     "id": "2023-1251048",
+     "id": "2023-1275516",
      "date": "2023-01-13",
      "type": "Appartement",
      "surface": 18.0,
@@ -770,12 +864,12 @@
      "prix": 50000.0,
      "prix_m2": 2778,
      "adresse": "1 RUE RASPAIL",
-     "lat": 48.853335,
-     "lon": 2.514856,
+     "lat": 48.85332856974679,
+     "lon": 2.5148623500000005,
      "distance_m": 124
     },
     {
-     "id": "2022-1574609",
+     "id": "2022-1600029",
      "date": "2022-12-30",
      "type": "Appartement",
      "surface": 48.0,
@@ -783,12 +877,12 @@
      "prix": 235000.0,
      "prix_m2": 4896,
      "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2022-1573313",
+     "id": "2022-1598723",
      "date": "2022-12-20",
      "type": "Appartement",
      "surface": 41.0,
@@ -796,12 +890,12 @@
      "prix": 260000.0,
      "prix_m2": 6341,
      "adresse": "17 RUE DU CANAL",
-     "lat": 48.852383,
-     "lon": 2.512629,
+     "lat": 48.85236612117902,
+     "lon": 2.512645650000001,
      "distance_m": 70
     },
     {
-     "id": "2022-1572766",
+     "id": "2022-1598173",
      "date": "2022-12-08",
      "type": "Appartement",
      "surface": 27.0,
@@ -809,12 +903,12 @@
      "prix": 150000.0,
      "prix_m2": 5556,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2022-1572544",
+     "id": "2022-1597951",
      "date": "2022-11-29",
      "type": "Appartement",
      "surface": 50.0,
@@ -822,12 +916,12 @@
      "prix": 197000.0,
      "prix_m2": 3940,
      "adresse": "52 AV DU PRESIDENT ROOSEVELT",
-     "lat": 48.855362,
-     "lon": 2.507071,
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
      "distance_m": 552
     },
     {
-     "id": "2022-1571132",
+     "id": "2022-1596528",
      "date": "2022-11-18",
      "type": "Appartement",
      "surface": 62.0,
@@ -835,12 +929,12 @@
      "prix": 334500.0,
      "prix_m2": 5395,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2022-1569456",
+     "id": "2022-1594852",
      "date": "2022-10-20",
      "type": "Appartement",
      "surface": 51.0,
@@ -848,12 +942,12 @@
      "prix": 245500.0,
      "prix_m2": 4814,
      "adresse": "4 AV MICHEL DEBRE",
-     "lat": 48.853294,
-     "lon": 2.520238,
-     "distance_m": 501
+     "lat": 48.85328540532463,
+     "lon": 2.5200306000000006,
+     "distance_m": 486
     },
     {
-     "id": "2022-1568989",
+     "id": "2022-1594385",
      "date": "2022-10-06",
      "type": "Appartement",
      "surface": 19.0,
@@ -861,12 +955,12 @@
      "prix": 91200.0,
      "prix_m2": 4800,
      "adresse": "44 BD GALLIENI",
-     "lat": 48.853547,
-     "lon": 2.517978,
+     "lat": 48.85355131835255,
+     "lon": 2.5179753000000007,
      "distance_m": 344
     },
     {
-     "id": "2022-1567478",
+     "id": "2022-1592873",
      "date": "2022-09-21",
      "type": "Appartement",
      "surface": 64.0,
@@ -874,12 +968,12 @@
      "prix": 287000.0,
      "prix_m2": 4484,
      "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
+     "lat": 48.8533112908725,
+     "lon": 2.51310415,
+     "distance_m": 72
     },
     {
-     "id": "2022-1566481",
+     "id": "2022-1591876",
      "date": "2022-09-19",
      "type": "Appartement",
      "surface": 60.0,
@@ -887,12 +981,12 @@
      "prix": 439000.0,
      "prix_m2": 7317,
      "adresse": "17 RUE GAMBETTA",
-     "lat": 48.855499,
-     "lon": 2.508424,
-     "distance_m": 481
+     "lat": 48.855509485201644,
+     "lon": 2.508466550000001,
+     "distance_m": 479
     },
     {
-     "id": "2022-1567960",
+     "id": "2022-1593356",
      "date": "2022-09-16",
      "type": "Appartement",
      "surface": 33.0,
@@ -900,12 +994,12 @@
      "prix": 165000.0,
      "prix_m2": 5000,
      "adresse": "1 RUE RASPAIL",
-     "lat": 48.853335,
-     "lon": 2.514856,
+     "lat": 48.85332856974679,
+     "lon": 2.5148623500000005,
      "distance_m": 124
     },
     {
-     "id": "2022-1563735",
+     "id": "2022-1589125",
      "date": "2022-08-04",
      "type": "Appartement",
      "surface": 63.0,
@@ -913,12 +1007,12 @@
      "prix": 329700.0,
      "prix_m2": 5233,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2022-1564797",
+     "id": "2022-1590187",
      "date": "2022-07-28",
      "type": "Appartement",
      "surface": 66.0,
@@ -926,12 +1020,12 @@
      "prix": 336000.0,
      "prix_m2": 5091,
      "adresse": "3 RUE CHARLES CATHALA",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2022-1561358",
+     "id": "2022-1586737",
      "date": "2022-07-06",
      "type": "Appartement",
      "surface": 26.0,
@@ -939,12 +1033,12 @@
      "prix": 93500.0,
      "prix_m2": 3596,
      "adresse": "44 BD GALLIENI",
-     "lat": 48.853547,
-     "lon": 2.517978,
+     "lat": 48.85355131835255,
+     "lon": 2.5179753000000007,
      "distance_m": 344
     },
     {
-     "id": "2022-1563238",
+     "id": "2022-1588628",
      "date": "2022-07-05",
      "type": "Appartement",
      "surface": 13.0,
@@ -952,12 +1046,12 @@
      "prix": 83000.0,
      "prix_m2": 6385,
      "adresse": "1 RUE REMONDET LACROIX",
-     "lat": 48.853452,
-     "lon": 2.515518,
+     "lat": 48.8534453733445,
+     "lon": 2.5155303499999997,
      "distance_m": 173
     },
     {
-     "id": "2022-1561130",
+     "id": "2022-1586507",
      "date": "2022-06-09",
      "type": "Appartement",
      "surface": 33.0,
@@ -965,12 +1059,12 @@
      "prix": 160000.0,
      "prix_m2": 4848,
      "adresse": "16 AV VICTOR HUGO",
-     "lat": 48.853628,
-     "lon": 2.511853,
-     "distance_m": 155
+     "lat": 48.853619440760205,
+     "lon": 2.51177135,
+     "distance_m": 159
     },
     {
-     "id": "2022-1560042",
+     "id": "2022-1585419",
      "date": "2022-06-07",
      "type": "Appartement",
      "surface": 18.0,
@@ -978,12 +1072,12 @@
      "prix": 125000.0,
      "prix_m2": 6944,
      "adresse": "29 RUE RASPAIL",
-     "lat": 48.855442,
-     "lon": 2.512599,
-     "distance_m": 310
+     "lat": 48.85544672571427,
+     "lon": 2.5126967000000007,
+     "distance_m": 309
     },
     {
-     "id": "2022-1557933",
+     "id": "2022-1583247",
      "date": "2022-05-13",
      "type": "Appartement",
      "surface": 106.0,
@@ -991,12 +1085,12 @@
      "prix": 571100.0,
      "prix_m2": 5388,
      "adresse": "8 AV MICHEL DEBRE",
-     "lat": 48.852865,
-     "lon": 2.519771,
-     "distance_m": 463
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
     },
     {
-     "id": "2022-1557278",
+     "id": "2022-1582592",
      "date": "2022-04-27",
      "type": "Appartement",
      "surface": 49.0,
@@ -1004,12 +1098,12 @@
      "prix": 247000.0,
      "prix_m2": 5041,
      "adresse": "2 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2022-1558760",
+     "id": "2022-1584076",
      "date": "2022-04-20",
      "type": "Appartement",
      "surface": 45.0,
@@ -1017,12 +1111,12 @@
      "prix": 255000.0,
      "prix_m2": 5667,
      "adresse": "17 RUE DU CANAL",
-     "lat": 48.852383,
-     "lon": 2.512629,
+     "lat": 48.85236612117902,
+     "lon": 2.512645650000001,
      "distance_m": 70
     },
     {
-     "id": "2022-1556121",
+     "id": "2022-1581427",
      "date": "2022-04-08",
      "type": "Appartement",
      "surface": 64.0,
@@ -1030,12 +1124,12 @@
      "prix": 319500.0,
      "prix_m2": 4992,
      "adresse": "4 RUE ALAIN PEYREFITTE",
-     "lat": 48.852809,
-     "lon": 2.520196,
-     "distance_m": 494
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     },
     {
-     "id": "2022-1553654",
+     "id": "2022-1578959",
      "date": "2022-02-24",
      "type": "Appartement",
      "surface": 19.0,
@@ -1043,12 +1137,12 @@
      "prix": 73100.0,
      "prix_m2": 3847,
      "adresse": "44 BD GALLIENI",
-     "lat": 48.853547,
-     "lon": 2.517978,
+     "lat": 48.85355131835255,
+     "lon": 2.5179753000000007,
      "distance_m": 344
     },
     {
-     "id": "2022-1552648",
+     "id": "2022-1577943",
      "date": "2022-02-15",
      "type": "Appartement",
      "surface": 95.0,
@@ -1056,12 +1150,12 @@
      "prix": 375000.0,
      "prix_m2": 3947,
      "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
+     "lat": 48.8533112908725,
+     "lon": 2.51310415,
+     "distance_m": 72
     },
     {
-     "id": "2022-1552304",
+     "id": "2022-1577599",
      "date": "2022-02-09",
      "type": "Appartement",
      "surface": 40.0,
@@ -1069,12 +1163,12 @@
      "prix": 80000.0,
      "prix_m2": 2000,
      "adresse": "49 RUE RASPAIL",
-     "lat": 48.857065,
-     "lon": 2.511465,
-     "distance_m": 506
+     "lat": 48.85707809174379,
+     "lon": 2.51146355,
+     "distance_m": 507
     },
     {
-     "id": "2022-1551026",
+     "id": "2022-1576321",
      "date": "2022-01-13",
      "type": "Appartement",
      "surface": 86.0,
@@ -1082,9 +1176,243 @@
      "prix": 260000.0,
      "prix_m2": 3023,
      "adresse": "6 RUE EDGAR QUINET",
-     "lat": 48.853309,
-     "lon": 2.513148,
-     "distance_m": 70
+     "lat": 48.8533112908725,
+     "lon": 2.51310415,
+     "distance_m": 72
+    },
+    {
+     "id": "2021-865685",
+     "date": "2021-12-22",
+     "type": "Appartement",
+     "surface": 27.0,
+     "pieces": 1,
+     "prix": 172000.0,
+     "prix_m2": 6370,
+     "adresse": "4 RUE ALAIN PEYREFITTE",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-866689",
+     "date": "2021-12-20",
+     "type": "Appartement",
+     "surface": 27.0,
+     "pieces": 1,
+     "prix": 163000.0,
+     "prix_m2": 6037,
+     "adresse": "3 RUE CHARLES CATHALA",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-866904",
+     "date": "2021-12-20",
+     "type": "Appartement",
+     "surface": 49.0,
+     "pieces": 2,
+     "prix": 285020.0,
+     "prix_m2": 5817,
+     "adresse": "3 RUE CHARLES CATHALA",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-865543",
+     "date": "2021-12-06",
+     "type": "Appartement",
+     "surface": 47.0,
+     "pieces": 2,
+     "prix": 178000.0,
+     "prix_m2": 3787,
+     "adresse": "50 AV DU PRESIDENT ROOSEVELT",
+     "lat": 48.855163839704446,
+     "lon": 2.5070121500000004,
+     "distance_m": 544
+    },
+    {
+     "id": "2021-863747",
+     "date": "2021-11-12",
+     "type": "Appartement",
+     "surface": 40.0,
+     "pieces": 2,
+     "prix": 70000.0,
+     "prix_m2": 1750,
+     "adresse": "49 RUE RASPAIL",
+     "lat": 48.85707809174379,
+     "lon": 2.51146355,
+     "distance_m": 507
+    },
+    {
+     "id": "2021-862913",
+     "date": "2021-11-09",
+     "type": "Appartement",
+     "surface": 41.0,
+     "pieces": 2,
+     "prix": 238000.0,
+     "prix_m2": 5805,
+     "adresse": "52 AV DU PRESIDENT ROOSEVELT",
+     "lat": 48.85530853155677,
+     "lon": 2.507021,
+     "distance_m": 552
+    },
+    {
+     "id": "2021-861713",
+     "date": "2021-10-19",
+     "type": "Appartement",
+     "surface": 60.0,
+     "pieces": 3,
+     "prix": 294140.0,
+     "prix_m2": 4902,
+     "adresse": "4 RUE ALAIN PEYREFITTE",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-861470",
+     "date": "2021-10-14",
+     "type": "Appartement",
+     "surface": 34.0,
+     "pieces": 2,
+     "prix": 155000.0,
+     "prix_m2": 4559,
+     "adresse": "33 RUE RASPAIL",
+     "lat": 48.85604041242755,
+     "lon": 2.5120796500000004,
+     "distance_m": 384
+    },
+    {
+     "id": "2021-860399",
+     "date": "2021-09-22",
+     "type": "Appartement",
+     "surface": 13.0,
+     "pieces": 1,
+     "prix": 78000.0,
+     "prix_m2": 6000,
+     "adresse": "1 RUE REMONDET LACROIX",
+     "lat": 48.8534453733445,
+     "lon": 2.5155303499999997,
+     "distance_m": 173
+    },
+    {
+     "id": "2021-858857",
+     "date": "2021-09-21",
+     "type": "Appartement",
+     "surface": 16.0,
+     "pieces": 1,
+     "prix": 128000.0,
+     "prix_m2": 8000,
+     "adresse": "2 RUE EDGAR QUINET",
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
+    },
+    {
+     "id": "2021-860204",
+     "date": "2021-09-17",
+     "type": "Appartement",
+     "surface": 66.0,
+     "pieces": 3,
+     "prix": 272000.0,
+     "prix_m2": 4121,
+     "adresse": "6 RUE ALAIN PEYREFITTE",
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
+    },
+    {
+     "id": "2021-858234",
+     "date": "2021-09-15",
+     "type": "Appartement",
+     "surface": 26.0,
+     "pieces": 1,
+     "prix": 195000.0,
+     "prix_m2": 7500,
+     "adresse": "4 RUE ALAIN PEYREFITTE",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-858230",
+     "date": "2021-09-09",
+     "type": "Appartement",
+     "surface": 26.0,
+     "pieces": 1,
+     "prix": 145000.0,
+     "prix_m2": 5577,
+     "adresse": "8 AV MICHEL DEBRE",
+     "lat": 48.85295711418968,
+     "lon": 2.51974695,
+     "distance_m": 462
+    },
+    {
+     "id": "2021-858450",
+     "date": "2021-09-06",
+     "type": "Appartement",
+     "surface": 49.0,
+     "pieces": 3,
+     "prix": 231000.0,
+     "prix_m2": 4714,
+     "adresse": "1 AV VICTOR HUGO",
+     "lat": 48.853028123422575,
+     "lon": 2.5117711,
+     "distance_m": 128
+    },
+    {
+     "id": "2021-854743",
+     "date": "2021-07-21",
+     "type": "Appartement",
+     "surface": 65.0,
+     "pieces": 3,
+     "prix": 165000.0,
+     "prix_m2": 2538,
+     "adresse": "18 BD GALLIENI",
+     "lat": 48.852535074472144,
+     "lon": 2.5137382500000007,
+     "distance_m": 29
+    },
+    {
+     "id": "2021-856167",
+     "date": "2021-07-21",
+     "type": "Appartement",
+     "surface": 15.0,
+     "pieces": 1,
+     "prix": 114500.0,
+     "prix_m2": 7633,
+     "adresse": "2 RUE EDGAR QUINET",
+     "lat": 48.853144049466685,
+     "lon": 2.5132135500000006,
+     "distance_m": 51
+    },
+    {
+     "id": "2021-856606",
+     "date": "2021-07-20",
+     "type": "Appartement",
+     "surface": 61.0,
+     "pieces": 3,
+     "prix": 370600.0,
+     "prix_m2": 6075,
+     "adresse": "3 RUE CHARLES CATHALA",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
+    },
+    {
+     "id": "2021-855391",
+     "date": "2021-07-15",
+     "type": "Appartement",
+     "surface": 32.0,
+     "pieces": 1,
+     "prix": 130000.0,
+     "prix_m2": 4062,
+     "adresse": "4 RUE ALAIN PEYREFITTE",
+     "lat": 48.85285015660203,
+     "lon": 2.5202136000000004,
+     "distance_m": 495
     }
    ],
    "sources": [
@@ -1093,19 +1421,13 @@
      "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees"
     }
    ],
-   "fichiers": [
-    "https://files.data.gouv.fr/geo-dvf/latest/csv/2022/communes/93/93049.csv",
-    "https://files.data.gouv.fr/geo-dvf/latest/csv/2023/communes/93/93049.csv",
-    "https://files.data.gouv.fr/geo-dvf/latest/csv/2024/communes/93/93049.csv",
-    "https://files.data.gouv.fr/geo-dvf/latest/csv/2025/communes/93/93049.csv"
-   ],
-   "avertissement": "Données publiées deux fois par an avec environ six mois de décalage. Ventes d'un seul logement uniquement, hors ventes sur plan (VEFA).",
+   "avertissement": "Nouveautés vérifiées chaque jour. Les données paraissent en avril et en octobre, avec environ six mois de décalage. Ventes d'un seul logement uniquement, hors ventes sur plan (VEFA).",
    "statut": "ok"
   },
   {
    "id": "gare",
    "titre": "Modernisation de la gare RER A",
-   "mis_a_jour": "2027-01-02T05:52:34+00:00",
+   "mis_a_jour": "2027-01-02T14:16:52+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1130,7 +1452,7 @@
   {
    "id": "bus-bords-de-marne",
    "titre": "Bus Bords de Marne",
-   "mis_a_jour": "2027-01-02T05:52:34+00:00",
+   "mis_a_jour": "2027-01-02T14:16:52+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1162,7 +1484,7 @@
   {
    "id": "conseils",
    "titre": "Conseils municipaux et de territoire",
-   "mis_a_jour": "2027-01-02T05:52:34+00:00",
+   "mis_a_jour": "2027-01-02T14:16:52+00:00",
    "type": "pages",
    "pages": [
     {
@@ -1645,7 +1967,7 @@
   {
    "id": "plui",
    "titre": "PLUi — OAP centralité Sud",
-   "mis_a_jour": "2027-01-02T05:52:34+00:00",
+   "mis_a_jour": "2027-01-02T14:16:52+00:00",
    "type": "pages",
    "pages": [
     {
