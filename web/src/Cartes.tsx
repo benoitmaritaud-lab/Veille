@@ -47,7 +47,10 @@ export function CarteDvf({ s }: { s: SujetDvf }) {
         ))}
       </ul>
       {ventes.length > 8 && <button className="lien" onClick={() => setTout(!tout)}>{tout ? 'Voir moins' : `Voir les ${ventes.length} ventes`}</button>}
-      <p className="note">{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}</p>
+      <p className="note">
+        {s.erreurs?.length ? 'La source DVF n\'a pas répondu à la dernière collecte : les ventes affichées sont les dernières connues. ' : null}
+        {s.livraison && `Données publiées le ${fmtDate(s.livraison)}. `}{s.avertissement} Source : {s.sources?.map(x => <a key={x.url} href={x.url} target="_blank" rel="noreferrer">{x.nom}</a>)}
+      </p>
     </section>
   )
 }

@@ -1,21 +1,27 @@
 """Prix au m² à partir des DVF géolocalisées (Etalab, data.gouv.fr).
 
-Source : https://files.data.gouv.fr/geo-dvf/latest/csv/{annee}/communes/{dep}/{insee}.csv
-Les fichiers sont publiés deux fois par an, avec environ six mois de décalage.
+Le collecteur demande chaque jour à l'API de data.gouv.fr la liste des fichiers du jeu de
+données (un par année, France entière). Il ne les télécharge que si une nouvelle livraison
+est parue, en général en avril et en octobre ; sinon il garde les ventes déjà publiées.
 """
 from __future__ import annotations
 
 import csv
+import gzip
 import io
 import math
 import os
+import re
 import statistics
+import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import dataclass, asdict
-from datetime import date
 
 import httpx
 
-GEO_DVF_URL = "https://files.data.gouv.fr/geo-dvf/latest/csv/{annee}/communes/{dep}/{insee}.csv"
+DATASET_URL = "https://www.data.gouv.fr/api/1/datasets/demandes-de-valeurs-foncieres-geolocalisees/"
+FICHIER_ANNEE = re.compile(r"/full-(\d{4})(-s[12])?\.csv\.gz$")
+METHODE = 1  # à augmenter quand le calcul change, pour tout recalculer sans attendre une livraison
 GEOCODE_URL = "https://data.geopf.fr/geocodage/search"
 TYPES_LOGEMENT = {"Appartement", "Maison"}
 TYPES_SUIVIS = {"Appartement"}  # seuls les appartements sont suivis
@@ -52,7 +58,7 @@ def _float(v: str) -> float | None:
         return None
 
 
-def parse_ventes(csv_text: str) -> list[Vente]:
+def parse_ventes(csv_text: str, commune: str | None = None) -> list[Vente]:
     """Regroupe les lignes par mutation et garde les ventes d'un seul logement.
 
     Une mutation DVF peut compter plusieurs lignes (plusieurs lots, parcelles ou
@@ -61,6 +67,8 @@ def parse_ventes(csv_text: str) -> list[Vente]:
     """
     mutations: dict[str, list[dict]] = {}
     for row in csv.DictReader(io.StringIO(csv_text)):
+        if commune and row["code_commune"] != commune:
+            continue
         mutations.setdefault(row["id_mutation"], []).append(row)
 
     ventes: list[Vente] = []
@@ -139,25 +147,92 @@ def geocode(http: httpx.Client, adresse: str) -> tuple[float, float]:
     return lat, lon
 
 
-def collecter(http: httpx.Client, quartier: dict, annees: int = 5, today: date | None = None) -> dict:
-    today = today or date.today()
+def fichiers_annuels(http: httpx.Client) -> list[dict]:
+    """Les fichiers annuels de la livraison en cours, du plus ancien au plus récent."""
+    r = http.get(DATASET_URL)
+    r.raise_for_status()
+    fichiers = [
+        {"url": x["url"], "modifie_le": x["last_modified"][:19]}
+        for x in r.json()["resources"]
+        if FICHIER_ANNEE.search(x["url"])
+    ]
+    if not fichiers:  # mieux vaut une alerte visible que des ventes figées sans explication
+        raise ValueError("aucun fichier DVF annuel trouvé sur data.gouv.fr")
+    return sorted(fichiers, key=lambda f: FICHIER_ANNEE.search(f["url"]).group(0))
+
+
+def lire_fichier(http: httpx.Client, url: str, communes: set[str]) -> dict[str, str]:
+    """Télécharge un fichier national et n'en garde que les lignes des communes, en CSV."""
+    with tempfile.TemporaryFile() as tmp:
+        with http.stream("GET", url) as r:
+            r.raise_for_status()
+            for bloc in r.iter_raw():
+                tmp.write(bloc)
+        tmp.seek(0)
+        with gzip.open(tmp, "rt", encoding="utf-8", newline="") as f:
+            entete = next(f)
+            lignes = {c: [entete] for c in communes}
+            for ligne in f:
+                for c in communes:
+                    if f",{c}," in ligne:
+                        lignes[c].append(ligne)
+    return {c: "".join(ls) for c, ls in lignes.items()}
+
+
+class Livraison:
+    """La livraison DVF en cours ; les fichiers ne sont lus qu'une fois pour tous les quartiers."""
+
+    def __init__(self, http: httpx.Client, communes: set[str]):
+        self.http, self.communes = http, communes
+        self._fichiers: list[dict] | None = None
+        self._ventes: dict[str, list[Vente]] | None = None
+
+    @property
+    def fichiers(self) -> list[dict]:
+        if self._fichiers is None:
+            self._fichiers = fichiers_annuels(self.http)
+        return self._fichiers
+
+    def ventes(self, commune: str) -> list[Vente]:
+        if self._ventes is None:
+            with ThreadPoolExecutor(3) as pool:
+                extraits = list(pool.map(lambda f: lire_fichier(self.http, f["url"], self.communes), self.fichiers))
+            self._ventes = {c: [v for e in extraits for v in parse_ventes(e[c], c)] for c in self.communes}
+        return self._ventes[commune]
+
+
+def collecter(http: httpx.Client, quartier: dict, livraison: Livraison, publie: dict | None = None) -> dict:
+    """Les ventes du quartier. `publie` : le sujet déjà en ligne, gardé si rien n'a changé.
+
+    Si la source est en panne, les ventes déjà en ligne restent affichées avec une alerte.
+    """
+    garde = None
+    if publie and publie.get("ventes"):
+        garde = {k: v for k, v in publie.items() if k not in ("id", "titre", "statut", "erreur", "erreurs", "mis_a_jour")}
+    try:
+        return _collecter(http, quartier, livraison, garde)
+    except Exception as e:
+        if not garde:
+            raise
+        return {**garde, "erreurs": [f"{e.__class__.__name__}: {e}"[:300]]}
+
+
+def _collecter(http: httpx.Client, quartier: dict, livraison: Livraison, garde: dict | None) -> dict:
     adresse = os.environ.get(quartier.get("adresse_secret", ""), "").strip()
     if adresse:
         lat, lon = geocode(http, adresse)
     else:
         lat, lon = quartier["centre_defaut"]
     rayon = quartier.get("rayon_m", 600)
-    toutes: list[Vente] = []
-    fichiers = []
-    for annee in range(today.year - annees, today.year + 1):
-        url = GEO_DVF_URL.format(annee=annee, dep=quartier["departement"], insee=quartier["code_insee"])
-        r = http.get(url)
-        if r.status_code == 404:
-            continue
-        r.raise_for_status()
-        fichiers.append(url)
-        toutes.extend(parse_ventes(r.text))
+    centre = [round(lat, 3), round(lon, 3)]  # arrondi à ~100 m pour ne pas publier l'adresse exacte
+    fichiers = livraison.fichiers
+    version = {"methode": METHODE, "centre": centre, "rayon_m": rayon, "fichiers": fichiers}
+    if garde and garde.get("version") == version:
+        return garde
 
+    toutes = livraison.ventes(quartier["code_insee"])
+    if not toutes:
+        raise ValueError("aucune vente dans la nouvelle livraison DVF")
     proches = []
     for v in toutes:
         if v.lat is None or v.lon is None:
@@ -169,13 +244,14 @@ def collecter(http: httpx.Client, quartier: dict, annees: int = 5, today: date |
 
     return {
         "type": "dvf",
-        "centre": [round(lat, 3), round(lon, 3)],  # arrondi à ~100 m pour ne pas publier l'adresse exacte
+        "centre": centre,
         "rayon_m": rayon,
         "derniere_vente": proches[0].date if proches else None,
+        "livraison": max(f["modifie_le"] for f in fichiers)[:10],
+        "version": version,
         "quartier": statistiques(proches),
         "commune": statistiques(toutes),
         "ventes": [asdict(v) for v in proches[:300]],
         "sources": [{"nom": "DVF géolocalisées (Etalab / DGFiP)", "url": "https://www.data.gouv.fr/datasets/demandes-de-valeurs-foncieres-geolocalisees"}],
-        "fichiers": fichiers,
-        "avertissement": "Données publiées deux fois par an avec environ six mois de décalage. Ventes d'un seul logement uniquement, hors ventes sur plan (VEFA).",
+        "avertissement": "Nouveautés vérifiées chaque jour. Les données paraissent en avril et en octobre, avec environ six mois de décalage. Ventes d'un seul logement uniquement, hors ventes sur plan (VEFA).",
     }

@@ -13,7 +13,7 @@ interface SujetBase { id: string; titre: string; mis_a_jour: string; statut: 'ok
 
 export interface SujetDvf extends SujetBase {
   type: 'dvf'
-  centre?: [number, number]; rayon_m?: number; derniere_vente?: string | null
+  centre?: [number, number]; rayon_m?: number; derniere_vente?: string | null; livraison?: string; erreurs?: string[]
   quartier?: Record<TypeLogement, StatType>; commune?: Record<TypeLogement, StatType>
   ventes?: Vente[]; sources?: Source[]; avertissement?: string
 }

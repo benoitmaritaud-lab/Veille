@@ -1,4 +1,9 @@
-from veille.dvf import parse_ventes, statistiques, haversine_m
+import gzip
+
+import httpx
+import pytest
+
+from veille.dvf import Livraison, collecter, haversine_m, parse_ventes, statistiques
 
 ENTETE = "id_mutation,date_mutation,numero_disposition,nature_mutation,valeur_fonciere,adresse_numero,adresse_nom_voie,code_postal,code_commune,id_parcelle,type_local,surface_reelle_bati,nombre_pieces_principales,longitude,latitude\n"
 
@@ -56,3 +61,66 @@ def test_haversine():
 def test_vefa_exclue():
     v = parse_ventes(csv("M6,2025-04-01,1,Vente en l'état futur d'achèvement,300000,1,RUE E,93360,93049,P6,Appartement,60,3,2.5,48.86"))
     assert v == []
+
+
+QUARTIER = {"code_insee": "93049", "centre_defaut": [48.86, 2.5], "rayon_m": 600}
+STATIQUE = "https://static.data.gouv.fr/resources/dvf/x"
+
+
+class Source:
+    """Imite data.gouv.fr et compte les fichiers téléchargés."""
+
+    def __init__(self):
+        self.telecharges, self.panne = [], False
+        self.fichiers = {"full-2025.csv.gz": ("2026-10-20", csv("A,2025-02-01,1,Vente,200000,1,R,93360,93049,P,Appartement,40,2,2.5,48.86"))}
+
+    def repondre(self, req):
+        if self.panne:
+            return httpx.Response(503)
+        nom = req.url.path.rsplit("/", 1)[1]
+        if nom in self.fichiers:
+            self.telecharges.append(nom)
+            return httpx.Response(200, stream=httpx.ByteStream(gzip.compress(self.fichiers[nom][1].encode())))
+        res = [{"url": f"{STATIQUE}/{n}", "last_modified": f"{d}T11:00:00.1+00:00"} for n, (d, _) in self.fichiers.items()]
+        res.append({"url": f"{STATIQUE}/dvf.csv.gz", "last_modified": "2026-10-21T00:00:00"})
+        return httpx.Response(200, json={"resources": res})
+
+    def collecter(self, publie=None):
+        http = httpx.Client(transport=httpx.MockTransport(self.repondre))
+        return collecter(http, QUARTIER, Livraison(http, {"93049", "31555"}), publie)
+
+
+def test_nouvelle_livraison_detectee_et_telechargee_une_seule_fois():
+    src = Source()
+    un = src.collecter()
+    assert un["derniere_vente"] == "2025-02-01" and src.telecharges == ["full-2025.csv.gz"]
+    assert src.collecter({**un, "statut": "ok"}) == un and len(src.telecharges) == 1
+    src.fichiers["full-2026-s1.csv.gz"] = ("2026-10-20", csv(
+        "B,2026-06-10,1,Vente,210000,1,R,93360,93049,P,Appartement,40,2,2.5,48.86",
+        "C,2026-06-11,1,Vente,210000,1,R,31200,31555,P,Appartement,40,2,2.5,48.86"))
+    deux = src.collecter(un)
+    assert [v["date"] for v in deux["ventes"]] == ["2026-06-10", "2025-02-01"]
+    assert deux["commune"]["Appartement"]["nombre"] == 2
+
+
+def test_ancien_format_publie_est_remplace():
+    assert Source().collecter({"ventes": [{"id": "vieux"}], "statut": "ok"})["ventes"][0]["id"] == "A"
+
+
+def test_panne_garde_les_ventes_avec_une_alerte_puis_se_retablit():
+    src = Source()
+    un = src.collecter()
+    src.panne = True
+    en_panne = src.collecter(un)
+    assert en_panne["ventes"] == un["ventes"] and en_panne["erreurs"]
+    with pytest.raises(httpx.HTTPError):
+        src.collecter()
+    src.panne = False
+    assert src.collecter({**en_panne, "statut": "partiel"}) == un
+
+
+def test_fichiers_introuvables_signales():
+    src = Source()
+    src.fichiers = {}
+    with pytest.raises(ValueError):
+        src.collecter()

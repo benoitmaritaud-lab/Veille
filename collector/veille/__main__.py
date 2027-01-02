@@ -32,6 +32,8 @@ def main() -> None:
 
     index = {"genere_le": maintenant, "quartiers": []}
     with client() as http:
+        communes = {q["code_insee"] for q in config.get("quartiers", []) if any(s["type"] == "dvf" for s in q["sujets"])}
+        livraison = dvf.Livraison(http, communes)
         # « quartiers » : veille locale (DVF + pages) ; « onglets » : autres thèmes (placements…).
         for q in config.get("quartiers", []) + config.get("onglets", []):
             if args.seulement and q["id"] != args.seulement:
@@ -44,7 +46,7 @@ def main() -> None:
                 base = {"id": s["id"], "titre": s["titre"], "mis_a_jour": maintenant}
                 try:
                     if s["type"] == "dvf":
-                        data = dvf.collecter(http, q)
+                        data = dvf.collecter(http, q, livraison, publies.get(s["id"]))
                     elif s["type"] == "eco2mix":
                         data = energie.collecter_fiable(energie.collecter, http, publies.get(s["id"]))
                     elif s["type"] == "nucleaire-annees":

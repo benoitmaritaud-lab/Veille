@@ -4,7 +4,8 @@ Appli web installable (PWA) avec des tableaux de bord de veille sur deux quartie
 Neuilly-Plaisance (gare RER A) et Toulouse (Trois-Cocus).
 
 - `collector/` : collecteur Python lancé chaque jour par GitHub Actions. Il lit `sources.yaml`,
-  calcule les prix au m² à partir des DVF géolocalisées et relève les nouveaux documents
+  calcule les prix au m² à partir des DVF géolocalisées (téléchargées seulement quand
+  data.gouv.fr publie une nouvelle livraison, en avril et en octobre) et relève les nouveaux documents
   sur les pages officielles suivies. Il écrit `web/public/data/*.json`.
 - `web/` : appli React + Vite, lisible hors ligne, installable sur l'écran d'accueil Android.
 
